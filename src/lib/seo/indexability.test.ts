@@ -25,6 +25,15 @@ test('niche city+service pages stay out of the index and sitemap', () => {
   assert.equal(isIndexableSitemapPath('/locations/edmonton/ai-ml'), true);
 });
 
+test('niche city+service pages in non-mesh cities stay out of the sitemap', () => {
+  for (const city of ['winnipeg', 'halifax', 'victoria', 'saskatoon', 'kitchener', 'london-on', 'mississauga', 'hamilton', 'surrey', 'burnaby', 'regina', 'quebec-city', 'brampton', 'markham', 'windsor', 'kelowna', 'laval', 'gatineau']) {
+    for (const service of ['ar-vr', 'blockchain-web3', 'game-development']) {
+      const path = `/locations/${city}/${service}`;
+      assert.equal(isIndexableSitemapPath(path), false, `${path} is noindexed and must be out of the sitemap`);
+    }
+  }
+});
+
 test('301-d blog posts stay out of the sitemap', () => {
   assert.equal(isIndexableSitemapPath('/blog/ai-development-companies-canada'), false);
   assert.equal(isIndexableSitemapPath('/blog/digital-marketing-cost-canada'), false);
