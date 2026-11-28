@@ -51,6 +51,21 @@ const nextConfig: NextConfig = {
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
         ],
       },
+      // Framework static assets are content-hashed, so they can be cached
+      // immutably for a year in the browser and CDN.
+      {
+        source: '/_next/static/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+      },
+      // Images and fonts are long-lived static assets; cache them for a year.
+      {
+        source: '/images/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000' }],
+      },
+      {
+        source: '/fonts/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000' }],
+      },
       // Other HTML pages. src/middleware.ts also sets the same 1-year CDN window on documents, because on this host the framework default can override these headers.
       {
         source: '/((?!api(?:/|$)|_next(?:/|$)|services(?:/|$)|locations(?:/|$)|.*\\..*).*)',
