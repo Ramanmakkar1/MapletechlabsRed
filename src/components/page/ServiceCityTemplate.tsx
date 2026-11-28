@@ -192,7 +192,10 @@ export default function ServiceCityTemplate({ data: p, heroTitle, heroDesc, loca
           </section>
         ) : null}
 
-        <MediaBand media={serviceMedia[serviceSlug] ?? defaultMedia} />
+        {/* First image on the page: it is the LCP element, so it loads eagerly
+           while the hero form renders. The band below the commitments stays
+           lazy — it is far below the fold. */}
+        <MediaBand media={serviceMedia[serviceSlug] ?? defaultMedia} priority />
         <ServicesGrid title={`${serviceName} services we offer in ${cityName}`} items={services} />
 
         {/* City+service applications — unique per page */}
