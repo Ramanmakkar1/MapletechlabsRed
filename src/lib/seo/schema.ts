@@ -17,6 +17,7 @@ const SERVICE_PRICING: Record<string, (keyof typeof PROJECT_PRICING)[]> = {
   '/services/mobile-app-development': ['mobile'],
   '/services/saas-development': ['saas'],
   '/services/ai-ml': ['ai'],
+  '/services/software-development': ['webapp', 'saas'],
 };
 
 /** Strip title suffixes (e.g. '| Toronto') so the schema name is the plain service name. */
