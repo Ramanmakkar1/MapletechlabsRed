@@ -10,7 +10,7 @@ const ContactPage = dynamic(() => import('@/components/ContactPage'), {
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
-import { localBusinessNode } from '@/lib/seo/business';
+import { BUSINESS, localBusinessNode } from '@/lib/seo/business';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 import { services } from '@/data/services';
 import { cities } from '@/data/cities';
@@ -47,7 +47,25 @@ const contactSchema = {
   about: { '@id': 'https://mapletechlabs.ca/#organization' },
   isPartOf: { '@id': 'https://mapletechlabs.ca/#website' },
   inLanguage: 'en-CA',
-  mainEntity: localBusinessNode(),
+  mainEntity: {
+    ...localBusinessNode(),
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        telephone: BUSINESS.telephone,
+        areaServed: 'CA',
+        availableLanguage: ['English'],
+      },
+      {
+        '@type': 'ContactPoint',
+        contactType: 'customer service',
+        email: BUSINESS.email,
+        areaServed: 'CA',
+        availableLanguage: ['English'],
+      },
+    ],
+  },
 };
 
 export default function ContactRoute() {
