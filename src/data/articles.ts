@@ -3115,7 +3115,7 @@ export const articles: Article[] = [
       { type: 'h2', id: 'first-90-days', text: 'What a good SEO company does in the first 90 days' },
       { type: 'p', html: 'The first three months should be mostly about fixing foundations and setting a plan, not about promises. Expect work in this rough order:' },
       { type: 'ol', items: [
-        '<strong>Technical audit.</strong> Crawl the site and check speed, mobile layout, broken links, redirects, duplicate pages, canonical tags and structured data. You should get a prioritised list, not a 200-page export.',
+        '<strong>Technical audit.</strong> Crawl the site and <a href="/services/wordpress-cms/site-speed-optimisation">check speed</a>, mobile layout, broken links, redirects, duplicate pages, canonical tags and structured data. You should get a prioritised list, not a 200-page export.',
         '<strong>Indexing.</strong> Confirm that Google and Bing can find and index the pages that matter, that the sitemap is clean and that Search Console and Bing Webmaster Tools are set up in your name.',
         '<strong>Titles and descriptions.</strong> Rewrite page titles and meta descriptions so each page targets one clear search and gives people a reason to click.',
         '<strong>Google Business Profile and local citations.</strong> Clean up categories, services, hours and photos, and fix inconsistent listings across Canadian directories.',
