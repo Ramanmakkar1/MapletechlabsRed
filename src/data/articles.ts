@@ -2143,7 +2143,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'For developers, this means the app needs the evidence to answer: what happened, which records were affected, whose data it was and when. Build an incident log, keep enough audit data to scope a breach, and agree on who decides whether to report it.' },
 
       { type: 'h2', id: 'access-deletion', text: 'Access and deletion requests' },
-      { type: 'p', html: 'People can ask to see and correct the personal information you hold about them, and Law 25 adds further rights in Quebec. Design the data model so you can find everything about one person across the database, files, logs and third-party tools, then export, correct or remove it. An admin screen for this is far cheaper than a manual search every time a request arrives.' },
+      { type: 'p', html: 'People can ask to see and correct the personal information you hold about them, and Law 25 adds further rights in Quebec. Design the data model so you can find everything about one person across the database, files, logs and third-party tools, then export, correct or remove it. <a href="/services/web-development/enterprise-portals">An admin screen</a> for this is far cheaper than a manual search every time a request arrives.' },
 
       { type: 'h2', id: 'encryption-audit', text: 'Encryption and audit logs' },
       { type: 'p', html: 'Encrypt personal information in transit and at rest, manage keys properly, and <a href="/services/saas-development/auth-sso">limit access by role</a> so staff see only what their job needs. Encryption in transit and at rest is a baseline safeguard these laws expect.' },
