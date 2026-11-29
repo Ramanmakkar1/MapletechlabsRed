@@ -4,6 +4,7 @@ import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 export const dynamic = 'force-static';
 
@@ -58,7 +59,7 @@ export default function Page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(industriesJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(industriesJsonLd) }}
       />
       <BreadcrumbSchema
         items={[
