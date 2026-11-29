@@ -6,6 +6,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const TITLE = 'Software Development Companies in Calgary: Top 10 2026';
 const DESCRIPTION = 'The best software development companies in Calgary, Alberta for 2026, compared on services, industries and track record, plus how to choose a team.';
@@ -60,7 +61,7 @@ export default function Page() {
       <BreadcrumbSchema items={getBlogBreadcrumbs(TITLE, SLUG)} />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
       <PageClient />
     </>
