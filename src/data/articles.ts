@@ -220,7 +220,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'AI cost is driven less by the model and more by the work around it: data access, integration, evaluation, review workflows, privacy review and change management. A focused RAG assistant over a clean document set can be a few weeks of work; a clinical documentation tool integrated with an EHR and a sign-off workflow is a multi-month project with ongoing evaluation.' },
       { type: 'ul', items: [
         'Data readiness: are sources digital, current, well-labelled and legally usable for this purpose?',
-        'Integrations: which EHR, identity, scheduling or records systems must the feature read from or write to?',
+        'Integrations: <a href="/services/web-development/api-backend">which EHR, identity, scheduling or records systems</a> must the feature read from or write to?',
         'Evaluation and safety: how will you measure accuracy, unsafe outputs and regressions before and after launch?',
         'Human workflow: who reviews, how long it takes and what happens when the AI is wrong or unavailable?',
         'Privacy and security: impact assessment, data residency, contracts, logging and access controls.',
