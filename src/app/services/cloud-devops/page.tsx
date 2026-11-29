@@ -5,6 +5,7 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { serviceBreadcrumbSchema, serviceHubSchema } from '@/lib/seo/serviceHubSchema';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const TITLE = 'Cloud & DevOps Services Company in Canada';
 const DESCRIPTION = 'Cloud and DevOps services in Canada: AWS architecture, Kubernetes, CI/CD pipelines and infrastructure as code. Get a free infrastructure audit.';
@@ -36,8 +37,8 @@ const breadcrumbSchema = serviceBreadcrumbSchema({ slug: 'cloud-devops', label: 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbSchema) }} />
       <PageClient />
     </>
   );
