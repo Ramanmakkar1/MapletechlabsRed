@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { localServiceSchema } from '@/lib/seo/business';
-import cityDescription from '@/lib/seo/city-meta';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 export const dynamic = 'force-static';
@@ -10,10 +9,10 @@ export const revalidate = 31536000;
 
 export const metadata: Metadata = {
   title: 'Software Development Company in Vancouver',
-  description: cityDescription('Vancouver', 'British Columbia', 'Metro Vancouver businesses'),
+  description: 'Leading software development company in Vancouver. Custom apps, enterprise systems, AI integration. 500+ page-one rankings. Free consultation.',
   openGraph: {
     title: 'Software Development Company in Vancouver | Mapletech Labs',
-    description: cityDescription('Vancouver', 'British Columbia', 'Metro Vancouver businesses'),
+    description: 'Leading software development company in Vancouver. Custom apps, enterprise systems, AI integration. 500+ page-one rankings. Free consultation.',
     url: 'https://mapletechlabs.ca/locations/software-development-company-in-vancouver',
     type: 'website',
   },
