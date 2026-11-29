@@ -6945,7 +6945,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'Edmonton web projects follow Canadian onshore rates. As approximate ranges from our <a href="/blog/website-cost-canada">website cost guide for Canada</a>, <a href="/pricing">pricing page</a> and the planning numbers we publish for custom builds:' },
       { type: 'ul', items: [
         '<strong><a href="/services/web-development/web-design">Custom business website</a>:</strong> about CAD $10,000&ndash;$50,000, roughly 4&ndash;10 weeks.',
-        '<strong>Web application:</strong> about CAD $25,000&ndash;$100,000, roughly 8&ndash;16 weeks.',
+        '<strong><a href="/services/software-development">Web application</a>:</strong> about CAD $25,000&ndash;$100,000, roughly 8&ndash;16 weeks.',
         '<strong><a href="/services/web-development/ecommerce-systems">E-commerce platform</a>:</strong> often about CAD $25,000&ndash;$100,000, roughly 8&ndash;16 weeks depending on catalogue size and integrations.',
       ] },
       { type: 'p', html: 'Template or WordPress brochure sites sit lower; large enterprise portals sit higher. Integrations, bilingual content, accessibility remediation and portal security add scope. Discovery should surface those needs before you sign, not as change orders after launch.' },
