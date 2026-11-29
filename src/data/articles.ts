@@ -4239,7 +4239,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'Discovery is where a project is won or lost. Before anyone writes code, a credible Edmonton app company should:' },
       { type: 'ol', items: [
         '<strong>Interview users and stakeholders.</strong> Not just the person signing the contract, but the people who will use the app every day.',
-        '<strong>Write a first-release scope.</strong> A clear feature list, what is deliberately out of scope, and the integrations, data and privacy needs that come with it.',
+        '<strong><a href="/services/software-discovery">Write a first-release scope</a>.</strong> A clear feature list, what is deliberately out of scope, and the integrations, data and privacy needs that come with it.',
         '<strong>Map the user journeys.</strong> The main paths through the app, including the awkward cases such as offline use, failed payments and account recovery.',
         '<strong>Price against that scope.</strong> A fixed price or a clear range tied to the written scope, with a defined process for change requests.',
       ] },
