@@ -110,6 +110,26 @@ test('rewriteLocationLinks replaces hrefs in HTML with indexable equivalents', (
   assert.ok(result2.includes("href='/services/saas-development'"), `Expected indexable href in result: ${result2}`);
 });
 
+test('rewriteLocationLinks swaps noindexed listicle blog hrefs for indexable equivalents', () => {
+  assert.ok(
+    rewriteLocationLinks('<a href="/blog/top-seo-companies-canada">x</a>').includes('href="/services/digital-marketing/seo-services"'),
+    'Expected SEO services href'
+  );
+  assert.ok(
+    rewriteLocationLinks("<a href='/blog/software-development-companies-calgary'>x</a>").includes("href='/locations/software-development-company-in-calgary'"),
+    'Expected Calgary location href'
+  );
+  assert.ok(
+    rewriteLocationLinks('<a href="/blog/web-development-companies-toronto">x</a>').includes('href="/locations/web-development-company-in-toronto"'),
+    'Expected Toronto location href'
+  );
+  // Indexable blog posts are left unchanged
+  assert.equal(
+    rewriteLocationLinks('<a href="/blog/website-cost-canada">x</a>'),
+    '<a href="/blog/website-cost-canada">x</a>'
+  );
+});
+
 test('blogPostHref returns redirect destination for 301-d blog posts', () => {
   assert.equal(blogPostHref('ai-development-companies-canada'), '/services/ai-ml');
   assert.equal(blogPostHref('digital-marketing-cost-canada'), '/services/digital-marketing');

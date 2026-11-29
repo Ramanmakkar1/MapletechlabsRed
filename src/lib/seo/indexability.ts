@@ -165,8 +165,21 @@ export function blogPostHref(slug: string): string {
   return BLOG_REDIRECTS[slug] ?? `/blog/${slug}`;
 }
 
+/**
+ * Noindexed listicle posts whose body links should point at indexable
+ * service/city equivalents instead.
+ */
+export const NOINDEX_BLOG_LINK_TARGETS: Record<string, string> = {
+  '/blog/top-seo-companies-canada': '/services/digital-marketing/seo-services',
+  '/blog/software-development-companies-calgary': '/locations/software-development-company-in-calgary',
+  '/blog/web-development-companies-toronto': '/locations/web-development-company-in-toronto',
+};
+
 export function rewriteLocationLinks(html: string): string {
-  return html.replace(/(href=["'])(\/locations\/[^"']+)([^"']*["'])/g, (_match, quote: string, href: string, rest: string) =>
+  const rewritten = html.replace(/(href=["'])(\/locations\/[^"']+)([^"']*["'])/g, (_match, quote: string, href: string, rest: string) =>
     quote + indexableLinkHref(href) + rest
+  );
+  return rewritten.replace(/(href=["'])((?:\/blog\/[^"']+))([^"']*["'])/g, (_match, quote: string, href: string, rest: string) =>
+    quote + (NOINDEX_BLOG_LINK_TARGETS[href] ?? href) + rest
   );
 }
