@@ -1,6 +1,8 @@
 'use client';
 import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
+import { buildFaqSchema } from '@/lib/seo/schema';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const faqs = [
   { q: 'How long does a typical project take?', a: 'A focused MVP typically takes 8–12 weeks. A full-featured product is 16–24 weeks. Every project starts with a scoping session where we give you a precise timeline with fixed milestones.' },
@@ -23,8 +25,16 @@ export default function FAQSection() {
     return () => io.disconnect();
   }, []);
 
+  const faqSchema = buildFaqSchema(faqs);
+
   return (
     <section ref={ref} id="faq" className="section-padding" style={{ background: 'var(--surface-alt)', borderTop: '1px solid var(--line)' }}>
+      {faqSchema ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: safeJsonLd(faqSchema) }}
+        />
+      ) : null}
       <div className="cb-container">
         <div className="faq-grid">
           <div className="reveal faq-sticky" style={{ position: 'sticky', top: 80 }}>
