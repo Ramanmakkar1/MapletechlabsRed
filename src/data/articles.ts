@@ -3030,7 +3030,7 @@ export const articles: Article[] = [
       { type: 'h2', id: 'pricing', text: 'Typical software development costs in Canada' },
       { type: 'p', html: 'Edmonton projects are priced in line with Canadian market rates for quality onshore development. As approximate ranges from our cost guides and <a href="/pricing">pricing page</a>:' },
       { type: 'ul', items: [
-        'Marketing website (10&ndash;20 pages): CAD $15,000&ndash;$45,000, about 4&ndash;8 weeks.',
+        '<a href="/services/web-development/web-design">Marketing website (10&ndash;20 pages)</a>: CAD $15,000&ndash;$45,000, about 4&ndash;8 weeks.',
         'E-commerce platform: CAD $40,000&ndash;$120,000, about 8&ndash;16 weeks.',
         '<a href="/services/mobile-app-development/edmonton">Custom mobile app (iOS + Android)</a>: CAD $60,000&ndash;$200,000, about 12&ndash;24 weeks.',
         '<a href="/services/saas-development/saas-mvp-development">SaaS platform (MVP)</a>: CAD $80,000&ndash;$250,000, about 16&ndash;28 weeks.',
