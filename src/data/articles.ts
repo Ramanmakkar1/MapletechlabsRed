@@ -7608,7 +7608,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'The technology choice matters, but it is rarely the biggest cost driver. Scope, integrations, data migration, design depth, compliance and the number of platforms you support usually decide where a project lands. A simple responsive web app can be a few weeks of work; a cross-platform app with accounts, payments, notifications and an admin dashboard is a multi-month project; two native apps with complex device features cost more again.' },
       { type: 'ul', items: [
         'Number of platforms: one responsive web app is cheaper than iOS plus Android, and cross-platform sits between the two.',
-        'Accounts, payments and integrations: each external system adds design, testing and failure handling.',
+        '<a href="/services/web-development/api-backend">Accounts, payments and integrations</a>: each external system adds design, testing and failure handling.',
         'Design depth: a template-level interface costs far less than <a href="/services/product-design">custom interaction design and accessibility work</a>.',
         'Data and migration: moving existing records, cleaning them and keeping systems in sync is often underestimated.',
         'Compliance and security: privacy, consent, health or financial requirements add review and documentation.',
