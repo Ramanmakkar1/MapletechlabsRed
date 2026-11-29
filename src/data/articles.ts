@@ -2146,7 +2146,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'People can ask to see and correct the personal information you hold about them, and Law 25 adds further rights in Quebec. Design the data model so you can find everything about one person across the database, files, logs and third-party tools, then export, correct or remove it. An admin screen for this is far cheaper than a manual search every time a request arrives.' },
 
       { type: 'h2', id: 'encryption-audit', text: 'Encryption and audit logs' },
-      { type: 'p', html: 'Encrypt personal information in transit and at rest, manage keys properly, and limit access by role so staff see only what their job needs. Encryption in transit and at rest is a baseline safeguard these laws expect.' },
+      { type: 'p', html: 'Encrypt personal information in transit and at rest, manage keys properly, and <a href="/services/saas-development/auth-sso">limit access by role</a> so staff see only what their job needs. Encryption in transit and at rest is a baseline safeguard these laws expect.' },
       { type: 'p', html: 'Audit logs record who viewed or changed sensitive records and when. For <a href="/services/software-development/healthcare-software">health data under PHIPA or HIA</a>, audit logging is especially important. Make the logs tamper-resistant and keep them out of reach of the people whose actions they record.' },
 
       { type: 'h2', id: 'vendors-ai', text: 'Vendors and AI APIs' },
