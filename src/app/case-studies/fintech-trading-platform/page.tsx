@@ -9,6 +9,7 @@ import { caseStudyMedia } from '@/data/media';
 
 const NAME = 'Fintech AI Trading Platform';
 const TITLE = 'Fintech Trading Platform Case Study: 99.99% Uptime';
+// OWNER DECISION: DESCRIPTION says '50K+ transactions daily' but the Results card in PageClient.tsx says '75K+ daily transactions'. Both are kept; Raman to confirm which figure is current.
 const DESCRIPTION = 'How Mapletech Labs built an AI-powered trading platform that processes 50K+ transactions daily with 99.99% uptime for a leading Canadian fintech.';
 const SLUG = 'fintech-trading-platform';
 const DATE = '2026-03-14';
