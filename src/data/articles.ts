@@ -3119,7 +3119,7 @@ export const articles: Article[] = [
         '<strong>Indexing.</strong> Confirm that Google and Bing can find and index the pages that matter, that the sitemap is clean and that Search Console and Bing Webmaster Tools are set up in your name.',
         '<strong>Titles and descriptions.</strong> Rewrite page titles and meta descriptions so each page targets one clear search and gives people a reason to click.',
         '<strong>Google Business Profile and local citations.</strong> Clean up categories, services, hours and photos, and fix inconsistent listings across Canadian directories.',
-        '<strong>Content plan.</strong> Map the searches your customers use to the pages you have, find the gaps, and agree which service, location and blog pages to improve or create first.',
+        '<strong>Content plan.</strong> <a href="/services/digital-marketing/content-marketing">Map the searches your customers use</a> to the pages you have, find the gaps, and agree which service, location and blog pages to improve or create first.',
         '<strong>Reporting.</strong> Agree on the numbers that matter (calls, form leads, organic traffic, rankings for the main services) and <a href="/services/digital-marketing/performance-analytics">set up tracking before the first report</a>, so progress can be measured fairly.',
       ] },
       { type: 'p', html: 'Local improvements often show within a few months when the site has no major technical problems. Competitive terms take longer. A company that explains this plainly at the start is easier to trust than one that promises page one in 30 days. See our <a href="/services/digital-marketing/seo-services">SEO services</a> for the technical side of this work.' },
