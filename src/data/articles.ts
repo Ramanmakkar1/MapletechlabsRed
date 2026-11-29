@@ -2959,7 +2959,7 @@ export const articles: Article[] = [
       ] },
 
       { type: 'h2', id: 'design-vs-development', text: 'UI/UX design cost vs development cost' },
-      { type: 'p', html: 'Design is a fraction of the total cost of a product, not the whole thing. A full product design in the $5,000&ndash;$12,000 range typically sits on top of a development build that runs from the tens of thousands to the hundreds of thousands of dollars, depending on scope. Skipping design to save a few thousand dollars usually costs more later in rework, because developers end up guessing at the screens.' },
+      { type: 'p', html: 'Design is a fraction of the total cost of a product, not the whole thing. A full product design in the $5,000&ndash;$12,000 range typically sits on top of <a href="/services/software-development">a development build</a> that runs from the tens of thousands to the hundreds of thousands of dollars, depending on scope. Skipping design to save a few thousand dollars usually costs more later in rework, because developers end up guessing at the screens.' },
       { type: 'p', html: 'For the development side of the budget, see our <a href="/pricing">pricing page</a> and our <a href="/blog/app-development-cost-canada">app development cost guide for Canada</a>. A good partner will give you a combined design-plus-build number so you are not surprised by the total.' },
 
       { type: 'h2', id: 'our-services', text: 'Where our UI/UX services fit' },
