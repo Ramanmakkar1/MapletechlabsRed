@@ -184,7 +184,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'Imaging and video triage is a separate, higher-risk category. See our <a href="/services/ai-ml/computer-vision">computer vision development services</a> for how we scope it.' },
 
       { type: 'h2', id: 'rag-human-review', text: 'How RAG and human review keep answers grounded' },
-      { type: 'p', html: 'A general language model answers from patterns in its training data. That is a poor fit for healthcare, where the correct answer usually lives in your own policies, formularies, care pathways or the patient record. Retrieval-augmented generation (RAG) narrows the model to approved sources: it retrieves relevant passages, then asks the model to answer using only those passages and to show its citations.' },
+      { type: 'p', html: 'A general language model answers from patterns in its training data. That is a poor fit for healthcare, where the correct answer usually lives in your own policies, formularies, care pathways or the patient record. <a href="/services/ai-ml/llm-integration">Retrieval-augmented generation (RAG)</a> narrows the model to approved sources: it retrieves relevant passages, then asks the model to answer using only those passages and to show its citations.' },
       { type: 'checks', items: [
         { term: 'Controlled source set', text: 'Index only documents your organization owns, approves and can update, with an owner and a review date for each source.' },
         { term: 'Citations the user can open', text: 'Every answer should point to the passage it used so a clinician or staff member can verify it in seconds.' },
