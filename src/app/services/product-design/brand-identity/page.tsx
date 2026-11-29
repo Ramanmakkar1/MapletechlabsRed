@@ -18,11 +18,11 @@ export const metadata: Metadata = {
     images: DEFAULT_OG_IMAGES,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
-    url: 'https://mapletechlabs.ca/services/product-design/brand-identity',
+    url: 'https://mapletechlabs.ca/services/branding',
     type: 'website',
   },
   alternates: {
-    canonical: canonicalUrl('/services/product-design/brand-identity'),
+    canonical: canonicalUrl('/services/branding'),
   },
 };
 
