@@ -668,7 +668,7 @@ export const articles: Article[] = [
         { term: 'Product thinking, not just execution', text: 'The best partners push back on scope, question features that will not earn their keep, and help you <a href="/services/saas-development/saas-mvp-development">ship a focused first version</a> instead of building everything you asked for.' },
         { term: 'Architecture for multi-tenancy and scale', text: 'Ask how they <a href="/services/saas-development/multi-tenant-architecture">isolate customer data</a> and how the system grows. The answer should be specific and confident, not hand-waved.' },
         { term: 'Billing and subscriptions done properly', text: '<a href="/services/saas-development/billing-subscriptions">Stripe integration, trials, upgrades and downgrades</a>, failed-payment handling and usage-based pricing are their own discipline. It should be treated as core, not an afterthought.' },
-        { term: 'Security and Canadian compliance', text: 'PIPEDA nationally, and Quebec’s Law 25 if you serve Quebec, are not optional. Encryption, access control and audit trails should be designed in from the start.' },
+        { term: 'Security and Canadian compliance', text: '<a href="/blog/app-privacy-compliance-canada">PIPEDA nationally</a>, and Quebec’s Law 25 if you serve Quebec, are not optional. Encryption, access control and audit trails should be designed in from the start.' },
         { term: 'Senior people on your project', text: 'Find out who actually writes your code. Some shops sell you a senior team and staff the work with juniors once the contract is signed.' },
       ] },
       { type: 'h2', id: 'engagement-models', text: 'Engagement models — and which suits you' },
@@ -690,7 +690,7 @@ export const articles: Article[] = [
         'A portfolio of demos and prototypes but no products that are actually live and in use.',
       ] },
       { type: 'h2', id: 'why-canadian', text: 'Why choose a Canadian SaaS partner' },
-      { type: 'p', html: 'For Canadian founders there are concrete advantages to building with a Canadian company: <strong>data residency</strong> and a native understanding of PIPEDA and Law 25; <strong>overlapping working hours</strong> instead of a twelve-hour lag; and a shared context around your market, your customers and, where it matters, government programs like <strong>SR&amp;ED</strong> that can offset a meaningful share of eligible development cost. None of this outweighs raw competence — but between two capable partners, proximity is a real tie-breaker.' },
+      { type: 'p', html: 'For Canadian founders there are concrete advantages to building with a Canadian company: <strong>data residency</strong> and a native understanding of PIPEDA and Law 25; <strong>overlapping working hours</strong> instead of a twelve-hour lag; and a shared context around your market, your customers and, where it matters, government programs like <a href="/blog/sred-software-development-canada"><strong>SR&amp;ED</strong></a> that can offset a meaningful share of eligible development cost. None of this outweighs raw competence — but between two capable partners, proximity is a real tie-breaker.' },
       { type: 'h2', id: 'questions', text: 'Questions to ask before you sign' },
       { type: 'ol', items: [
         'Who specifically will work on my product, and how senior are they?',
