@@ -2688,7 +2688,7 @@ export const articles: Article[] = [
 
       { type: 'h2', id: 'local-vs-remote', text: 'Local vs remote vs hybrid teams' },
       { type: 'p', html: 'A team in the Greater Toronto Area makes in-person workshops, stakeholder sessions and on-site reviews easy. A Canadian team elsewhere can deliver the same results remotely, usually at similar onshore rates, with visits for discovery or launch. A hybrid setup, with a remote build team and planned in-person sessions at key moments, works well for many projects.' },
-      { type: 'p', html: 'Toronto runs on Eastern Time. A partner in Eastern or Central Time shares most of your working day, and one in Mountain Time, like us in Edmonton, is two hours behind and still overlaps for most of it. What matters most is a named senior contact, a clear meeting rhythm and honest answers about who does the work.' },
+      { type: 'p', html: 'Toronto runs on Eastern Time. A partner in Eastern or Central Time shares most of your working day, and one in Mountain Time, <a href="/locations/software-development-company-in-edmonton">like us in Edmonton</a>, is two hours behind and still overlaps for most of it. What matters most is a named senior contact, a clear meeting rhythm and honest answers about who does the work.' },
 
       { type: 'h2', id: 'ontario-rules', text: 'Ontario rules to plan for' },
       { type: 'p', html: 'A few Ontario and federal rules affect how software is designed and built. In general terms, these are the ones to raise early:' },
