@@ -4606,9 +4606,9 @@ export const articles: Article[] = [
       { type: 'ul', items: [
         '<strong>Template or WordPress site:</strong> about CAD $2,000&ndash;$10,000, roughly 2&ndash;4 weeks. Fine for a small brochure site, limited on performance and growth.',
         '<strong>Custom business website:</strong> about CAD $10,000&ndash;$50,000, roughly 4&ndash;10 weeks. Custom design, CMS integration and an SEO-ready architecture.',
-        '<strong>E-commerce platform:</strong> about CAD $25,000&ndash;$100,000, roughly 8&ndash;16 weeks, depending on catalogue size and integrations to inventory, POS or fulfilment.',
-        '<strong>Enterprise web application or portal:</strong> about CAD $100,000&ndash;$500,000+, roughly 4&ndash;12 months, with authentication, role-based access and integrations.',
-        '<strong>SaaS platform:</strong> about CAD $50,000&ndash;$300,000+, typically 3&ndash;12 months for an MVP.',
+        '<strong><a href="/services/web-development/ecommerce-systems">E-commerce platform</a>:</strong> about CAD $25,000&ndash;$100,000, roughly 8&ndash;16 weeks, depending on catalogue size and integrations to inventory, POS or fulfilment.',
+        '<strong><a href="/services/web-development/enterprise-portals">Enterprise web application or portal</a>:</strong> about CAD $100,000&ndash;$500,000+, roughly 4&ndash;12 months, with authentication, role-based access and integrations.',
+        '<strong><a href="/services/saas-development">SaaS platform</a>:</strong> about CAD $50,000&ndash;$300,000+, typically 3&ndash;12 months for an MVP.',
       ] },
       { type: 'p', html: 'Our cost guide lists Vancouver onshore development rates at roughly CAD $110&ndash;$170 per hour, second only to Toronto among the Canadian cities we track, so a below-average quote from a local team deserves a second look. Budget for running costs too: hosting, monitoring, security patches and content updates. A reasonable planning rule is to set aside 15&ndash;20% of the initial build cost each year for maintenance and improvement.' },
 
