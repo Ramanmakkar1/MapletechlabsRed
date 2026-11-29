@@ -1236,7 +1236,7 @@ export const articles: Article[] = [
         'Do you build to accessibility (WCAG) standards?',
         'Will I own my domain, hosting, code and content outright?',
         'Can I visit live sites you have built, on my own phone, right now?',
-        'Who maintains and updates the site after launch, and at what cost?',
+        'Who <a href="/services/software-maintenance">maintains and updates the site after launch</a>, and at what cost?',
       ] },
       { type: 'p', html: 'The answers separate a company that builds lasting business assets from one that ships a good-looking page and moves on. Choose the one that treats your website as infrastructure, because that is what it is.' },
     ],
