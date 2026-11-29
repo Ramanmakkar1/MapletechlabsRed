@@ -19,10 +19,13 @@ test('niche city+service pages stay out of the index and sitemap', () => {
   assert.equal(isIndexableSitemapPath('/locations/edmonton/ar-vr'), false);
   assert.equal(isIndexableSitemapPath('/locations/edmonton/blockchain-web3'), false);
   assert.equal(isIndexableSitemapPath('/locations/edmonton/game-development'), false);
-  // Edmonton mesh pages noindexed by owner decision 2026-11-24.
-  assert.equal(isIndexableSitemapPath('/locations/edmonton/cloud-devops'), false);
+  // cloud-devops is indexable in major tech cities (owner decision 2026-11-29).
+  assert.equal(isIndexableSitemapPath('/locations/edmonton/cloud-devops'), true);
   // A non-niche, non-noindexed service in a mesh-index city stays indexable.
   assert.equal(isIndexableSitemapPath('/locations/edmonton/ai-ml'), true);
+  // cloud-devops is noindexed in non-major cities but indexable in Toronto.
+  assert.equal(isIndexableSitemapPath('/locations/kitchener/cloud-devops'), false);
+  assert.equal(isIndexableSitemapPath('/locations/toronto/cloud-devops'), true);
 });
 
 test('niche city+service pages in non-mesh cities stay out of the sitemap', () => {
