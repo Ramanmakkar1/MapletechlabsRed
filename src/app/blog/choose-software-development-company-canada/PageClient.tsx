@@ -444,19 +444,19 @@ export default function ChooseSoftwareDevelopmentCompanyCanadaClient() {
                     These ranges reflect 2026 Canadian market rates for quality onshore development. Prices below these ranges typically indicate offshore outsourcing or junior-only teams.
                   </p>
                   {[
-                    { type: 'Marketing Website (10-20 pages)', range: '$15,000 – $45,000', timeline: '4–8 weeks' },
-                    { type: 'E-Commerce Platform', range: '$40,000 – $120,000', timeline: '8–16 weeks' },
-                    { type: 'Custom Mobile App (iOS + Android)', range: '$60,000 – $200,000', timeline: '12–24 weeks' },
-                    { type: 'SaaS Platform (MVP)', range: '$80,000 – $250,000', timeline: '16–28 weeks' },
-                    { type: 'Enterprise Software System', range: '$150,000 – $500,000+', timeline: '24–52 weeks' },
-                    { type: 'AI/ML Integration Project', range: '$50,000 – $180,000', timeline: '10–20 weeks' },
+                    { type: 'Marketing Website (10-20 pages)', range: '$15,000 – $45,000', timeline: '4–8 weeks', href: '/services/web-development' },
+                    { type: 'E-Commerce Platform', range: '$40,000 – $120,000', timeline: '8–16 weeks', href: '/services/web-development/ecommerce-systems' },
+                    { type: 'Custom Mobile App (iOS + Android)', range: '$60,000 – $200,000', timeline: '12–24 weeks', href: '/services/mobile-app-development' },
+                    { type: 'SaaS Platform (MVP)', range: '$80,000 – $250,000', timeline: '16–28 weeks', href: '/services/saas-development' },
+                    { type: 'Enterprise Software System', range: '$150,000 – $500,000+', timeline: '24–52 weeks', href: '/services/software-development' },
+                    { type: 'AI/ML Integration Project', range: '$50,000 – $180,000', timeline: '10–20 weeks', href: '/services/ai-ml' },
                   ].map((item, i) => (
                     <div key={i} style={{
                       display: 'grid', gridTemplateColumns: '1fr auto auto', gap: 16, alignItems: 'center',
                       padding: '16px 20px', borderRadius: 12, marginBottom: 8,
                       background: 'var(--surface-alt)', border: '1px solid var(--line)',
                     }}>
-                      <span style={{ fontSize: 15, color: 'var(--body)', fontWeight: 500 }}>{item.type}</span>
+                      <span style={{ fontSize: 15, color: 'var(--body)', fontWeight: 500 }}><Link href={item.href} style={{ color: 'inherit', textDecoration: 'none', borderBottom: '1px solid var(--line-strong)' }}>{item.type}</Link></span>
                       <span style={{ fontSize: 14, color: 'var(--brand)', fontWeight: 700, whiteSpace: 'nowrap' }}>{item.range}</span>
                       <span style={{ fontSize: 13, color: 'var(--muted)', whiteSpace: 'nowrap' }}>{item.timeline}</span>
                     </div>
