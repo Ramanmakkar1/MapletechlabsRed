@@ -36,6 +36,9 @@ export default function RamanPage() {
         name: title,
         dateModified: '2026-11-14',
         mainEntity: { '@id': personId },
+        isPartOf: { '@id': `${canonicalUrl('/')}#website` },
+        about: { '@id': personId },
+        inLanguage: 'en-CA',
       },
       {
         '@type': 'Person',
