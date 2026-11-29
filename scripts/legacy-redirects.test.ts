@@ -66,3 +66,11 @@ test('legacy /seo-company-in-* and /digital-marketing-company-in-* rules are per
     assert.equal(matches[0].destination, destination, `${source} must redirect to its indexable service page`);
   }
 });
+
+test('legacy /app-development-company-in-saskatchewan-2 has one permanent 301 to the mobile app service page', async () => {
+  const redirects = await nextConfig.redirects!();
+  const matches = redirects.filter((redirect) => redirect.source === '/app-development-company-in-saskatchewan-2');
+  assert.equal(matches.length, 1, '/app-development-company-in-saskatchewan-2 must have exactly one redirect rule');
+  assert.equal(matches[0].permanent, true, '/app-development-company-in-saskatchewan-2 must be permanent');
+  assert.equal(matches[0].destination, '/services/mobile-app-development', '/app-development-company-in-saskatchewan-2 must redirect to the mobile app service page');
+});

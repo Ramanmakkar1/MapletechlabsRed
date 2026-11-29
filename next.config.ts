@@ -301,7 +301,7 @@ const nextConfig: NextConfig = {
       { source: '/services/blockchain', destination: '/services/blockchain-web3', permanent: true },
       { source: '/services/ui-ux-design', destination: '/services/product-design', permanent: true },
       { source: '/services/saas-development/saas-development/multi-tenant', destination: '/services/saas-development/multi-tenant-architecture', permanent: true },
-      { source: '/app-development-company-in-saskatchewan-2', destination: '/locations/app-development-company-in-saskatoon', permanent: true },
+      { source: '/app-development-company-in-saskatchewan-2', destination: '/services/mobile-app-development', permanent: true },
       { source: '/software-development-company-in-red-deer', destination: '/locations/software-development-company-in-edmonton', permanent: true },
       // Vertical landing pages from the old site → nearest industry or service page
       { source: '/fintech-app-development-company', destination: '/industries/fintech', permanent: true },
