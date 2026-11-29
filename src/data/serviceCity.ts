@@ -93,16 +93,16 @@ const MAJOR_TECH_CITIES = new Set(['toronto', 'vancouver', 'montreal', 'calgary'
 export const isServedCityService = (citySlug: string, serviceSlug: string): boolean =>
   !NICHE_SERVICES.has(serviceSlug) || MAJOR_TECH_CITIES.has(citySlug);
 
-export const EDMONTON_MESH_NOINDEX = new Set(['product-design', 'digital-marketing', 'game-development']);
+export const EDMONTON_MESH_NOINDEX = new Set(['cloud-devops', 'product-design', 'digital-marketing', 'game-development']);
 
-export const TORONTO_MESH_NOINDEX = new Set(['product-design']);
+export const TORONTO_MESH_NOINDEX = new Set(['cloud-devops', 'product-design']);
 
 /**
  * Owner decision 2026-11-27: these services are noindexed in all four mesh
  * cities (62 of 120 checked /locations URLs were left unindexed in GSC). The
  * pages stay live as noindex,follow and fall out of the sitemap.
  */
-export const MESH_NOINDEX_SERVICES = new Set(['product-design']);
+export const MESH_NOINDEX_SERVICES = new Set(['branding', 'product-design', 'cloud-devops', 'ar-vr', 'blockchain-web3', 'game-development']);
 
 /**
  * Owner decision 2026-11-29: these services are noindexed outside the six
