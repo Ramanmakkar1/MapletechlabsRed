@@ -2867,7 +2867,7 @@ export const articles: Article[] = [
       { type: 'h2', id: 'shortlist', text: 'Well-known Canadian UI/UX design studios' },
       { type: 'p', html: 'A starting shortlist, in no particular order and with no ranking, ratings or scores. Each description sticks to what the studio says about itself publicly; check its current services and recent work on its own website before you reach out.' },
       { type: 'cards', items: [
-        { title: 'Mapletech Labs', text: 'A Canadian software, app, AI and UI/UX company founded in 2018 in Edmonton, Alberta. Our product design team has designed 500+ screens and 200+ design systems, designs to WCAG 2.2 AA, and the same team can build the app or website it designs.' },
+        { title: 'Mapletech Labs', text: 'A Canadian software, app, AI and UI/UX company founded in 2018 in <a href="/locations/ui-ux-design-company-in-edmonton">Edmonton, Alberta</a>. Our product design team has designed 500+ screens and 200+ design systems, designs to WCAG 2.2 AA, and the same team can build the app or website it designs.' },
         { title: 'Konrad', text: 'Toronto-based digital agency. Known for designing and building digital products, apps and websites for large brands.' },
         { title: 'Rangle', text: 'Toronto-based digital consultancy. Known for product design and development work and for its focus on design systems.' },
         { title: 'Normative', text: 'Toronto-based design firm. Known for product and service design work grounded in research.' },
