@@ -6965,7 +6965,7 @@ export const articles: Article[] = [
         '<strong>You do not own the accounts.</strong> Domain, hosting, CMS, analytics, Search Console and source code should be in your name.',
         '<strong>No staging or redirect plan.</strong> Replacing a site that already earns traffic without 301 redirects and a review window is how companies lose rankings overnight.',
         '<strong>Accessibility and SEO “later”.</strong> Promising a fast launch now and an accessibility or SEO phase later usually means never.',
-        '<strong>No post-launch support.</strong> Browsers, CMS and security patches keep coming. Ask who handles fixes and updates after go-live.',
+        '<strong>No post-launch support.</strong> Browsers, CMS and security patches keep coming. <a href="/services/software-maintenance">Ask who handles fixes and updates after go-live</a>.',
       ] },
 
       { type: 'h2', id: 'questions', text: '10 questions to ask an Edmonton web development company' },
