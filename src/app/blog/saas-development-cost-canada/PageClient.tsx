@@ -358,7 +358,7 @@ export default function SaasDevelopmentCostCanadaClient() {
                     letterSpacing: '-0.03em', marginBottom: 24,
                   }}>The Tech Stack That Matters</h2>
                   <p style={{ fontSize: 17, color: 'var(--muted)', lineHeight: 1.8, marginBottom: 32 }}>
-                    Your technology choices at the start will define your scalability ceiling and hiring costs for years to come. At Mapletech Labs, we have settled on a stack that balances developer productivity, performance, and long-term maintainability.
+                    Your technology choices at the start will define your scalability ceiling and hiring costs for years to come. At Mapletech Labs, <Link href="/services/saas-development" style={{ color: 'inherit', textDecoration: 'none', borderBottom: '1px solid var(--line-strong)' }}>we have settled on a stack</Link> that balances developer productivity, performance, and long-term maintainability.
                   </p>
 
                   <div style={{
