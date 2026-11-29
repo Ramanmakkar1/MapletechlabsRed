@@ -2233,7 +2233,7 @@ export const articles: Article[] = [
 
       { type: 'h2', id: 'hidden-costs', text: 'Hidden maintenance costs' },
       { type: 'ul', items: [
-        'App Store and Google Play policy updates, such as new privacy labels, target SDK levels or account deletion rules, that must be met before your next release.',
+        '<a href="/services/mobile-app-development">App Store and Google Play policy updates</a>, such as new privacy labels, target SDK levels or account deletion rules, that must be met before your next release.',
         'API deprecations from payment, mapping, social login or AI providers, which force code changes on their schedule, not yours.',
         'SSL certificates, domain renewals and DNS services, which are small but break the product if they lapse.',
         'Third-party SaaS fees for email delivery, error tracking, analytics, search and authentication, which often rise as your user base grows.',
