@@ -8,6 +8,7 @@ import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { FaqSchema } from '@/components/ServiceSchema';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle } from '@/lib/seo/title';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 import CalculatorClient from './CalculatorClient';
 import ToolServiceCta from '@/components/ToolServiceCta';
 
@@ -67,7 +68,7 @@ const a: CSSProperties = { color: 'var(--brand)', fontWeight: 600 };
 export default function InHouseVsAgencyPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(webAppJsonLd) }} />
       <BreadcrumbSchema items={[
         { position: 1, name: 'Home', item: canonicalUrl('/') },
         { position: 2, name: 'Tools', item: canonicalUrl('/tools') },
