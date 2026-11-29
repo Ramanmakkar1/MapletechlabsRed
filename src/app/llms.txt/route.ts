@@ -114,6 +114,7 @@ function buildText(): string {
   out.push(...lines([
     link('Contact', '/contact', `${BUSINESS.telephone} · ${BUSINESS.email}`),
     link('About', '/about'),
+    link('Founder: Raman Makkar', '/about/raman-makkar'),
   ]));
   // Not in the sitemap (it is an AI-assistant index), so emit it directly.
   out.push(`- [Full entity and buyer-guide index](${canonicalUrl('/llms-full.txt')})`);
