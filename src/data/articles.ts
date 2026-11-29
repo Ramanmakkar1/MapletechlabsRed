@@ -2799,7 +2799,7 @@ export const articles: Article[] = [
         { term: 'Data handling and privacy', text: 'Who can access personal information during the build, where it is stored and how it is protected. Our <a href="/blog/app-privacy-compliance-canada">privacy compliance checklist for Canadian apps</a> covers what to plan for.' },
         { term: 'Confidentiality', text: 'Both sides agree to keep each other&rsquo;s business information, plans and data private, during the project and after it ends.' },
         { term: 'Termination and handover', text: 'How either side can end the contract, what you pay for work done to that point, and what the vendor must hand over: code, designs, documentation, credentials and access.' },
-        { term: 'Support and maintenance terms', text: 'What happens after the warranty period, how support requests are handled and what it costs. Our <a href="/blog/software-maintenance-cost-canada">software maintenance cost guide</a> explains typical options.' },
+        { term: 'Support and maintenance terms', text: 'What happens after the warranty period, <a href="/services/software-maintenance">how support requests are handled</a> and what it costs. Our <a href="/blog/software-maintenance-cost-canada">software maintenance cost guide</a> explains typical options.' },
       ] },
 
       { type: 'h2', id: 'red-flags', text: 'Red flags' },
