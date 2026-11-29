@@ -5,7 +5,6 @@ import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 import { articles } from '@/data/articles';
-import { isCityListicleSlug } from '@/lib/seo/listicles';
 import { isIndexableSitemapPath } from '@/lib/seo/indexability';
 
 const TITLE = 'Software, AI & App Development Blog | Mapletech Labs';
@@ -47,7 +46,7 @@ const jsonLd = {
       '@type': 'ItemList',
       '@id': `${canonicalUrl('/blog')}#list`,
       itemListElement: articles
-        .filter((a) => !isCityListicleSlug(a.slug) && isIndexableSitemapPath(`/blog/${a.slug}`))
+        .filter((a) => isIndexableSitemapPath(`/blog/${a.slug}`))
         .map((a, i) => ({
           '@type': 'ListItem',
           position: i + 1,
