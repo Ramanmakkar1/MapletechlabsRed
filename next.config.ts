@@ -191,11 +191,15 @@ const nextConfig: NextConfig = {
     ];
     const priority: [string, string][] = [['ai-ml', 'ai-development'], ['saas-development', 'saas-development'], ['mobile-app-development', 'app-development'], ['web-development', 'web-development'], ['digital-marketing', 'seo'], ['product-design', 'ui-ux-design']];
     const mobileAppCities = new Set(['edmonton', 'calgary', 'toronto', 'vancouver']);
+    const meshIndexCities = new Set(['edmonton', 'calgary', 'toronto', 'vancouver']);
+    const demandSlugs = new Set(['ai-development-company-in-regina', 'app-development-company-in-victoria', 'app-development-company-in-brampton']);
     // App-development keyword pages for those four cities canonicalise to
     // /services/mobile-app-development/<city> (owner decision), so point the 301s there.
-    const meshDestination = (c: string, kw: string) =>
-      kw === 'seo' ? '/services/digital-marketing/seo-services' : kw === 'app-development' && mobileAppCities.has(c) ? `/services/mobile-app-development/${c}` : `/locations/${kw}-company-in-${c}`;
-    const serviceCityMeshRedirects = cityHubs.flatMap(c => priority.map(([svc, kw]) => ({ source: `/locations/${c}/${svc}`, destination: meshDestination(c, kw), statusCode: 301 as const })));
+    // Other cities land on /services/<svc> (indexable) unless the keyword page is
+    // indexable (meshIndexCities) or in the demand list.
+    const meshDestination = (c: string, svc: string, kw: string) =>
+      kw === 'seo' ? '/services/digital-marketing/seo-services' : kw === 'app-development' && mobileAppCities.has(c) ? `/services/mobile-app-development/${c}` : meshIndexCities.has(c) || demandSlugs.has(`${kw}-company-in-${c}`) ? `/locations/${kw}-company-in-${c}` : `/services/${svc}`;
+    const serviceCityMeshRedirects = cityHubs.flatMap(c => priority.map(([svc, kw]) => ({ source: `/locations/${c}/${svc}`, destination: meshDestination(c, svc, kw), statusCode: 301 as const })));
     // Niche services (blockchain-web3, ar-vr, game-development) are not in the priority
     // keyword list. For non-major cities, their /locations/<city>/<service> mesh pages
     // are not indexable and return errors. Redirect them to the core service page.
@@ -211,9 +215,9 @@ const nextConfig: NextConfig = {
     // old French URLs redirect in ONE hop instead of chaining through /fr/:path*
     // (e.g. /fr/locations/calgary/digital-marketing -> /locations/seo-company-in-calgary).
     const legacyFrSources = new Set(legacyFrRedirects.map(({ source }) => source));
-    const frServiceCityMeshRedirects = cityHubs.flatMap(c => priority.map(([svc, kw]) => ({ source: `/fr/locations/${c}/${svc}`, destination: meshDestination(c, kw), statusCode: 301 as const }))).filter(({ source }) => !legacyFrSources.has(source));
+    const frServiceCityMeshRedirects = cityHubs.flatMap(c => priority.map(([svc, kw]) => ({ source: `/fr/locations/${c}/${svc}`, destination: meshDestination(c, svc, kw), statusCode: 301 as const }))).filter(({ source }) => !legacyFrSources.has(source));
     const frCityLandingRedirects = cityHubs.map(c => ({ source: `/fr/locations/${c}`, destination: `/locations/software-development-company-in-${c}`, statusCode: 301 as const }));
-    const frKeywordRedirects = cityHubs.flatMap(c => priority.map(([, kw]) => ({ source: `/fr/locations/${kw}-company-in-${c}`, destination: meshDestination(c, kw), statusCode: 301 as const }))).filter(({ source }) => !legacyFrSources.has(source));
+    const frKeywordRedirects = cityHubs.flatMap(c => priority.map(([svc, kw]) => ({ source: `/fr/locations/${kw}-company-in-${c}`, destination: meshDestination(c, svc, kw), statusCode: 301 as const }))).filter(({ source }) => !legacyFrSources.has(source));
     return [
       // /services/web-development/saas-platforms merged into /services/saas-development (owner decision).
       { source: '/services/web-development/saas-platforms', destination: '/services/saas-development', statusCode: 301 as const },

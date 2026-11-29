@@ -20,6 +20,9 @@ const oneHopRedirects = [
   ['/locations/edmonton/web-development', '/locations/web-development-company-in-edmonton'],
   ['/locations/montreal/digital-marketing', '/services/digital-marketing/seo-services'],
   ['/fr/locations/ottawa/digital-marketing', '/services/digital-marketing/seo-services'],
+  ['/locations/winnipeg/ai-ml', '/services/ai-ml'],
+  ['/locations/regina/ai-ml', '/locations/ai-development-company-in-regina'],
+  ['/fr/locations/ui-ux-design-company-in-halifax', '/services/product-design'],
 ] as const;
 
 test('legacy French and service-city URLs each have one 301 to their final English page', async () => {
