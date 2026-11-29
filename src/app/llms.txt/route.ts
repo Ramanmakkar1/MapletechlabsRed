@@ -93,7 +93,7 @@ function buildText(): string {
     const city = cities.find(x => x.slug === c.citySlug)?.name ?? c.citySlug;
     return link(`${c.label} in ${city}`, `/locations/${slug}`);
   })));
-  out.push(...lines(webDesignCombos.map(c => link(`Web Design Company in ${cities.find(x => x.slug === c.citySlug)?.name ?? c.citySlug}`, `/locations/${c.slug}`))));
+  out.push(...lines(webDesignCombos.filter(c => isIndexableHref(`/locations/${c.slug}`)).map(c => link(`Web Design Company in ${cities.find(x => x.slug === c.citySlug)?.name ?? c.citySlug}`, `/locations/${c.slug}`))));
   out.push('');
   out.push('## Case studies');
   out.push('');
