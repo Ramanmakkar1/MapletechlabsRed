@@ -7431,7 +7431,7 @@ export const articles: Article[] = [
         { term: 'Data, privacy and release needs', text: 'Sensitive data, security review, accessibility, store requirements and a more involved launch plan need to be scoped rather than assumed.' },
         { term: 'Post-launch ownership', text: 'Budget for monitoring, bug fixes, OS updates and new features after launch. Ask which work is included in the warranty and what support costs afterward.' },
       ] },
-      { type: 'p', html: 'The ranges above are the same approved ranges used in our <a href="/blog/app-development-companies-calgary">Canadian app buyer guidance</a>. A credible quote should explain where your scope sits inside a range and what would move it, instead of promising a fixed number before discovery.' },
+      { type: 'p', html: 'The ranges above are the same approved ranges used in our <a href="/blog/app-development-companies-canada">Canadian app buyer guidance</a>. A credible quote should explain where your scope sits inside a range and what would move it, instead of promising a fixed number before discovery.' },
 
       { type: 'h2', id: 'ownership-support', text: 'Ownership and support questions to ask' },
       { type: 'ul', items: [
