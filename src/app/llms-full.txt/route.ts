@@ -89,7 +89,7 @@ function buildText(): string {
 
   out.push('## Software development by city');
   out.push('');
-  out.push(...lines(cities.map(c =>
+  out.push(...lines(cities.filter(c => isIndexableHref(`/locations/software-development-company-in-${c.slug}`)).map(c =>
     link(`Software Development Company in ${c.name}`, `/locations/software-development-company-in-${c.slug}`)
   )));
   out.push('');
