@@ -1204,7 +1204,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'Not every business needs a <a href="/services/web-development">custom-coded website</a>, and a good partner will tell you so. The honest framing:' },
       { type: 'cards', items: [
         { title: 'Template / website builder', text: 'Fine for a simple brochure site on a tight budget. Fast and cheap, but limited in performance, flexibility and how far it can grow with you.' },
-        { title: 'CMS (e.g. WordPress)', text: 'The right middle ground for content-heavy sites a non-technical team needs to update often. Flexible and familiar, but only as fast and secure as it is built and maintained.' },
+        { title: 'CMS (e.g. WordPress)', text: 'The right middle ground for <a href="/services/wordpress-cms">content-heavy sites a non-technical team needs to update often</a>. Flexible and familiar, but only as fast and secure as it is built and maintained.' },
         { title: 'Custom build', text: 'Worth it when performance, a distinctive design, complex functionality or scale matter — a <a href="/services/web-development/nextjs-development">modern framework build</a> gives you speed, control and a site that is a genuine business asset.' },
       ] },
       { type: 'p', html: 'A company that only ever recommends its single favourite approach, regardless of your situation, is optimising for itself. One that asks what you need first is the one to trust.' },
