@@ -2415,7 +2415,7 @@ export const articles: Article[] = [
         '<strong>Approval gates.</strong> Require a human to approve high-value or irreversible actions such as payments, deletions, contract changes or customer-facing messages.',
         '<strong>Limits and guardrails.</strong> Set caps on amounts, volumes, recipients and retries, and define what the agent must never do even if asked.',
         '<strong>Audit trail.</strong> Record who or what acted, on which record, with which inputs and result, so a decision can be reviewed and reversed.',
-        '<strong>Identity and access.</strong> Decide whether the agent acts as itself or on behalf of a user, and how permissions are removed when a person leaves.',
+        '<strong>Identity and access.</strong> Decide whether the agent <a href="/services/saas-development/auth-sso">acts as itself or on behalf of a user</a>, and how permissions are removed when a person leaves.',
       ] },
       { type: 'callout', tone: 'muted', title: 'Design the stop button first', text: 'Before launch, agree how to pause the agent, revoke its access and reverse a bad action. A workflow that cannot be stopped safely is not ready for production, however good the demo looks.' },
 
