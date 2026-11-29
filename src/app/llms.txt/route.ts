@@ -1,11 +1,12 @@
 import { cities } from '@/data/cities';
 import { industries } from '@/data/industries';
 import { PROJECT_PRICING } from '@/data/pricing';
-import { DEMAND_LOCATION_SLUGS, PRIORITY_SERVICES, getServiceCityCombo, serviceCityHref } from '@/data/serviceCity';
+import { DEMAND_LOCATION_SLUGS, PRIORITY_SERVICES, getServiceCityCombo, serviceCityHref, webDesignCombos } from '@/data/serviceCity';
 import { services } from '@/data/services';
 import { work } from '@/data/work';
 import { AWARDS, BUSINESS, HQ_ADDRESS, LOCAL_BUSINESS_AREA_SERVED } from '@/lib/seo/business';
 import { canonicalUrl } from '@/lib/seo/canonical';
+import { isIndexableHref } from '@/lib/seo/indexability';
 import { SITEMAP_CHILDREN, subserviceSitemapEntries } from '@/lib/sitemap-data';
 import { getServiceBreadcrumbs } from '@/data/breadcrumbs';
 
@@ -76,7 +77,7 @@ function buildText(): string {
   out.push('');
   out.push('## Cities served');
   out.push('');
-  out.push(...lines(cities.map(c => link(`Software Development Company in ${c.name}`, `/locations/software-development-company-in-${c.slug}`))));
+  out.push(...lines(cities.filter(c => isIndexableHref(`/locations/software-development-company-in-${c.slug}`)).map(c => link(`Software Development Company in ${c.name}`, `/locations/software-development-company-in-${c.slug}`))));
   out.push(...lines([link('All locations', '/locations')]));
   out.push('');
   out.push('## Service and city pages');
@@ -92,6 +93,7 @@ function buildText(): string {
     const city = cities.find(x => x.slug === c.citySlug)?.name ?? c.citySlug;
     return link(`${c.label} in ${city}`, `/locations/${slug}`);
   })));
+  out.push(...lines(webDesignCombos.map(c => link(`Web Design Company in ${cities.find(x => x.slug === c.citySlug)?.name ?? c.citySlug}`, `/locations/${c.slug}`))));
   out.push('');
   out.push('## Case studies');
   out.push('');
