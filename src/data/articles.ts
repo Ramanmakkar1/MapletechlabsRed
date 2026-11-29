@@ -2131,7 +2131,7 @@ export const articles: Article[] = [
         { term: 'Consent and purpose', text: 'Know why you collect each piece of personal information, tell users in plain language, and get meaningful consent. Record what each user agreed to and when, and let them change their mind.' },
         { term: 'Data minimization', text: 'Collect only what the feature actually needs, keep it only as long as you need it, and set retention rules that delete or anonymize old data automatically.' },
         { term: 'Privacy by default', text: 'Under Law 25, products should offer the most privacy-protective settings by default. Optional tracking and profiling should stay off until the user turns them on.' },
-        { term: 'Privacy impact assessments', text: 'Law 25 expects a privacy impact assessment for projects that acquire, develop or overhaul a system involving personal information. Even where it is not required, a short assessment during discovery maps data flows and risks before code is written.' },
+        { term: 'Privacy impact assessments', text: 'Law 25 expects a privacy impact assessment for projects that acquire, develop or overhaul a system involving personal information. Even where it is not required, <a href="/services/software-discovery">a short assessment during discovery</a> maps data flows and risks before code is written.' },
       ] },
 
       { type: 'h2', id: 'data-residency', text: 'Where your data lives' },
