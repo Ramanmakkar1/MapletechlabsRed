@@ -7608,11 +7608,11 @@ export const articles: Article[] = [
       { type: 'ul', items: [
         'Number of platforms: one responsive web app is cheaper than iOS plus Android, and cross-platform sits between the two.',
         'Accounts, payments and integrations: each external system adds design, testing and failure handling.',
-        'Design depth: a template-level interface costs far less than custom interaction design and accessibility work.',
+        'Design depth: a template-level interface costs far less than <a href="/services/product-design">custom interaction design and accessibility work</a>.',
         'Data and migration: moving existing records, cleaning them and keeping systems in sync is often underestimated.',
         'Compliance and security: privacy, consent, health or financial requirements add review and documentation.',
         'App-store overhead: store accounts, review cycles, screenshots, privacy declarations and ongoing OS updates.',
-        'Support after launch: monitoring, bug fixes, OS changes and new features are a continuing cost, not a one-off.',
+        '<a href="/services/software-maintenance">Support after launch</a>: monitoring, bug fixes, OS changes and new features are a continuing cost, not a one-off.',
       ] },
       { type: 'p', html: 'For published ranges and what is included, see our <a href="/pricing">pricing guidance</a>. Treat any quote that lists only a total, without a written scope and assumptions, as not comparable to another quote.' },
 
