@@ -5,6 +5,7 @@ import { serviceBreadcrumbSchema, serviceHubSchema } from '@/lib/seo/serviceHubS
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const TITLE = 'SaaS Development Company in Canada';
 const DESCRIPTION = 'SaaS development company in Canada: MVP launch, multi-tenant architecture, subscription billing and SSO for startups. Book a free strategy call.';
@@ -36,8 +37,8 @@ const breadcrumbSchema = serviceBreadcrumbSchema({ slug: 'saas-development', lab
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbSchema) }} />
       <PageClient />
     </>
   );
