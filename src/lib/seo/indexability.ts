@@ -107,6 +107,8 @@ export const NOINDEX_PATHS = new Set([
 export function isIndexableSitemapPath(pathname: string): boolean {
   if (NON_INDEXABLE_PATHS.has(pathname)) return false;
   if (NOINDEX_PATHS.has(pathname)) return false;
+  const lower = pathname.toLowerCase();
+  if (lower.includes('themailsignature') || lower.includes('socialapp')) return false;
 
   // /blog/app-development-companies-edmonton sets no robots noindex and uses a
   // self canonical, so it stays indexable even though its slug looks like a
