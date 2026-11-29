@@ -5,6 +5,7 @@ import { serviceBreadcrumbSchema, serviceHubSchema } from '@/lib/seo/serviceHubS
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const TITLE = 'Mobile App Development Company in Canada';
 const DESCRIPTION = 'Mobile app development company in Canada: iOS, Android, Flutter and React Native apps from an Edmonton team, with 300+ apps shipped. Free consultation.';
@@ -36,8 +37,8 @@ const breadcrumbSchema = serviceBreadcrumbSchema({ slug: 'mobile-app-development
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbSchema) }} />
       <PageClient />
     </>
   );
