@@ -6,6 +6,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { caseStudyMedia } from '@/data/media';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const NAME = 'Fintech AI Trading Platform';
 const TITLE = 'Fintech Trading Platform Case Study: 99.99% Uptime';
@@ -72,7 +73,7 @@ export default function Page() {
       <BreadcrumbSchema items={getCaseStudyBreadcrumbs(NAME, SLUG)} />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
       <PageClient />
     </>
