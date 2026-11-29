@@ -34,12 +34,10 @@ const nextConfig: NextConfig = {
   // templates and measuring the full server render (7-10 s) as the response
   // time, because the old one-week window let those pages expire in place.
   expireTime: 31536000,
+  // No remotePatterns: every image on the site is a local file served through
+  // next/image (local /logos and /images paths), so no remote host is needed.
   images: {
     formats: ['image/avif', 'image/webp'],
-    remotePatterns: [
-      { protocol: 'https', hostname: 'logo.clearbit.com', pathname: '/**' },
-      { protocol: 'https', hostname: 'cdn.simpleicons.org', pathname: '/**' },
-    ],
   },
   async headers() {
     return [
