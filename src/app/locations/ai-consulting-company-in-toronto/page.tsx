@@ -3,6 +3,7 @@ import PageClient, { FAQS } from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { localServiceSchema } from '@/lib/seo/business';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 export const dynamic = 'force-static';
 export const revalidate = 31536000;
@@ -78,7 +79,7 @@ export default function Page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([localBusinessSchema, serviceSchema, breadcrumbSchema, faqSchema]) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd([localBusinessSchema, serviceSchema, breadcrumbSchema, faqSchema]) }}
       />
       <PageClient />
     </>
