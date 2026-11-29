@@ -47,6 +47,16 @@ export function canonicalUrl(input: string): string {
 }
 
 /**
+ * Self-referencing canonical for a page's own route path (e.g. "/services/ai-ml"
+ * or "/blog/my-post"). Thin wrapper over canonicalUrl so page metadata has one
+ * named helper for "my own canonical" and the origin/path rules stay in this
+ * file.
+ */
+export function getCanonicalUrl(path: string): string {
+  return canonicalUrl(path);
+}
+
+/**
  * False on Vercel preview/development deployments and when NEXT_PUBLIC_NOINDEX
  * is "1"; true otherwise (including plain self-hosted production builds).
  */

@@ -96,6 +96,10 @@ export const NOINDEX_PATHS = new Set([
   '/blog/top-seo-companies-canada',
   '/blog/top-software-development-companies-canada',
   '/blog/web-development-companies-toronto',
+  // Owner rule 2026-11-04: these two sites keep their noindex until Raman moves
+  // them to their new domains.
+  '/themailsignature',
+  '/socialapp',
 ]);
 
 /**
