@@ -1293,7 +1293,7 @@ export const SERVICE_CITY_LOCAL: Record<string, ServiceCityLocal> = {
   'web-development-company-in-edmonton': {
     title: 'Web Development Company in Edmonton | Web Apps & Portals',
     description:
-      'Web development company in Edmonton: Mapletech Labs builds web apps, portals and e-commerce sites from our Edmonton head office. Fixed CAD price, free quote.',
+      'Software and web development company in Edmonton. Mapletech Labs builds web apps, portals and custom software at our Edmonton head office. Fixed price.',
     answer: 'Mapletech Labs is a web development company in Edmonton, building web apps, portals, e-commerce stores, AI systems and the custom software behind them for Edmonton companies. You get a fixed scope and price before work starts, senior engineers writing your code, and in-person workshops at your office.',
     intro: 'Mapletech Labs is headquartered in Edmonton, Alberta, so when you hire us for custom software or web development you are working with a local team at our head office, not a sales desk for developers somewhere else. We build fast, SEO-ready business websites, e-commerce stores, web apps and custom software for Edmonton companies, public bodies and growing teams across the city. You talk directly to the senior engineers who write the code, you get a fixed scope and price before work starts, and you can reach us on +1-403-604-8692.',
     customSoftware: {
