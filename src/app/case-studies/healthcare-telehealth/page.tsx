@@ -6,6 +6,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { caseStudyMedia } from '@/data/media';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const NAME = 'HIPAA-Compliant Telehealth Platform';
 const TITLE = 'Telehealth Platform Case Study: 200K+ Patient Sessions';
@@ -71,7 +72,7 @@ export default function Page() {
       <BreadcrumbSchema items={getCaseStudyBreadcrumbs(NAME, SLUG)} />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
       <PageClient />
     </>
