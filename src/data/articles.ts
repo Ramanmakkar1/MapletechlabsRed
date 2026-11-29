@@ -4278,7 +4278,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'Every iOS and Android release can break something, so a company with no support offer is planning to walk away. Ask what happens after launch:' },
       { type: 'ul', items: [
         'Who monitors crashes, performance and store reviews, and how fast they respond.',
-        'What is included in the first 30 to 90 days, and what a support retainer costs after that.',
+        'What is included in the first 30 to 90 days, and what <a href="/services/software-maintenance">a support retainer</a> costs after that.',
         'How OS updates, security patches and dependency upgrades are handled.',
         'How new features are scoped and priced once the app is live.',
       ] },
