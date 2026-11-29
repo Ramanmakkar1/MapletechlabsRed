@@ -5739,7 +5739,7 @@ export const articles: Article[] = [
         '<strong>Chatbot on your own documents (RAG), with sources, access control and hand-off:</strong> about CAD $15,000&ndash;$50,000.',
         '<strong>Custom model training:</strong> starts around CAD $75,000.',
       ] },
-      { type: 'p', html: 'These are planning ranges, not quotes. Messy or scattered documents, integrations with older field or ERP systems, strict Canadian hosting and human review steps all add scope. Discovery should surface them before you sign, so they do not arrive later as change orders.' },
+      { type: 'p', html: 'These are planning ranges, not quotes. Messy or scattered documents, integrations with older field or ERP systems, strict Canadian hosting and human review steps all add scope. <a href="/services/software-discovery">Discovery should surface them</a> before you sign, so they do not arrive later as change orders.' },
 
       { type: 'h2', id: 'funding', text: 'SR&ED and IRAP funding for AI projects' },
       { type: 'p', html: 'Some AI projects involve genuine technical uncertainty, such as whether a model can reach a usable accuracy on your data. That work may qualify for federal and Alberta research and development support. Routine configuration of an off-the-shelf chatbot usually does not.' },
