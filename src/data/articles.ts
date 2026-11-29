@@ -6953,7 +6953,7 @@ export const articles: Article[] = [
       { type: 'h2', id: 'speed-accessibility-seo', text: 'Speed, accessibility and SEO basics' },
       { type: 'p', html: 'These are not optional add-ons for an Edmonton business site — they decide whether people stay, whether procurement teams take you seriously and whether you show up when someone searches in the capital region:' },
       { type: 'ul', items: [
-        '<strong>Core Web Vitals and mobile performance.</strong> Most local searches happen on phones. Images, fonts and scripts should be chosen so pages load quickly on Alberta mobile networks, not only on office Wi‑Fi.',
+        '<strong>Core Web Vitals and mobile performance.</strong> Most local searches happen on phones. Images, fonts and scripts should be chosen so pages <a href="/services/wordpress-cms/site-speed-optimisation">load quickly on Alberta mobile networks</a>, not only on office Wi‑Fi.',
         '<strong>Accessibility (WCAG).</strong> Keyboard navigation, screen-reader labels, colour contrast and clear form errors matter for public-sector and healthcare buyers and for every visitor. Building accessibility in is cheaper than fixing it after launch.',
         '<strong>SEO foundations.</strong> One clear topic per page, unique titles and descriptions, clean URLs, internal links from blog and location content to service pages, valid Organization or LocalBusiness and Service schema, and indexing in both Google and Bing. Technical SEO pairs with the local and regional content strategy in our <a href="/blog/seo-companies-edmonton">Edmonton SEO buyer’s guide</a>.',
       ] },
