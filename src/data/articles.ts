@@ -3021,7 +3021,7 @@ export const articles: Article[] = [
       { type: 'checks', items: [
         { term: 'Senior engineers on your account', text: 'You should talk to the people who will design and build the system, not only a sales layer. Ask who owns architecture decisions and who you call when scope changes.' },
         { term: 'Fixed scope and price in CAD', text: 'For a defined first release, a fixed scope and fixed price in Canadian dollars before coding starts limits surprise invoices. Time-and-materials can work when the product will change every sprint, but then you need demos and budget tracking every week.' },
-        { term: 'Canadian data residency', text: 'If your customers, regulators or contracts require it, data and backups should stay in Canadian cloud regions. List every third-party service that touches personal or operational data.' },
+        { term: 'Canadian data residency', text: 'If your customers, regulators or contracts require it, data and backups should stay in <a href="/services/cloud-devops/aws-architecture">Canadian cloud regions</a>. List every third-party service that touches personal or operational data.' },
         { term: 'You own the code and IP', text: 'Repositories, cloud accounts, domains and designs should be in your name from day one. The contract should assign custom work to you on payment, not leave it on the vendor’s servers.' },
         { term: 'Post-launch support', text: 'Launch is not the end. Ask who handles hosting, <a href="/services/software-maintenance">security updates, bug fixes and new features</a>, and how that is priced after go-live.' },
       ] },
