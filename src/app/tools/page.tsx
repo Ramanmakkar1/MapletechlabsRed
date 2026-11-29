@@ -6,6 +6,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle } from '@/lib/seo/title';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const TITLE = 'Free Software Planning Tools (Canada)';
 const DESCRIPTION = 'Free tools for teams planning software: estimate app or website cost in CAD, check your SR&ED range, and compare in-house vs agency. See our services.';
@@ -62,7 +63,7 @@ const itemListJsonLd = {
 export default function ToolsPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(itemListJsonLd) }} />
       <BreadcrumbSchema items={[
         { position: 1, name: 'Home', item: canonicalUrl('/') },
         { position: 2, name: 'Tools', item: URL },
