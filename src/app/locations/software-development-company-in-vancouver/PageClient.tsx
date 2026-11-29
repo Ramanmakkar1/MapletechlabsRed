@@ -69,7 +69,7 @@ export default function PageClient() {
   return (
     <LocationPageTemplate
       slug="vancouver"
-      copy={{ badge: 'Software development in Vancouver', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Vancouver</span></>, desc: <>Vancouver is a global powerhouse in gaming, film VFX, and clean technology. Home to EA, Relic Entertainment, and a booming PropTech scene, we build custom software for companies bridging Pacific Rim trade and West Coast innovation.</> }}
+      copy={{ badge: 'Software development in Vancouver', title: <>Software Development Company in <span style={{ color: 'var(--brand)' }}>Vancouver</span></>, desc: <>Mapletech Labs is a Canadian software development company building custom web, mobile and AI software for Vancouver and BC businesses. Vancouver is a global powerhouse in gaming, film VFX, and clean technology. Home to EA, Relic Entertainment, and a booming PropTech scene, we build custom software for companies bridging Pacific Rim trade and West Coast innovation.</> }}
       heroStats={heroStats}
       services={services}
       numbers={{ title: "Vancouver & British Columbia by the Numbers", sub: "Building world-class software on Canada's Pacific gateway.", stats: numbers }}
