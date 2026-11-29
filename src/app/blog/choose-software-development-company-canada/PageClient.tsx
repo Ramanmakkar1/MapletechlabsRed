@@ -408,7 +408,7 @@ export default function ChooseSoftwareDevelopmentCompanyCanadaClient() {
                     </p>
                     {[
                       { title: 'Fixed-Price Transparency', desc: 'Every project comes with a detailed SOW, milestone payments, and a hard budget ceiling. No hourly surprises. No scope creep without formal approval.' },
-                      { title: 'Edmonton-Based, Canada-Wide', desc: 'Headquartered in Edmonton with 12 offices across Canada — Toronto, Vancouver, Calgary, Montreal, Ottawa, and more. Your project is built on Canadian soil by Canadian developers.' },
+                      { title: 'Edmonton-Based, Canada-Wide', desc: <><Link href="/locations/software-development-company-in-edmonton" style={{ color: 'inherit', textDecoration: 'none', borderBottom: '1px solid var(--line-strong)' }}>Headquartered in Edmonton</Link> with 12 offices across Canada — Toronto, Vancouver, Calgary, Montreal, Ottawa, and more. Your project is built on Canadian soil by Canadian developers.</> },
                       { title: '300+ Successful Launches', desc: 'We have shipped over 300 bespoke products across fintech, healthcare, e-commerce, logistics, and SaaS. We bring deep domain expertise to every engagement.' },
                       { title: 'Full-Stack, In-House Team', desc: 'Every developer, designer, QA engineer, and project manager is a full-time Mapletech employee. We never outsource. Your team is our team.' },
                       { title: 'Post-Launch Partnership', desc: 'We do not disappear after deployment. Our maintenance packages include SLA-backed support, performance monitoring, security updates, and ongoing feature development.' },
