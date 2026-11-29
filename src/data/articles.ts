@@ -4370,7 +4370,7 @@ export const articles: Article[] = [
         '<strong>Design.</strong> User flows, wireframes and <a href="/services/product-design/prototyping">a clickable prototype tested with real users</a> before development, plus a design system that maps directly to code.',
         '<strong>Build.</strong> Short sprints with working builds on your own devices every week or two, code in a repository you own, and honest updates when something takes longer than planned.',
         '<strong>QA.</strong> Testing on real iOS and Android devices, offline and poor-network cases, accessibility checks and security review, not just a quick click-through before launch.',
-        '<strong>Launch and support.</strong> App Store and Google Play submission under your accounts, crash and analytics monitoring, and a clear plan and price for bug fixes, OS updates and new features after go-live.',
+        '<strong>Launch and support.</strong> App Store and Google Play submission under your accounts, crash and analytics monitoring, and <a href="/services/software-maintenance">a clear plan and price for bug fixes, OS updates and new features</a> after go-live.',
       ] },
 
       { type: 'h2', id: 'pricing', text: 'Typical app development costs in Canada' },
