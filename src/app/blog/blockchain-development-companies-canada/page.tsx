@@ -6,6 +6,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const TITLE = 'Blockchain Development Companies in Canada: Top 10';
 const DESCRIPTION = 'The best blockchain and Web3 development companies in Canada for 2026, compared on services and track record, plus how to choose the right partner.';
@@ -58,7 +59,7 @@ export default function Page() {
       <BreadcrumbSchema items={getBlogBreadcrumbs(TITLE, SLUG)} />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
       <PageClient />
     </>
