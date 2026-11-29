@@ -7419,7 +7419,7 @@ export const articles: Article[] = [
         '<strong>UX design and prototyping.</strong> Map the key journeys, test wireframes and <a href="/services/product-design/prototyping">create a clickable prototype</a> before development. Account for accessibility, empty states, errors and offline behaviour where relevant.',
         '<strong>Development.</strong> Work in short sprints with working builds, code review, a repository you can access and a clear process for scope changes.',
         '<strong>QA and release readiness.</strong> Test on real devices and networks, cover authentication and integrations, review performance and accessibility, and prepare App Store and Google Play materials.',
-        '<strong>Launch and support.</strong> Release through accounts you control, monitor crashes and analytics, handle store feedback, and agree the warranty, OS updates, bug fixes and feature work before go-live.',
+        '<strong>Launch and support.</strong> Release through accounts you control, <a href="/services/software-maintenance">monitor crashes and analytics</a>, handle store feedback, and agree the warranty, OS updates, bug fixes and feature work before go-live.',
       ] },
       { type: 'p', html: 'A useful proposal names deliverables and decision points in each stage. Mapletech Labs describes its mobile process as discovery, UX and prototyping, agile development, QA and performance, then launch and growth; the <a href="/services/mobile-app-development">mobile app service page</a> lets buyers compare the delivery model.' },
 
