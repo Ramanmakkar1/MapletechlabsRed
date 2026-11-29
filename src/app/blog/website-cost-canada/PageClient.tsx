@@ -405,7 +405,7 @@ export default function WebsiteCostCanadaClient() {
                       letterSpacing: '-0.03em', marginBottom: 16, position: 'relative', zIndex: 1,
                     }}>Why Mapletech Labs Uses Next.js for Every Project</h2>
                     <p style={{ fontSize: 16, color: 'var(--body)', lineHeight: 1.8, marginBottom: 16, position: 'relative', zIndex: 1 }}>
-                      At Mapletech Labs, we build every website on Next.js, the React-based framework used by Netflix, Nike, Twitch, and the Washington Post. This is not a trend-chasing decision. It is a strategic one based on measurable outcomes:
+                      At Mapletech Labs, <Link href="/services/web-development/nextjs-development" style={{ color: 'inherit', textDecoration: 'none', borderBottom: '1px solid var(--line-strong)' }}>we build every website on Next.js</Link>, the React-based framework used by Netflix, Nike, Twitch, and the Washington Post. This is not a trend-chasing decision. It is a strategic one based on measurable outcomes:
                     </p>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: 10, position: 'relative', zIndex: 1 }}>
                       {[
