@@ -5,6 +5,7 @@ import { serviceBreadcrumbSchema, serviceHubSchema } from '@/lib/seo/serviceHubS
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const TITLE = 'AR & VR Development Company in Canada';
 const DESCRIPTION = 'AR and VR development in Canada from an Edmonton-based team: mobile AR, WebXR, Apple Vision Pro and industrial training apps. Book a free consultation.';
@@ -36,8 +37,8 @@ const breadcrumbSchema = serviceBreadcrumbSchema({ slug: 'ar-vr', label: 'AR & V
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbSchema) }} />
       <PageClient />
     </>
   );
