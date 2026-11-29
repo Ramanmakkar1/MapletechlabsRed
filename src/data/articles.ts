@@ -7415,7 +7415,7 @@ export const articles: Article[] = [
 
       { type: 'h2', id: 'process', text: 'What discovery to launch should look like' },
       { type: 'ol', items: [
-        '<strong>Discovery and strategy.</strong> Clarify users, business goals, launch scope, integrations, privacy needs, device requirements and success measures. The output should be a written product and technical brief.',
+        '<strong>Discovery and strategy.</strong> Clarify users, business goals, launch scope, integrations, privacy needs, device requirements and success measures. The output should be <a href="/services/software-discovery">a written product and technical brief</a>.',
         '<strong>UX design and prototyping.</strong> Map the key journeys, test wireframes and <a href="/services/product-design/prototyping">create a clickable prototype</a> before development. Account for accessibility, empty states, errors and offline behaviour where relevant.',
         '<strong>Development.</strong> Work in short sprints with working builds, code review, a repository you can access and a clear process for scope changes.',
         '<strong>QA and release readiness.</strong> Test on real devices and networks, cover authentication and integrations, review performance and accessibility, and prepare App Store and Google Play materials.',
