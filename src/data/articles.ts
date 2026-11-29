@@ -5136,7 +5136,7 @@ export const articles: Article[] = [
         'Separate native iOS and Android apps: about CAD $75,000&ndash;$340,000, roughly 16&ndash;32 weeks.',
         'Canadian onshore development rates typically run about $100&ndash;$200 per hour.',
       ] },
-      { type: 'p', html: 'Budget for running costs too: app store fees, cloud hosting, monitoring and ongoing feature updates continue after launch. Payment integrations, health-data workflows and links to legacy back-office systems add scope, so include them in discovery rather than as change orders later.' },
+      { type: 'p', html: 'Budget for running costs too: app store fees, cloud hosting, monitoring and ongoing feature updates continue after launch. Payment integrations, health-data workflows and <a href="/services/software-development/legacy-software-modernization">links to legacy back-office systems</a> add scope, so include them in discovery rather than as change orders later.' },
 
       { type: 'h2', id: 'red-flags', text: 'Red flags when hiring an app development company' },
       { type: 'ul', items: [
