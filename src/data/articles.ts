@@ -1201,7 +1201,7 @@ export const articles: Article[] = [
     ],
     body: [
       { type: 'h2', id: 'custom-vs-template', text: 'Custom, template or CMS — what you actually need' },
-      { type: 'p', html: 'Not every business needs a custom-coded website, and a good partner will tell you so. The honest framing:' },
+      { type: 'p', html: 'Not every business needs a <a href="/services/web-development">custom-coded website</a>, and a good partner will tell you so. The honest framing:' },
       { type: 'cards', items: [
         { title: 'Template / website builder', text: 'Fine for a simple brochure site on a tight budget. Fast and cheap, but limited in performance, flexibility and how far it can grow with you.' },
         { title: 'CMS (e.g. WordPress)', text: 'The right middle ground for content-heavy sites a non-technical team needs to update often. Flexible and familiar, but only as fast and secure as it is built and maintained.' },
@@ -1218,7 +1218,7 @@ export const articles: Article[] = [
         { term: 'You own it', text: 'Your domain, hosting, code and content should be yours, with no lock-in that holds your site hostage if you ever change partners.' },
       ] },
       { type: 'h2', id: 'cost', text: 'What a website costs in Canada in 2026' },
-      { type: 'p', html: 'As rough but honest benchmarks: a professional <strong>small-business marketing site</strong> in Canada generally runs from around CAD $5,000 to $25,000; a larger site with <strong>custom design and functionality</strong> commonly lands between CAD $25,000 and $75,000; and a complex <strong>web application</strong> goes well beyond that. Bargain-basement quotes usually mean a template filled in quickly, offshore work with little oversight, or corners cut on exactly the performance and SEO standards above. Our detailed <a href="/blog/website-cost-canada">website cost guide for Canada</a> breaks the numbers down further.' },
+      { type: 'p', html: 'As rough but honest benchmarks: a professional <strong>small-business marketing site</strong> in Canada generally runs from around CAD $5,000 to $25,000; a larger site with <strong>custom design and functionality</strong> commonly lands between CAD $25,000 and $75,000; and a complex <a href="/services/web-development/enterprise-portals"><strong>web application</strong></a> goes well beyond that. Bargain-basement quotes usually mean a template filled in quickly, offshore work with little oversight, or corners cut on exactly the performance and SEO standards above. Our detailed <a href="/blog/website-cost-canada">website cost guide for Canada</a> breaks the numbers down further.' },
       { type: 'h2', id: 'red-flags', text: 'Red flags to watch for' },
       { type: 'ul', items: [
         'A price quoted before anyone has understood your goals or content.',
