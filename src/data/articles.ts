@@ -3893,7 +3893,7 @@ export const articles: Article[] = [
       ] },
 
       { type: 'h2', id: 'how-we-work', text: 'How Mapletech Labs works with Canadian companies' },
-      { type: 'p', html: 'Mapletech Labs was founded in 2018 and is headquartered in Edmonton, Alberta. Our team handles SEO, Google Ads, Meta ads, social media, content and tracking together, and because we also build websites, we can fix the landing pages and technical problems that hold campaigns back. We work on monthly retainers with a written scope and clear reporting, and we do not use multi-year lock-ins.' },
+      { type: 'p', html: 'Mapletech Labs was founded in 2018 and is headquartered in Edmonton, Alberta. Our team handles SEO, Google Ads, Meta ads, social media, content and tracking together, and because we also <a href="/services/web-development">build websites</a>, we can fix the landing pages and technical problems that hold campaigns back. We work on monthly retainers with a written scope and clear reporting, and we do not use multi-year lock-ins.' },
       { type: 'callout', tone: 'brand', title: 'Talk to a digital marketing team about your market', text: 'See how we structure the work on our <a href="/services/digital-marketing">digital marketing services</a> page, or explore our city pages for <a href="/locations/digital-marketing-agency-in-edmonton">Edmonton</a>, <a href="/locations/digital-marketing-agency-in-calgary">Calgary</a>, <a href="/locations/digital-marketing-agency-in-toronto">Toronto</a> and <a href="/locations/digital-marketing-agency-in-vancouver">Vancouver</a>. You can also call us on <a href="tel:+14036048692">+1-403-604-8692</a>.' },
     ],
     keyTakeaways: [
