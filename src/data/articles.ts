@@ -7632,7 +7632,7 @@ export const articles: Article[] = [
       ] },
 
       { type: 'h2', id: 'next-step', text: 'How to get an accurate quote' },
-      { type: 'p', html: 'Bring the workflow you want to improve, the people who will use it, the systems it must connect to and your budget range. A short discovery turns that into a scope, a platform recommendation and a price you can compare. If you already know you need a mobile app, see our <a href="/services/mobile-app-development">mobile app development services</a>; if the product is primarily a browser-based platform, start with <a href="/services/web-development">web development</a>.' },
+      { type: 'p', html: 'Bring the workflow you want to improve, the people who will use it, the systems it must connect to and your budget range. <a href="/services/software-discovery">A short discovery</a> turns that into a scope, a platform recommendation and a price you can compare. If you already know you need a mobile app, see our <a href="/services/mobile-app-development">mobile app development services</a>; if the product is primarily a browser-based platform, start with <a href="/services/web-development">web development</a>.' },
       { type: 'callout', tone: 'brand', title: 'Talk through your project', text: 'Review our <a href="/pricing">pricing guidance</a>, then <a href="/contact">contact Mapletech Labs</a> with your use case and we will recommend a web, cross-platform or native approach and scope the first release.' },
     ],
     keyTakeaways: [
