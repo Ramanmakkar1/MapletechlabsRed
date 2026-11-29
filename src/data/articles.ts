@@ -2599,7 +2599,7 @@ export const articles: Article[] = [
       { type: 'p', html: 'Software work that often fits includes:' },
       { type: 'ul', items: [
         'Designing a new algorithm or data structure because existing ones could not meet a performance, accuracy or memory target.',
-        'Making a system work at a scale or speed where known architectures failed, and showing why through testing.',
+        'Making a system work <a href="/services/cloud-devops/performance-scaling">at a scale or speed where known architectures failed</a>, and showing why through testing.',
         'Building <a href="/services/ai-ml/predictive-analytics">machine learning models</a> or data pipelines where it was unclear whether the approach could reach the required results.',
         'Integrating with hardware, <a href="/services/software-development/legacy-software-modernization">legacy systems</a> or protocols whose behaviour was undocumented and had to be worked out by experiment.',
       ] },
