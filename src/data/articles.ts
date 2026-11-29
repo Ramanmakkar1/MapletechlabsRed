@@ -2951,7 +2951,7 @@ export const articles: Article[] = [
       { type: 'h2', id: 'cost-drivers', text: 'The five things that drive UI/UX design cost' },
       { type: 'p', html: 'Two products with the same number of screens can differ by several times in design cost. These are the levers that move the price the most:' },
       { type: 'checks', items: [
-        { term: 'User research', text: 'Interviews, analytics review and competitor analysis before any screens are drawn. More users, more markets and more decision-stakes mean more research time. This is the first thing cut when a quote is rushed.' },
+        { term: 'User research', text: '<a href="/services/product-design/ui-ux-strategy">Interviews, analytics review and competitor analysis</a> before any screens are drawn. More users, more markets and more decision-stakes mean more research time. This is the first thing cut when a quote is rushed.' },
         { term: 'Wireframes and flows', text: 'Low-fidelity layouts of every key screen and flow. The more complex the user journeys (checkouts, dashboards, multi-step forms), the more wireframe work it takes to get the structure right cheaply.' },
         { term: 'Design system', text: 'A library of reusable components, colours, type styles and spacing tokens. A one-off MVP needs little; a product that will grow across screens and teams needs a real system, which is the main step up in price.' },
         { term: 'Number of screens', text: 'The most direct driver. Every additional screen, state and responsive breakpoint adds design time. A 15-screen MVP and a 60-screen platform are not the same job, even if both are &ldquo;an app.&rdquo;' },
