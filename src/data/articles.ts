@@ -3023,7 +3023,7 @@ export const articles: Article[] = [
         { term: 'Fixed scope and price in CAD', text: 'For a defined first release, a fixed scope and fixed price in Canadian dollars before coding starts limits surprise invoices. Time-and-materials can work when the product will change every sprint, but then you need demos and budget tracking every week.' },
         { term: 'Canadian data residency', text: 'If your customers, regulators or contracts require it, data and backups should stay in Canadian cloud regions. List every third-party service that touches personal or operational data.' },
         { term: 'You own the code and IP', text: 'Repositories, cloud accounts, domains and designs should be in your name from day one. The contract should assign custom work to you on payment, not leave it on the vendor’s servers.' },
-        { term: 'Post-launch support', text: 'Launch is not the end. Ask who handles hosting, security updates, bug fixes and new features, and how that is priced after go-live.' },
+        { term: 'Post-launch support', text: 'Launch is not the end. Ask who handles hosting, <a href="/services/software-maintenance">security updates, bug fixes and new features</a>, and how that is priced after go-live.' },
       ] },
       { type: 'p', html: 'Edmonton runs on Mountain Time. A partner headquartered here shares your business day; a Canadian team elsewhere can still work well with planned overlap and occasional in-person workshops. What matters is a named senior contact and honest answers about who does the work.' },
 
