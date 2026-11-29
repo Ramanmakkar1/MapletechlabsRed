@@ -6955,7 +6955,7 @@ export const articles: Article[] = [
       { type: 'ul', items: [
         '<strong>Core Web Vitals and mobile performance.</strong> Most local searches happen on phones. Images, fonts and scripts should be chosen so pages <a href="/services/wordpress-cms/site-speed-optimisation">load quickly on Alberta mobile networks</a>, not only on office Wi‑Fi.',
         '<strong>Accessibility (WCAG).</strong> Keyboard navigation, screen-reader labels, colour contrast and clear form errors matter for public-sector and healthcare buyers and for every visitor. Building accessibility in is cheaper than fixing it after launch.',
-        '<strong>SEO foundations.</strong> One clear topic per page, unique titles and descriptions, clean URLs, internal links from blog and location content to service pages, valid Organization or LocalBusiness and Service schema, and indexing in both Google and Bing. Technical SEO pairs with the local and regional content strategy in our <a href="/blog/seo-companies-edmonton">Edmonton SEO buyer’s guide</a>.',
+        '<strong>SEO foundations.</strong> One clear topic per page, unique titles and descriptions, clean URLs, internal links from blog and location content to service pages, valid Organization or LocalBusiness and Service schema, and indexing in both Google and Bing. <a href="/services/digital-marketing/seo-services">Technical SEO</a> pairs with the local and regional content strategy in our <a href="/blog/seo-companies-edmonton">Edmonton SEO buyer’s guide</a>.',
       ] },
 
       { type: 'h2', id: 'red-flags', text: 'Red flags when hiring a web development company' },
