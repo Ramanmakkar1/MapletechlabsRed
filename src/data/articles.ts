@@ -404,7 +404,7 @@ export const articles: Article[] = [
         '<strong>Marketplace back-office in a box.</strong> Every new marketplace rebuilds payments, payouts, disputes and trust from scratch. A toolkit that ships that plumbing is a durable pick-and-shovel business.',
         '<strong>Sustainability and emissions reporting for mid-market firms.</strong> Reporting requirements are tightening and enterprise tools are too heavy for mid-market companies. A right-sized product for a specific sector fits a real, growing mandate.',
         '<strong>Practice management for an underserved profession.</strong> Look past doctors and lawyers to the professions everyone forgets — dietitians, inspectors, translators, surveyors. Each has real workflow needs and little good software.',
-        '<strong>AI-native internal tools platform.</strong> Most companies run on a mess of spreadsheets and one-off scripts. A platform that lets non-engineers build safe, governed internal tools — with the guardrails real businesses need — rides the same wave as agentic AI.',
+        '<strong>AI-native internal tools platform.</strong> Most companies run on a mess of spreadsheets and one-off scripts. A platform that lets non-engineers build <a href="/services/web-development/enterprise-portals">safe, governed internal tools</a> — with the guardrails real businesses need — rides the same wave as agentic AI.',
       ] },
       { type: 'callout', tone: 'muted', title: 'One honest caveat', text: 'A market gap is necessary but not sufficient. Every idea here has a version that fails through poor execution, wrong pricing or an unreachable buyer. The list points at where to look; the discipline of validating before building is what turns a direction into a business.' },
 
