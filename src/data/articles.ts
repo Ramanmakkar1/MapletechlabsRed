@@ -1760,7 +1760,7 @@ export const articles: Article[] = [
         { title: 'Steamclock Software', text: 'Founded in Vancouver. Focuses on designing and building native iOS and Android apps.' },
         { title: 'Atimi Software', text: 'Founded in Vancouver. Focuses on mobile app development for businesses and media companies.' },
         { title: 'Two Tall Totems', text: 'Founded in Vancouver. Focuses on mobile and web app design and development.' },
-        { title: 'Mapletech Labs', text: 'A Canadian software company headquartered in Edmonton, Alberta. Serves Vancouver and BC clients remotely or on site, across custom software, web, mobile, SaaS and AI projects.' },
+        { title: 'Mapletech Labs', text: 'A Canadian <a href="/locations/software-development-company-in-edmonton">software company headquartered in Edmonton</a>, Alberta. Serves Vancouver and BC clients remotely or on site, across custom software, web, mobile, SaaS and AI projects.' },
       ] },
       { type: 'p', html: 'See how we work with Vancouver businesses on our <a href="/locations/software-development-company-in-vancouver">Vancouver software development</a> page, or go straight to our <a href="/services/mobile-app-development/vancouver">app development company in Vancouver</a> and <a href="/locations/ai-development-company-in-vancouver">AI development in Vancouver</a> pages.' },
 
