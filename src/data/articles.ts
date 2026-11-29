@@ -5964,7 +5964,7 @@ export const articles: Article[] = [
         '<strong>Chatbot on your own documents (RAG):</strong> about CAD $15,000&ndash;$50,000.',
         '<strong>Custom model training:</strong> starts around CAD $75,000.',
       ] },
-      { type: 'p', html: 'These are not quotes. Many data sources, messy or scanned documents, older systems to connect and strict Canadian hosting all add scope. A focused first chatbot usually takes weeks rather than months when your documents are already in good shape. Discovery is free, and your price is fixed before coding starts. If you are also comparing general software vendors, our <a href="/blog/software-development-companies-vancouver">guide to Vancouver software companies</a> lists the wider questions to ask.' },
+      { type: 'p', html: 'These are not quotes. Many data sources, messy or scanned documents, older systems to connect and strict Canadian hosting all add scope. A focused first chatbot usually takes weeks rather than months when your documents are already in good shape. Discovery is free, and your price is fixed before coding starts. If you are also comparing <a href="/locations/software-development-company-in-vancouver">general software vendors</a>, our <a href="/blog/software-development-companies-vancouver">guide to Vancouver software companies</a> lists the wider questions to ask.' },
 
       { type: 'h2', id: 'red-flags', text: 'Red flags to watch for' },
       { type: 'ul', items: [
