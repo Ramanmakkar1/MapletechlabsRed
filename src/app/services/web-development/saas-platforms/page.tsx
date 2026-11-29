@@ -18,11 +18,11 @@ export const metadata: Metadata = {
     images: DEFAULT_OG_IMAGES,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
-    url: 'https://mapletechlabs.ca/services/web-development/saas-platforms',
+    url: 'https://mapletechlabs.ca/services/saas-development',
     type: 'website',
   },
   alternates: {
-    canonical: canonicalUrl('/services/web-development/saas-platforms'),
+    canonical: canonicalUrl('/services/saas-development'),
   },
 };
 
