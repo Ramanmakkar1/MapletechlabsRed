@@ -6,6 +6,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 const TITLE = 'SEO Companies in Canada 2026: How the Top 10 Compare';
 const DESCRIPTION = 'A data-driven ranking of the top 10 SEO companies in Canada for 2026, with what each agency does best and how to choose the right SEO partner for you.';
@@ -60,7 +61,7 @@ export default function Page() {
       <BreadcrumbSchema items={getBlogBreadcrumbs(TITLE, SLUG)} />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
       <PageClient />
     </>
