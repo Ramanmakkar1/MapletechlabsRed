@@ -9,6 +9,7 @@ import { FaqSchema } from '@/components/ServiceSchema';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoDescription } from '@/lib/seo/description';
 import { seoTitle } from '@/lib/seo/title';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 import EstimatorClient from './EstimatorClient';
 import ToolServiceCta from '@/components/ToolServiceCta';
 
@@ -65,7 +66,7 @@ const p: CSSProperties = { fontSize: 17, color: 'var(--muted)', lineHeight: 1.8,
 export default function SredEstimatorPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(webAppJsonLd) }} />
       <BreadcrumbSchema items={[
         { position: 1, name: 'Home', item: canonicalUrl('/') },
         { position: 2, name: 'Tools', item: canonicalUrl('/tools') },
