@@ -6,6 +6,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { blogDescription, blogTitle } from '@/lib/seo/blog';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 // Render this guide at build time so the route is served as static HTML and
 // cannot fall back to a per-request render.
@@ -67,7 +68,7 @@ export default function Page() {
       <BreadcrumbSchema items={getBlogBreadcrumbs(TITLE, SLUG)} />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
       <PageClient />
     </>
