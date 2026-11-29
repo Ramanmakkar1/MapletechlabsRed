@@ -87,6 +87,7 @@ export default function TestimonialsSection() {
 
   useEffect(() => {
     // Add Review schemas for each testimonial
+    const scripts: HTMLScriptElement[] = [];
     testimonials.forEach((t) => {
       const reviewSchema = {
         "@context": "https://schema.org",
@@ -101,13 +102,24 @@ export default function TestimonialsSection() {
         },
         reviewBody: t.text,
         datePublished: t.datePublished,
+        itemReviewed: {
+          '@type': 'Organization',
+          '@id': 'https://mapletechlabs.ca/#organization',
+          name: 'Mapletech Labs',
+          url: 'https://mapletechlabs.ca',
+        },
       };
 
       const script = document.createElement('script');
       script.type = 'application/ld+json';
+      script.setAttribute('data-testimonial-review', t.name);
       script.textContent = JSON.stringify(reviewSchema);
       document.head.appendChild(script);
+      scripts.push(script);
     });
+    return () => {
+      scripts.forEach((script) => script.remove());
+    };
   }, []);
 
   return (
