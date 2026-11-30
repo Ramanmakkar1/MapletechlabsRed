@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/case-studies/real-estate-portal',
     type: 'article',
+    publishedTime: DATE,
   },
   alternates: { canonical: canonicalUrl('/case-studies/real-estate-portal') },
 };
@@ -36,8 +37,10 @@ export const metadata: Metadata = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
+  '@id': `https://mapletechlabs.ca/case-studies/${SLUG}#article`,
   headline: H1,
   isPartOf: { '@id': 'https://mapletechlabs.ca/#website' },
+  inLanguage: 'en-CA',
   description: DESCRIPTION,
   datePublished: DATE,
   dateModified: '2026-11-12',
