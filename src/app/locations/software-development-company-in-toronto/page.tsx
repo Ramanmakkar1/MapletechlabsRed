@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
-import { localServiceSchema } from '@/lib/seo/business';
+import { localServiceSchema, citySoftwareServiceNode } from '@/lib/seo/business';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
@@ -41,10 +41,21 @@ const localBusinessSchema = {
   }),
 };
 
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  ...citySoftwareServiceNode({
+    cityName: 'Toronto',
+    provinceName: 'Ontario',
+    url: 'https://mapletechlabs.ca/locations/software-development-company-in-toronto',
+    description: DESCRIPTION,
+  }),
+};
+
 export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }} />
       <PageClient />
     </>
   );
