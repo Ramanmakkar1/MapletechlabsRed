@@ -7,6 +7,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const a = getArticle('what-is-agentic-ai')!;
 const URL = `https://mapletechlabs.ca/blog/what-is-agentic-ai`;
@@ -15,6 +16,8 @@ export const metadata: Metadata = {
   title: seoTitle(a.metaTitle),
   description: seoDescription(a.metaDescription),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: ogTitle(a.metaTitle),
     description: seoDescription(a.metaDescription),
     type: 'article',
