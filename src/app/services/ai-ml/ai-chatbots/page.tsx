@@ -6,7 +6,7 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -23,6 +23,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/services/ai-ml/ai-chatbots',
     type: 'website',
+    ...OG_SITE_DEFAULTS,
   },
   alternates: {
     canonical: canonicalUrl('/services/ai-ml/ai-chatbots'),
