@@ -36,7 +36,7 @@ export default function PageClient() {
     <SubServicePageTemplate
       parent={{ href: "/services/mobile-app-development", label: "Mobile App Development" }}
       name="Cross-Platform App Development"
-      copy={{ badge: "MULTI-PLATFORM STRATEGY", title: <>Reach Every Platform with{' '} <span style={{ color: 'var(--brand)' }}>Half the Investment</span></>, desc: <>We design and build cross-platform mobile apps that deliver a native-quality experience on iOS, Android, and beyond — from a single unified team and codebase. Maximise your reach while minimising your development cost.</> }}
+      copy={{ badge: "MULTI-PLATFORM STRATEGY", title: <>Cross-Platform App Development{' '} <span style={{ color: 'var(--brand)' }}>at Half the Investment</span></>, desc: <>We design and build cross-platform mobile apps that deliver a native-quality experience on iOS, Android, and beyond — from a single unified team and codebase. Maximise your reach while minimising your development cost.</> }}
       stats={stats}
       services={services}
       steps={steps}
