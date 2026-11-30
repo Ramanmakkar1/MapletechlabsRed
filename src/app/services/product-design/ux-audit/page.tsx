@@ -61,7 +61,7 @@ export default function UxAuditPage() {
   return (
     <>
       <BreadcrumbSchema items={breadcrumbs} />
-      <ServiceSchema name="UX Audit Services Canada" serviceType="UX Audit" description={description} url={url} />
+      <ServiceSchema name="UX Audit Services" serviceType="UX Audit" description={description} url={url} />
       <FaqSchema faqs={faqs} />
       <Navbar />
       <main id="main-content">
