@@ -8,6 +8,9 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
 
+export const dynamic = 'force-static';
+export const revalidate = false;
+
 const TITLE = 'WebXR Development Services in Canada';
 const DESCRIPTION = 'WebXR development in Canada: browser-based AR/VR on any device, no install needed, with 20+ built by Mapletech Labs in Edmonton for immersive experiences.';
 
