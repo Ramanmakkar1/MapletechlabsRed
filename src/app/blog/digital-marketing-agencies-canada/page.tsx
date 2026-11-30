@@ -5,6 +5,7 @@ import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { FaqSchema } from '@/components/ServiceSchema';
 import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 
@@ -21,6 +22,8 @@ export const metadata: Metadata = {
     publishedTime: a.date,
     modifiedTime: a.dateModified,
     url: URL,
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: { canonical: canonicalUrl('/blog/digital-marketing-agencies-canada') },
 };
