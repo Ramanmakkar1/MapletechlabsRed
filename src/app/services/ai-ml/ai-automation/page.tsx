@@ -37,7 +37,7 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={'AI Automation Services Canada'}
+        name={'AI Automation Services'}
         description={description}
         url={url}
       />
