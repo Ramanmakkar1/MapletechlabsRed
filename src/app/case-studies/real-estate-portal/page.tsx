@@ -9,6 +9,7 @@ import { seoDescription } from '@/lib/seo/description';
 import { caseStudyMedia } from '@/data/media';
 
 const NAME = 'ML-Powered Real Estate Portal';
+const H1 = 'ML-Powered Real Estate Platform';
 const TITLE = 'Real Estate Portal Case Study: ML Search, 850K+ Listings';
 const DESCRIPTION = 'How Mapletech Labs built PropConnect Canada\'s real estate platform, with machine-learning recommendations across 850,000+ active listings. See the results.';
 
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'ML-Powered Real Estate Platform',
+  headline: H1,
   isPartOf: { '@id': 'https://mapletechlabs.ca/#website' },
   description: DESCRIPTION,
   datePublished: DATE,
