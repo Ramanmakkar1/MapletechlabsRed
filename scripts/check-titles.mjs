@@ -99,11 +99,11 @@ const AUDIT_PAGES = [
 ];
 const EXPECTED_AUDIT_TITLES = new Map([
   ["src/app/blog/app-development-companies-edmonton/page.tsx", "App Development Companies Edmonton 2026 | Mapletech Labs"],
-  ["src/app/blog/saas-development-cost-canada/page.tsx", "SaaS Development Cost Canada: 2026 Pricing | Mapletech Labs"],
-  ["src/app/blog/web-development-companies-toronto/page.tsx", "Web Development Companies Toronto 2026 | Mapletech Labs"],
-  ["src/app/blog/website-cost-canada/page.tsx", "Website Cost in Canada: 2026 Pricing Guide | Mapletech Labs"],
-  ["src/app/case-studies/logistics-platform/page.tsx", "Logistics Platform: 15K+ Daily Deliveries | Mapletech Labs"],
-  ["src/app/services/digital-marketing/seo-services/page.tsx", "SEO Services Canada for Business Growth | Mapletech Labs"],
+  ["src/app/blog/saas-development-cost-canada/page.tsx", "SaaS Development Cost Canada: 2026 Guide | Mapletech Labs"],
+  ["src/app/blog/web-development-companies-toronto/page.tsx", "Web Development Companies Toronto | Mapletech Labs"],
+  ["src/app/blog/website-cost-canada/page.tsx", "Website Cost in Canada 2026: Pricing Guide | Mapletech Labs"],
+  ["src/app/case-studies/logistics-platform/page.tsx", "Logistics Platform Case Study: 15K+ Daily Deliveries"],
+  ["src/app/services/digital-marketing/seo-services/page.tsx", "SEO Services in Canada for Business Growth | Mapletech Labs"],
 ]);
 const auditArticlesSrc = readFileSync(join(ROOT, "src/data/articles.ts"), "utf8");
 function articleMetaTitle(slug) {
