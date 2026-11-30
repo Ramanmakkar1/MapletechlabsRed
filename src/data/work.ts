@@ -20,17 +20,17 @@ export const work: WorkItem[] = [
     desc: 'Rebuilt a real-time trading engine from scratch — sub-50ms latency, 75K+ transactions a day, zero data loss.',
     metrics: [{ value: '75K+', label: 'daily transactions' }, { value: '99.99%', label: 'uptime' }],
     media: m('fintech-trading-platform'), href: '/case-studies/fintech-trading-platform' },
-  // OWNER DECISION: work.ts says Vancouver, but its Article JSON-LD `about` points to App Development in Calgary.
+  // OWNER DECISION: card says 'Vancouver', detail page says 'Healthcare Client · Calgary'. Raman to confirm.
   { slug: 'healthcare-telehealth', client: 'ClinicFlow Health', city: 'Vancouver', category: 'Healthcare', title: 'HIPAA-Compliant Telehealth Platform',
     desc: 'A patient platform with HIPAA and PIPEDA compliance built in from day one, serving 450K+ patient records.',
     metrics: [{ value: '450K+', label: 'patient records' }, { value: '40%', label: 'less admin overhead' }],
     media: m('healthcare-telehealth'), href: '/case-studies/healthcare-telehealth' },
-  // OWNER DECISION: work.ts says Montréal, but its JSON-LD `about` points to Web Development in Edmonton.
+  // OWNER DECISION: card says city 'Montréal' but /case-studies/ecommerce-platform says 'E-Commerce Client · Edmonton' (and its JSON-LD links Web Development in Edmonton). Raman to confirm.
   { slug: 'ecommerce-platform', client: 'NorthStar E-Commerce', city: 'Montréal', category: 'E-Commerce', title: 'Enterprise E-Commerce Redesign',
     desc: 'Redesigned checkout for 2M+ monthly visitors and lifted conversion from 2.1% to 3.8% in 90 days.',
     metrics: [{ value: '3.8%', label: 'conversion rate' }, { value: '2M+', label: 'monthly visitors' }],
     media: m('ecommerce-platform'), href: '/case-studies/ecommerce-platform' },
-  // OWNER DECISION: work.ts says Calgary; the case-study page and its JSON-LD say Vancouver. Confirm which is correct.
+  // OWNER DECISION: card says 'Calgary', detail page says 'Logistics Client · Vancouver'. Raman to confirm.
   { slug: 'logistics-platform', client: 'RouteLogic Inc.', city: 'Calgary', category: 'Logistics', title: 'Real-Time Fleet Management System',
     desc: 'IoT-integrated platform tracking 500 trucks and 15K+ daily deliveries, cutting fuel cost by 25%.',
     metrics: [{ value: '$180K', label: 'annual savings' }, { value: '25%', label: 'fuel cost reduction' }],
