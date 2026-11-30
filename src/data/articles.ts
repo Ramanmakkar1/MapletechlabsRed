@@ -3560,7 +3560,7 @@ export const articles: Article[] = [
     heroKey: 'planning',
     intro: [
       'Choose a digital marketing agency in Ottawa by testing five things: how it plans SEO, how it runs paid campaigns, what its reporting actually shows, how clearly it scopes the engagement, and what drives the budget. A good partner can explain all five in plain language and put them in writing before you sign.',
-      'This is a buyer guide, not a ranked list. It gives you a framework for comparing agencies on the work that produces enquiries, then covers the Ottawa and National Capital Region details worth asking about, the red flags to avoid, and the questions to ask in a first meeting. If search is your main channel, our <a href="/blog/top-seo-companies-canada">guide to the top SEO companies in Canada</a> goes deeper on that service.',
+      'This is a buyer guide, not a ranked list. It gives you a framework for comparing agencies on the work that produces enquiries, then covers the Ottawa and National Capital Region details worth asking about, the red flags to avoid, and the questions to ask in a first meeting. If search is your main channel, our <a href="/services/digital-marketing/seo-services">SEO services</a> page goes deeper on that service.',
     ],
     body: [
       { type: 'p', html: '<strong>Quick answer:</strong> A digital marketing agency in Ottawa costs about CAD $5,000 to $25,000 per month for a full-service package covering SEO, Google Ads and social media; single channels cost less. Choose one that puts its plan in writing, keeps accounts in your name and answers the 10 questions in this guide.' },
