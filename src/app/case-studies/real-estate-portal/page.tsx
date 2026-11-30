@@ -7,6 +7,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { caseStudyMedia } from '@/data/media';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const NAME = 'ML-Powered Real Estate Portal';
 const H1 = 'ML-Powered Real Estate Platform';
@@ -22,6 +23,8 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/case-studies/real-estate-portal',
