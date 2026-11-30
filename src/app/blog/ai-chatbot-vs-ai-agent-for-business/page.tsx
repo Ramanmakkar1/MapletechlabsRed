@@ -9,7 +9,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const a = getArticle('ai-chatbot-vs-ai-agent-for-business')!;
 const URL = `https://mapletechlabs.ca/blog/ai-chatbot-vs-ai-agent-for-business`;
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     publishedTime: a.date,
     modifiedTime: a.dateModified,
     url: URL,
+    ...OG_SITE_DEFAULTS,
   },
   alternates: { canonical: canonicalUrl('/blog/ai-chatbot-vs-ai-agent-for-business') },
 };
