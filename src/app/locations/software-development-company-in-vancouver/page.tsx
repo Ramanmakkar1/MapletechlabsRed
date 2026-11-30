@@ -15,6 +15,8 @@ export const metadata: Metadata = {
     description: 'Leading software development company in Vancouver. Custom apps, enterprise systems, AI integration. 500+ page-one rankings. Free consultation.',
     url: 'https://mapletechlabs.ca/locations/software-development-company-in-vancouver',
     type: 'website',
+    siteName: 'Mapletech Labs',
+    locale: 'en_CA',
   },
   alternates: {
     canonical: canonicalUrl('/locations/software-development-company-in-vancouver'),
