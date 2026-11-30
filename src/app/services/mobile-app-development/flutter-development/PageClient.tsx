@@ -36,7 +36,7 @@ export default function PageClient() {
     <SubServicePageTemplate
       parent={{ href: "/services/mobile-app-development", label: "Mobile App Development" }}
       name="Flutter Development"
-      copy={{ badge: "CROSS-PLATFORM NATIVE", title: <>One Codebase.{' '} <span style={{ color: 'var(--brand)' }}>Every Platform. Native Speed.</span></>, desc: <>Flutter lets us ship beautiful, high-performance apps for iOS, Android, web, and desktop from a single Dart codebase — cutting your development cost by up to 60% without sacrificing quality or native feel.</> }}
+      copy={{ badge: "CROSS-PLATFORM NATIVE", title: <>Flutter App Development:{' '} <span style={{ color: 'var(--brand)' }}>One Codebase, Every Platform</span></>, desc: <>Flutter lets us ship beautiful, high-performance apps for iOS, Android, web, and desktop from a single Dart codebase — cutting your development cost by up to 60% without sacrificing quality or native feel.</> }}
       stats={stats}
       services={services}
       steps={steps}
