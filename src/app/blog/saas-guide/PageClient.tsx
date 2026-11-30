@@ -22,7 +22,7 @@ function useReveal() {
 
 const sections = [
   { id: 'definition', title: 'What is SaaS in 2026?' },
-  { id: 'features', title: 'How SaaS Erans Money' },
+  { id: 'features', title: 'How SaaS Companies Earn Money' },
   { id: 'mistake', title: 'The Biggest Mistake' },
   { id: 'stack', title: 'Custom vs. No-Code' },
   { id: 'cost', title: 'Development Costs' },
