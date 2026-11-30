@@ -33,7 +33,7 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={'E-Commerce Development Services | Canada'}
+        name={'E-Commerce Development Services'}
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/web-development/ecommerce-systems'}
       />
