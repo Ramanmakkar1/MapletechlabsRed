@@ -150,7 +150,7 @@ export default function LocationPageTemplate(p: LocationProps) {
     '@type': 'Service',
     '@id': canonicalUrl(`/locations/software-development-company-in-${p.slug}`) + '#service',
     inLanguage: 'en-CA',
-    name: `Custom software development in ${name}`,
+    name: `Software Development Company in ${name}`,
     serviceType: 'Custom Software Development',
     provider: {
       '@type': 'Organization',
