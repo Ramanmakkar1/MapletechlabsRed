@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
-import { localServiceSchema } from '@/lib/seo/business';
+import { localServiceSchema, citySoftwareServiceNode } from '@/lib/seo/business';
 import cityDescription from '@/lib/seo/city-meta';
 import { ogTitle } from '@/lib/seo/title';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
@@ -33,10 +33,21 @@ const localBusinessSchema = {
   }),
 };
 
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  ...citySoftwareServiceNode({
+    cityName: 'Quebec City',
+    provinceName: 'Quebec',
+    url: 'https://mapletechlabs.ca/locations/software-development-company-in-quebec-city',
+    description: cityDescription('Quebec City', 'Quebec', 'Quebec City organizations'),
+  }),
+};
+
 export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }} />
       <PageClient />
     </>
   );
