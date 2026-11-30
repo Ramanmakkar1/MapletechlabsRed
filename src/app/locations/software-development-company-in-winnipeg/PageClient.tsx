@@ -67,7 +67,7 @@ export default function PageClient() {
   return (
     <LocationPageTemplate
       slug="winnipeg"
-      copy={{ badge: 'Software development in Winnipeg', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Winnipeg.</span></>, desc: <>Mapletech Labs partners with Winnipeg businesses to build custom software, mobile apps, and AI-powered solutions. From the Exchange District to Portage Avenue, we help <Link href="/locations/manitoba">Manitoba</Link> companies compete with world-class technology.</> }}
+      copy={{ badge: 'Software development in Winnipeg', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Winnipeg.</span></>, desc: <>Mapletech Labs partners with Winnipeg businesses to build custom software, mobile apps, and <Link href="/locations/ai-development-company-in-winnipeg">AI-powered solutions</Link>. From the Exchange District to Portage Avenue, we help <Link href="/locations/manitoba">Manitoba</Link> companies compete with world-class technology.</> }}
       heroStats={heroStats}
       services={services}
       whyChoose={whyChoose}
