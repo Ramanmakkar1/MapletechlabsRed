@@ -42,7 +42,8 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={TITLE}
+        name="Hyper-Casual Game Development"
+        serviceType="Hyper-casual game development"
         description={seoDescription(DESCRIPTION)}
         url={'https://mapletechlabs.ca/services/game-development/hyper-casual-games'}
       />
