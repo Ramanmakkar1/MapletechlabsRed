@@ -22,6 +22,7 @@ const META_TITLE = blogTitle(TITLE, KEYWORD, SUMMARY);
 const META_DESCRIPTION = blogDescription(DESCRIPTION, SUMMARY);
 const SLUG = 'digital-marketing-cost-canada';
 const DATE = '2026-03-10';
+const MODIFIED = '2026-03-14';
 
 export const metadata: Metadata = {
   title: seoTitle(META_TITLE),
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
     description: META_DESCRIPTION,
     type: 'article',
     publishedTime: DATE,
+    modifiedTime: MODIFIED,
     url: `https://mapletechlabs.ca/blog/${SLUG}`,
   },
   alternates: {
@@ -45,7 +47,7 @@ const jsonLd = {
   isPartOf: { '@id': 'https://mapletechlabs.ca/#website' },
   description: DESCRIPTION,
   datePublished: DATE,
-  dateModified: '2026-03-14',
+  dateModified: MODIFIED,
   author: BLOG_AUTHOR,
   image: BLOG_IMAGE,
   publisher: {
