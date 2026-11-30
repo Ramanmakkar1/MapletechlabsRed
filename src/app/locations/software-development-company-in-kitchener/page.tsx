@@ -3,6 +3,8 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { localServiceSchema } from '@/lib/seo/business';
 import cityDescription from '@/lib/seo/city-meta';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 export const dynamic = 'force-static';
 export const revalidate = 31536000;
@@ -11,6 +13,8 @@ export const metadata: Metadata = {
   title: 'Software Development Company in Kitchener',
   description: cityDescription('Kitchener', 'Ontario', 'Waterloo Region teams'),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: 'Software Development Company in Kitchener | Mapletech Labs',
     description: cityDescription('Kitchener', 'Ontario', 'Waterloo Region teams'),
     url: 'https://mapletechlabs.ca/locations/software-development-company-in-kitchener',
@@ -34,7 +38,7 @@ const localBusinessSchema = {
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(localBusinessSchema) }} />
       <PageClient />
     </>
   );
