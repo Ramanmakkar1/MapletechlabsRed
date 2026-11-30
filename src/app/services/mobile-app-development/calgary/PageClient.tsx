@@ -193,7 +193,7 @@ export default function PageClient({ faqs, contactHref }: { faqs: Faq[]; contact
               <Link href="/blog/app-development-cost-canada">
                 Canadian app development cost guide
               </Link>{' '}
-              covers pricing ranges and the main cost drivers.{' '}Before you sign with anyone, read our guide to{' '}<Link href="/blog/app-development-companies-calgary">choosing an app development company in Calgary</Link>{' '}for the questions to ask.
+              covers pricing ranges and the main cost drivers.{' '}Before you sign with anyone, read our guide to{' '}<Link href="/blog/mobile-app-development-company-canada">choosing a mobile app development company in Canada</Link>{' '}for the questions to ask.
             </p>
           </div>
         </section>
