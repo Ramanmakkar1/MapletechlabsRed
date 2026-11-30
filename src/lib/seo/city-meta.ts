@@ -15,7 +15,7 @@ export function cityDescription(cityName: string, provinceName: string, angle: s
   ];
   const candidates = leads.flatMap(lead => TAILS.map(tail => lead + tail));
   const ideal = candidates.find(c => c.length >= 140 && c.length <= 155);
-  if (ideal) return ideal;
+  if (ideal) return seoDescription(ideal);
   const fitting = candidates.filter(c => c.length <= 155).sort((a, b) => b.length - a.length)[0];
   return seoDescription(fitting ?? candidates[0]);
 }
