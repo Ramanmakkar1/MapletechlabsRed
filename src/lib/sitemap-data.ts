@@ -95,7 +95,6 @@ export const blogSlugs = [
   'ai-development-companies-vancouver',
   'ai-development-companies-montreal',
   'ai-development-companies-ottawa',
-  'ai-development-companies-canada',
   'web-development-companies-calgary',
   'web-development-companies-ottawa',
   'web-development-companies-montreal',
@@ -109,7 +108,6 @@ export const blogSlugs = [
   'digital-marketing-agencies-montreal',
   'digital-marketing-agencies-canada',
   'custom-software-development-cost-canada',
-  'digital-marketing-cost-canada',
 ];
 
 /**
