@@ -5,7 +5,7 @@ import { safeJsonLd } from '@/lib/seo/jsonLd';
 import { serviceBreadcrumbSchema, serviceHubSchema } from '@/lib/seo/serviceHubSchema';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'SEO & Digital Marketing Agency in Canada';
 const DESCRIPTION =
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/services/digital-marketing',
     type: 'website',
+    ...OG_SITE_DEFAULTS,
   },
   alternates: {
     canonical: canonicalUrl('/services/digital-marketing'),
