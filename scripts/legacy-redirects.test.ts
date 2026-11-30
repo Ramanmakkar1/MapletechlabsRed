@@ -75,6 +75,22 @@ test('legacy /app-development-company-in-saskatchewan-2 has one permanent 301 to
   assert.equal(matches[0].destination, '/services/mobile-app-development', '/app-development-company-in-saskatchewan-2 must redirect to the mobile app service page');
 });
 
+test('legacy /mobile-app-development-<city> and /web-development-<city> 301 to indexable pages', async () => {
+  const redirects = await nextConfig.redirects!();
+  const legacyCityShort: Array<[string, string]> = [
+    ['/mobile-app-development-winnipeg', '/services/mobile-app-development'],
+    ['/mobile-app-development-victoria', '/locations/app-development-company-in-victoria'],
+    ['/web-development-halifax', '/services/web-development'],
+    ['/web-development-calgary', '/locations/web-development-company-in-calgary'],
+  ];
+  for (const [source, destination] of legacyCityShort) {
+    const matches = redirects.filter((redirect) => redirect.source === source);
+    assert.equal(matches.length, 1, `${source} must have exactly one redirect rule`);
+    assert.equal(matches[0].statusCode, 301, `${source} must return a 301`);
+    assert.equal(matches[0].destination, destination, `${source} must redirect to its indexable page`);
+  }
+});
+
 test('4xx blog posts 301 to their indexable service pages', async () => {
   const redirects = await nextConfig.redirects!();
   const blogRedirects: Array<[string, string]> = [
