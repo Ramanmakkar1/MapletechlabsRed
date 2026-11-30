@@ -6,7 +6,7 @@ import { ServiceSchema } from '@/components/ServiceSchema';
 import { getServiceBreadcrumbs } from '@/data/breadcrumbs';
 import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'PPC & Google Ads Management in Canada';
 const DESCRIPTION = 'Google Ads and PPC management in Canada: Search, Shopping, Display and YouTube campaigns with a 3.5x average ROAS from a Google Premier Partner agency.';
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/services/digital-marketing/google-ads-ppc',
     type: 'website',
+    ...OG_SITE_DEFAULTS,
   },
   alternates: {
     canonical: canonicalUrl('/services/digital-marketing/google-ads-ppc'),
