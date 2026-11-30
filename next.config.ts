@@ -219,6 +219,8 @@ const nextConfig: NextConfig = {
     const frCityLandingRedirects = cityHubs.map(c => ({ source: `/fr/locations/${c}`, destination: `/locations/software-development-company-in-${c}`, statusCode: 301 as const }));
     const frKeywordRedirects = cityHubs.flatMap(c => priority.map(([svc, kw]) => ({ source: `/fr/locations/${kw}-company-in-${c}`, destination: meshDestination(c, svc, kw), statusCode: 301 as const }))).filter(({ source }) => !legacyFrSources.has(source));
     const legacyCityShortRedirects = cityHubs.flatMap(c => [...(mobileAppCities.has(c) ? [] : [{ source: `/mobile-app-development-${c}`, destination: demandSlugs.has(`app-development-company-in-${c}`) ? `/locations/app-development-company-in-${c}` : '/services/mobile-app-development', statusCode: 301 as const }]), { source: `/web-development-${c}`, destination: meshIndexCities.has(c) ? `/locations/web-development-company-in-${c}` : '/services/web-development', statusCode: 301 as const }]);
+    const explicitRootSources = new Set(['edmonton', 'toronto', 'vancouver', 'calgary', 'ottawa', 'montreal'].map(c => `/software-development-company-in-${c}`).concat(['edmonton', 'toronto', 'vancouver', 'calgary'].map(c => `/web-development-company-in-${c}`)));
+    const legacyRootKeywordRedirects = cityHubs.flatMap(c => [{ source: `/software-development-company-in-${c}`, destination: `/locations/software-development-company-in-${c}`, permanent: true }, { source: `/web-development-company-in-${c}`, destination: meshIndexCities.has(c) ? `/locations/web-development-company-in-${c}` : '/services/web-development', permanent: true }]).filter(r => !explicitRootSources.has(r.source));
     return [
       // /services/web-development/saas-platforms merged into /services/saas-development (owner decision).
       { source: '/services/web-development/saas-platforms', destination: '/services/saas-development', statusCode: 301 as const },
@@ -323,6 +325,7 @@ const nextConfig: NextConfig = {
       { source: '/mobile-app-development-toronto', destination: '/services/mobile-app-development/toronto', permanent: true },
       { source: '/mobile-app-development-vancouver', destination: '/services/mobile-app-development/vancouver', permanent: true },
       ...legacyCityShortRedirects,
+      ...legacyRootKeywordRedirects,
       { source: '/mobile-app-development-:city', destination: '/locations/app-development-company-in-:city', permanent: true },
       { source: '/web-development-:city', destination: '/locations/web-development-company-in-:city', permanent: true },
       { source: '/software-development-:city', destination: '/locations/software-development-company-in-:city', permanent: true },

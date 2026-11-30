@@ -91,6 +91,20 @@ test('legacy /mobile-app-development-<city> and /web-development-<city> 301 to i
   }
 });
 
+test('legacy /software-development-company-in-<city> and /web-development-company-in-<city> root URLs 301 to indexable pages', async () => {
+  const redirects = await nextConfig.redirects!();
+  const legacyRoot: Array<[string, string]> = [
+    ['/software-development-company-in-winnipeg', '/locations/software-development-company-in-winnipeg'],
+    ['/web-development-company-in-halifax', '/services/web-development'],
+  ];
+  for (const [source, destination] of legacyRoot) {
+    const matches = redirects.filter((redirect) => redirect.source === source);
+    assert.equal(matches.length, 1, `${source} must have exactly one redirect rule`);
+    assert.equal(matches[0].permanent, true, `${source} must be permanent`);
+    assert.equal(matches[0].destination, destination, `${source} must redirect to its indexable page`);
+  }
+});
+
 test('4xx blog posts 301 to their indexable service pages', async () => {
   const redirects = await nextConfig.redirects!();
   const blogRedirects: Array<[string, string]> = [
