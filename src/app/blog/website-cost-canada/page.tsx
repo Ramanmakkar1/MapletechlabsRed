@@ -57,7 +57,7 @@ const jsonLd = {
 export default function Page() {
   return (
     <>
-      <BreadcrumbSchema items={getBlogBreadcrumbs(TITLE, SLUG)} />
+      <BreadcrumbSchema items={getBlogBreadcrumbs('How Much Does a Custom Website Cost in Canada?', SLUG)} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
