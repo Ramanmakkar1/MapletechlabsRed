@@ -36,7 +36,7 @@ export default function PageClient() {
     <SubServicePageTemplate
       parent={{ href: "/services/digital-marketing", label: "Digital Marketing" }}
       name="Performance Analytics"
-      copy={{ badge: "DIGITAL MARKETING", title: <>Analytics That <span style={{ color: 'var(--brand)' }}>Drive Decisions</span></>, desc: <>GA4 setup, conversion tracking, attribution modelling, and real-time dashboards — giving you the data clarity to make confident marketing decisions and reduce wasted spend.</> }}
+      copy={{ badge: "DIGITAL MARKETING", title: <>Marketing Analytics That <span style={{ color: 'var(--brand)' }}>Drive Decisions</span></>, desc: <>GA4 setup, conversion tracking, attribution modelling, and real-time dashboards — giving you the data clarity to make confident marketing decisions and reduce wasted spend.</> }}
       stats={stats}
       services={services}
       steps={steps}
