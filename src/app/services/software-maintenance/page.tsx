@@ -8,7 +8,7 @@ import { FaqSchema, ServiceSchema } from '@/components/ServiceSchema';
 import FinalCta from '@/components/home/FinalCta';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle } from '@/lib/seo/title';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const PATH = '/services/software-maintenance';
 const TITLE = 'Software Maintenance Services Canada';
@@ -50,6 +50,7 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: DESCRIPTION,
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     images: DEFAULT_OG_IMAGES,
     title: `${TITLE} | Mapletech Labs`,
     description: DESCRIPTION,
