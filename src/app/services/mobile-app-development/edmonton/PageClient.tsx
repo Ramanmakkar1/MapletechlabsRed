@@ -128,7 +128,7 @@ export default function PageClient({ faqs, contactHref }: { faqs: Faq[]; contact
             <h2 style={h2}>App types and platforms we build</h2>
             <p style={body}>
               The platform choice follows the product, not the other way around. We build native apps when a product
-              depends on deep device access, and cross-platform apps when both stores and a tighter budget matter more.
+              depends on deep device access, and <Link href="/services/mobile-app-development/cross-platform-apps">cross-platform apps</Link> when both stores and a tighter budget matter more.
               Read the full{' '}
               <Link href="/services/mobile-app-development">mobile app development service</Link> for capabilities
               across every platform.
