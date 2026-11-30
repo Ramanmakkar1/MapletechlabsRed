@@ -1,5 +1,6 @@
 import { BLOG_AUTHOR, BLOG_IMAGE } from '@/lib/seo/business';
 import { Metadata } from 'next';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import PageClient from './PageClient';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
@@ -28,6 +29,8 @@ export const metadata: Metadata = {
   title: seoTitle(META_TITLE),
   description: META_DESCRIPTION,
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: ogTitle(META_TITLE),
     description: META_DESCRIPTION,
     type: 'article',
