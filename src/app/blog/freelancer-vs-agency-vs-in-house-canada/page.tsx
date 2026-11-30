@@ -8,6 +8,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { OG_SITE_DEFAULTS, DEFAULT_OG_IMAGES } from '@/lib/seo/og';
 
 const TITLE = 'Freelancer vs Agency vs In-House Developers in Canada (2026)';
 const H1 = 'Freelancer vs Agency vs In-House Team in Canada (2026)';
@@ -66,7 +67,10 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     type: 'article',
     publishedTime: DATE,
-    modifiedTime: DATE,    url: `https://mapletechlabs.ca/blog/${SLUG}`,
+    modifiedTime: DATE,
+    url: `https://mapletechlabs.ca/blog/${SLUG}`,
+    images: DEFAULT_OG_IMAGES,
+    ...OG_SITE_DEFAULTS,
   },
   alternates: {
     canonical: canonicalUrl(`/blog/${SLUG}`),
