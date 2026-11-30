@@ -32,7 +32,7 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={'Infrastructure as Code Services | Terraform'}
+        name={'Infrastructure as Code Services'}
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/cloud-devops/infrastructure-as-code'}
       />
