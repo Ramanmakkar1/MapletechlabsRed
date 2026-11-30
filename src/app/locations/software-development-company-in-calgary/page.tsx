@@ -3,6 +3,7 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { localServiceSchema } from '@/lib/seo/business';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 
 export const dynamic = 'force-static';
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: 'Software Development Company in Calgary | Mapletech Labs',
     description: DESCRIPTION,
     url: 'https://mapletechlabs.ca/locations/software-development-company-in-calgary',
