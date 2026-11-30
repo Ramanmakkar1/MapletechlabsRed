@@ -126,8 +126,8 @@ export function middleware(req: NextRequest) {
       res.headers.set('CDN-Cache-Control', serviceOrLocation ? STATIC_SERVICE_LOCATION_CDN_CACHE : STATIC_TEMPLATE_CDN_CACHE);
     } else {
       res.headers.set('Cache-Control', HTML_CACHE);
-      if (pathname !== '/blog/app-development-companies-edmonton' && isCityListiclePath(pathname)) res.headers.set('X-Robots-Tag', 'noindex, follow');
     }
+    if (pathname !== '/blog/app-development-companies-edmonton' && isCityListiclePath(pathname)) res.headers.set('X-Robots-Tag', 'noindex, follow');
     return res;
   }
 
