@@ -185,7 +185,11 @@ export default function PageClient({ faqs, contactHref }: { faqs: Faq[]; contact
               <Link href="/locations/software-development-company-in-vancouver">
                 software development company in Vancouver
               </Link>{' '}
-              page for the wider engineering service, or{' '}
+              page for the wider engineering service, our{' '}
+              <Link href="/locations/app-development-company-in-victoria">
+                mobile app development in Victoria, BC
+              </Link>{' '}
+              page for Vancouver Island projects, or{' '}
               <Link href={contactHref}>talk to us about your app project</Link>.
             </p>
             <p style={{ ...body, marginTop: 12 }}>
