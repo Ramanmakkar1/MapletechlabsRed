@@ -4,6 +4,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { localServiceSchema, citySoftwareServiceNode } from '@/lib/seo/business';
 import cityDescription from '@/lib/seo/city-meta';
 import { ogTitle } from '@/lib/seo/title';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 export const dynamic = 'force-static';
@@ -15,6 +16,8 @@ export const metadata: Metadata = {
   title: TITLE,
   description: cityDescription('Quebec City', 'Quebec', 'Quebec City organizations'),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: ogTitle(TITLE),
     description: cityDescription('Quebec City', 'Quebec', 'Quebec City organizations'),
     url: 'https://mapletechlabs.ca/locations/software-development-company-in-quebec-city',
