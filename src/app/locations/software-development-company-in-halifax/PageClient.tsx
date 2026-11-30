@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import LocationPageTemplate from '@/components/page/LocationPageTemplate';
 
 const pair = (xs: [string, string][]) => xs.map(([value, label]) => ({ value, label }));
@@ -69,7 +70,7 @@ export default function PageClient() {
   return (
     <LocationPageTemplate
       slug="halifax"
-      copy={{ badge: 'Software development in Halifax', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Halifax.</span></>, desc: <>Mapletech Labs empowers Halifax businesses with custom software, mobile applications, and AI-driven solutions. Anchored in Atlantic Canada&apos;s innovation hub, we help companies from the waterfront to the Halifax Innovation District scale with technology.</> }}
+      copy={{ badge: 'Software development in Halifax', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Halifax.</span></>, desc: <>Mapletech Labs empowers Halifax businesses with custom software, mobile applications, and AI-driven solutions. Anchored in <Link href="/locations/nova-scotia">Atlantic Canada</Link>&apos;s innovation hub, we help companies from the waterfront to the Halifax Innovation District scale with technology.</> }}
       heroStats={heroStats}
       services={services}
       whyChoose={whyChoose}
