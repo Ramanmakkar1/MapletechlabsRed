@@ -7,6 +7,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'App Development Cost in Canada 2026: Full Pricing Guide';
 const DESCRIPTION = 'What mobile app development costs in Canada in 2026: CAD price ranges for simple to complex iOS and Android apps, what drives cost, and how to budget.';
@@ -24,6 +25,8 @@ export const metadata: Metadata = {
     publishedTime: DATE,
     modifiedTime: '2026-02-05',
     url: `https://mapletechlabs.ca/blog/${SLUG}`,
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: canonicalUrl(`/blog/${SLUG}`),
