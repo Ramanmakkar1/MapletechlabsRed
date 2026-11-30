@@ -1,6 +1,7 @@
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { LOCAL_BUSINESS_AREA_SERVED } from '@/lib/seo/business';
 import { services } from '@/data/services';
+import { PROJECT_PRICING } from '@/data/pricing';
 
 const SUB_SERVICE_FOLDERS: Record<string, string[]> = {
   'web-development': [
@@ -84,12 +85,38 @@ export function serviceHubSchema(opts: {
     serviceType,
     description,
     url: canonicalUrl(`/services/${slug}`),
-    provider: { '@id': 'https://mapletechlabs.ca/#organization' },
+    provider: {
+      '@type': 'Organization',
+      '@id': 'https://mapletechlabs.ca/#organization',
+      name: 'Mapletech Labs',
+      url: 'https://mapletechlabs.ca',
+    },
     areaServed: [
       { '@type': 'Country', name: 'Canada' },
       ...LOCAL_BUSINESS_AREA_SERVED,
     ],
   };
+
+  // Real CAD price ranges for the hubs that have pricing data, mirroring the
+  // Service schema builder so hub pages carry the same offers as their subs.
+  const PRICING_KEYS: Record<string, (keyof typeof PROJECT_PRICING)[]> = {
+    'web-development': ['website', 'webapp'],
+    'mobile-app-development': ['mobile'],
+    'saas-development': ['saas'],
+    'ai-ml': ['ai'],
+    'software-development': ['webapp', 'saas'],
+  };
+  const pricingKeys = PRICING_KEYS[slug];
+  if (pricingKeys) {
+    const ranges = pricingKeys.map((key) => PROJECT_PRICING[key]);
+    schema.offers = {
+      '@type': 'AggregateOffer',
+      priceCurrency: 'CAD',
+      lowPrice: Math.min(...ranges.map((range) => range.low)),
+      highPrice: Math.max(...ranges.map((range) => range.high)),
+      offerCount: ranges.length,
+    };
+  }
 
   if (sub.length > 0) {
     schema.hasOfferCatalog = {
