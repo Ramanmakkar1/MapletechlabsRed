@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     type: 'article',
     publishedTime: DATE,
-    url: `https://mapletechlabs.ca/blog/${SLUG}`,
+    modifiedTime: DATE,    url: `https://mapletechlabs.ca/blog/${SLUG}`,
   },
   alternates: {
     canonical: canonicalUrl(`/blog/${SLUG}`),
