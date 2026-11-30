@@ -16,11 +16,11 @@ export const BLOG_SERVICE_CTA: Record<string, BlogServiceCtaData> = {
   'freelancer-vs-agency-vs-in-house-canada': { href: '/services/software-development', label: 'custom software development services' },
   'saas-development-cost-canada': { href: '/services/saas-development', label: 'SaaS development services' },
   'saas-guide': { href: '/services/saas-development', label: 'SaaS development services' },
-  'software-development-companies-calgary': { href: '/services/software-development', label: 'custom software development services' },
+  'software-development-companies-calgary': { href: '/locations/software-development-company-in-calgary', label: 'software development services in Calgary' },
   'top-10-unicorn-apps-2026': { href: '/services/mobile-app-development', label: 'mobile app development services' },
   'top-seo-companies-canada': { href: '/services/digital-marketing/seo-services', label: 'SEO services' },
   'top-software-development-companies-canada': { href: '/services/software-development', label: 'custom software development services' },
-  'web-development-companies-toronto': { href: '/services/web-development', label: 'web development services' },
+  'web-development-companies-toronto': { href: '/locations/web-development-company-in-toronto', label: 'web development services in Toronto' },
   'website-cost-canada': { href: '/services/web-development', label: 'web development services' },
 };
 
