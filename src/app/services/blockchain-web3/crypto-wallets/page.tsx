@@ -33,7 +33,7 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={TITLE}
+        name={'Crypto Wallet Development'}
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/blockchain-web3/crypto-wallets'}
       />
