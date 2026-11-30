@@ -12,6 +12,7 @@ import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { BUSINESS, localBusinessNode } from '@/lib/seo/business';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import { services } from '@/data/services';
 import { cities } from '@/data/cities';
 import { SERVICE_PROJECT_TYPE } from '@/lib/enquiryContext';
@@ -27,10 +28,12 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/contact',
     type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: canonicalUrl('/contact'),
