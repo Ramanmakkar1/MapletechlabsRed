@@ -9,7 +9,7 @@ import CTASection from '@/components/CTASection';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoDescription } from '@/lib/seo/description';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'Software Discovery Sprint for Product Teams in Canada';
 const OG_TITLE = ogTitle(TITLE);
@@ -54,6 +54,7 @@ export const metadata: Metadata = {
   description: seoDescription(DESCRIPTION),
   openGraph: {
     images: DEFAULT_OG_IMAGES,
+    ...OG_SITE_DEFAULTS,
     title: OG_TITLE,
     description: seoDescription(DESCRIPTION),
     url: URL,
