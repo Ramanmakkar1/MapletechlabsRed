@@ -4177,7 +4177,7 @@ export const SERVICE_CITY_LOCAL: Record<string, ServiceCityLocal> = {
   },
   'ai-development-company-in-winnipeg': {
     title: 'Custom AI Development in Winnipeg',
-    description: 'AI development for Winnipeg businesses: custom chatbots, LLM features and automation at a fixed CAD price from our Edmonton team. Get a free quote.',
+    description: 'Custom AI development in Winnipeg: chatbots, LLM features and workflow automation built on your data, at a fixed CAD price from our Edmonton team.',
     answer: 'Mapletech Labs provides custom AI development in Winnipeg, building chatbots, LLM features and workflow automation for local businesses. You get a working pilot on your own data, a fixed CAD price and senior engineers who stay on the project through launch.',
     intro: 'Mapletech Labs is a Canadian AI development team headquartered in Edmonton. We work remotely with Winnipeg businesses and do not have a Winnipeg office. Winnipeg is one hour ahead of Edmonton, so our working days overlap closely. You have direct access to the senior engineers building your solution, and we agree on a fixed scope and price in CAD before work begins. Call +1-403-604-8692 to discuss your project.',
     sections: [
