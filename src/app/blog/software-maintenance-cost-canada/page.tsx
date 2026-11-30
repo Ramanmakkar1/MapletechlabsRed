@@ -7,6 +7,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const source = getArticle('software-maintenance-cost-canada')!;
 const a = {
@@ -22,8 +23,10 @@ export const metadata: Metadata = {
   title: seoTitle(a.metaTitle),
   description: seoDescription(a.metaDescription),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     title: ogTitle(a.metaTitle),
     description: seoDescription(a.metaDescription),
+    images: DEFAULT_OG_IMAGES,
     type: 'article',
     publishedTime: a.date,
     modifiedTime: a.dateModified,
