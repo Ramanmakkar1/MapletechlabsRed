@@ -154,9 +154,7 @@ function buildLocationPage(slug: string): LocationPageData | null {
 
   const crossLink = ownerPage
     ? undefined
-    : slug === 'web-development-company-in-edmonton'
-      ? { before: 'Need custom software beyond a website? See our ', href: '/locations/software-development-company-in-edmonton', linkLabel: 'Custom Software Development in Edmonton' }
-      : slug === `web-design-company-in-${combo.citySlug}`
+    : slug === `web-design-company-in-${combo.citySlug}`
         ? { before: 'Need a web app, portal or custom integrations as well? See our ', href: indexableLinkHref(`/locations/web-development-company-in-${combo.citySlug}`), linkLabel: `Web Development Company in ${data.cityName}` }
         : slug === `web-development-company-in-${combo.citySlug}` && (WEB_DESIGN_CITIES as readonly string[]).includes(combo.citySlug)
           ? { before: 'Mainly need a new website designed? See our ', href: `/locations/web-design-company-in-${combo.citySlug}`, linkLabel: `Web Design Company in ${data.cityName}` }
@@ -179,21 +177,9 @@ function buildLocationPage(slug: string): LocationPageData | null {
         'in ',
         cityBrand(data.cityName),
       )
-    : slug === 'web-development-company-in-edmonton'
-      ? createElement(
-          Fragment,
-          null,
-          'Web Development',
-          createElement('br'),
-          'Company in ',
-          cityBrand(data.cityName),
-        )
-      : undefined;
+    : undefined;
 
-  const heroDesc =
-    !ownerPage && slug === 'web-development-company-in-edmonton'
-      ? 'Mapletech Labs is a web development company in Edmonton, working from our head office here. We build custom web apps, portals, e-commerce sites and the software behind them for Edmonton businesses — fast, SEO-ready, with a fixed CAD price and a senior engineer who replies in one day.'
-      : undefined;
+  const heroDesc = undefined;
 
   const headline = isAgencyPage
     ? 'Digital Marketing Agency'
