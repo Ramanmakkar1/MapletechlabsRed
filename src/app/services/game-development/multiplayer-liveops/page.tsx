@@ -33,7 +33,8 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={TITLE}
+        name="Multiplayer & LiveOps Game Development"
+        serviceType="Multiplayer and LiveOps game development"
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/game-development/multiplayer-liveops'}
       />
