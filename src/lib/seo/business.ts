@@ -151,3 +151,33 @@ export function localServiceSchema(opts: {
     ...(opts.mainEntity === true ? { mainEntityOfPage: opts.url } : {}),
   };
 }
+
+export function citySoftwareServiceNode(opts: {
+  cityName: string;
+  provinceName: string;
+  url: string;
+  description: string;
+}) {
+  return {
+    '@type': 'Service',
+    '@id': `${opts.url}#service`,
+    name: `Software Development Company in ${opts.cityName}`,
+    serviceType: 'Custom Software Development',
+    description: opts.description,
+    url: opts.url,
+    provider: {
+      '@type': 'Organization',
+      '@id': 'https://mapletechlabs.ca/#organization',
+      name: BUSINESS.name,
+      url: BUSINESS.url,
+    },
+    areaServed: {
+      '@type': 'City',
+      name: opts.cityName,
+      containedInPlace: {
+        '@type': 'AdministrativeArea',
+        name: opts.provinceName,
+      },
+    },
+  };
+}
