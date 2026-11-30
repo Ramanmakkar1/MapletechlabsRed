@@ -7,6 +7,7 @@ import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { caseStudyMedia } from '@/data/media';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const NAME = 'AI-Powered Trading Platform';
 const TITLE = 'Fintech Trading Platform Case Study: 99.99% Uptime';
@@ -21,10 +22,12 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
     url: `https://mapletechlabs.ca/case-studies/${SLUG}`,
     type: 'article',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: canonicalUrl(`/case-studies/${SLUG}`),
