@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     type: 'article',
     publishedTime: DATE,
+    modifiedTime: '2026-03-12',
     url: `https://mapletechlabs.ca/blog/${SLUG}`,
   },
   alternates: {
