@@ -101,7 +101,7 @@ function buildLocationPage(slug: string): LocationPageData | null {
     '@graph': [
       {
         '@type': 'Service',
-        '@id': `${url}#service`,
+        '@id': `${canonical}#service`,
         name: serviceLabel,
         provider: {
           '@type': 'Organization',
