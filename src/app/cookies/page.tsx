@@ -3,11 +3,21 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { canonicalUrl } from '@/lib/seo/canonical';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
 
 export const metadata: Metadata = {
   title: 'Cookie Policy',
   description: 'How Mapletech Labs uses cookies and similar technologies, what each category does, and how to accept, reject or change your preferences at any time.',
   alternates: { canonical: canonicalUrl('/cookies') },
+  openGraph: {
+    title: 'Cookie Policy | Mapletech Labs',
+    description: 'How Mapletech Labs uses cookies and similar technologies, what each category does, and how to accept, reject or change your preferences at any time.',
+    url: canonicalUrl('/cookies'),
+    type: 'website',
+    siteName: 'Mapletech Labs',
+    locale: 'en_CA',
+    images: DEFAULT_OG_IMAGES,
+  },
 };
 
 export default function CookiesPage() {
