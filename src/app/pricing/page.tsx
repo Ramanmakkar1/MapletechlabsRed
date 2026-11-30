@@ -12,6 +12,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'Software Development Pricing in Canada';
 const DESCRIPTION = 'Explore typical Canadian website, web app, SaaS, mobile and AI project ranges in CAD, engagement models, and ways to manage software development costs.';
@@ -41,7 +42,7 @@ const CITY_SERVICES = [
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE), description: seoDescription(DESCRIPTION),
-  openGraph: { title: ogTitle(TITLE), description: seoDescription(DESCRIPTION), url: URL, type: 'website' },
+  openGraph: { ...OG_SITE_DEFAULTS, images: DEFAULT_OG_IMAGES, title: ogTitle(TITLE), description: seoDescription(DESCRIPTION), url: URL, type: 'website' },
   alternates: { canonical: URL },
 };
 
