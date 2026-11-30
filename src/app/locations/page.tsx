@@ -4,6 +4,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { OG_SITE_DEFAULTS, DEFAULT_OG_IMAGES } from '@/lib/seo/og';
 import { PRIORITY_SERVICES, serviceCityPath } from '@/data/serviceCity';
 import { cities } from '@/data/cities';
 import { isIndexableHref } from '@/lib/seo/indexability';
@@ -18,10 +19,12 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/locations',
     type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: canonicalUrl('/locations'),
