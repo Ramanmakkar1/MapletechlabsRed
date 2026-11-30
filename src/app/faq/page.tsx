@@ -7,6 +7,7 @@ import { FAQ_ITEMS } from '@/data/faq-categories';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { faqPageSchema } from '@/lib/seo/schema';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'FAQ: Custom Software Projects in Canada';
 const DESCRIPTION = 'Get answers to common questions about working with Mapletech Labs: pricing, timelines, tech stack, IP ownership, post-launch support and NDAs.';
@@ -20,9 +21,12 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/faq',
+    type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: canonicalUrl('/faq'),
