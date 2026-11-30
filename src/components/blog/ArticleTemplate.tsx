@@ -15,6 +15,7 @@ import { contactHrefFor, SERVICE_PROJECT_TYPE } from '@/lib/enquiryContext';
 import { isCityListicleSlug } from '@/lib/seo/listicles';
 import { isIndexableHref, rewriteLocationLinks, blogPostHref, indexableLinkHref } from '@/lib/seo/indexability';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { seoDescription } from '@/lib/seo/description';
 
 type CityService = { label: string; path: (city: string) => string; noun?: string };
 
@@ -197,7 +198,7 @@ export default function ArticleTemplate({ a, related = [], cityLinks, relatedSer
     isPartOf: { '@id': 'https://mapletechlabs.ca/#website' },
     inLanguage: 'en-CA',
     headline: a.title,
-    description: a.metaDescription,
+    description: seoDescription(a.metaDescription),
     datePublished: a.date,
     dateModified: a.dateModified ?? a.date,
     author: ARTICLE_AUTHOR,
