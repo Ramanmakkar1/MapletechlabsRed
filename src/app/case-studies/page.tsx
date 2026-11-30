@@ -23,7 +23,13 @@ export const metadata: Metadata = {
   alternates: { canonical: canonicalUrl('/case-studies') },
 };
 
-const caseStudies = work.map(w => ({ slug: w.slug, name: w.title }));
+const H1_NAMES: Record<string, string> = {
+  'ecommerce-platform': 'Enterprise E-Commerce Platform',
+  'logistics-platform': 'Real-Time Logistics & Fleet Management',
+  'real-estate-portal': 'ML-Powered Real Estate Platform',
+};
+
+const caseStudies = work.map(w => ({ slug: w.slug, name: H1_NAMES[w.slug] ?? w.title }));
 
 const jsonLd = {
   '@context': 'https://schema.org',
