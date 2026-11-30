@@ -2,6 +2,7 @@ import { getArticle } from '@/data/articles';
 import { buyerGuideSlugs } from '@/data/buyer-guides';
 import { cities } from '@/data/cities';
 import { industries } from '@/data/industries';
+import { provinces } from '@/data/provinces';
 import { PROJECT_PRICING } from '@/data/pricing';
 import { services } from '@/data/services';
 import {
@@ -99,6 +100,11 @@ function buildText(): string {
   out.push(...lines(cities.filter(c => isIndexableHref(`/locations/software-development-company-in-${c.slug}`)).map(c =>
     link(`Software Development Company in ${c.name}`, `/locations/software-development-company-in-${c.slug}`)
   )));
+  out.push('');
+
+  out.push('## Provinces served');
+  out.push('');
+  out.push(...lines(provinces.map(p => link(`Software Development in ${p.name}`, `/locations/${p.slug}`))));
   out.push('');
 
   out.push('## Service + city pages');
