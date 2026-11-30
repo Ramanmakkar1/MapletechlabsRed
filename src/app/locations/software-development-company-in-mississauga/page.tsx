@@ -4,6 +4,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { localServiceSchema } from '@/lib/seo/business';
 import cityDescription from '@/lib/seo/city-meta';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 export const dynamic = 'force-static';
 export const revalidate = 31536000;
@@ -14,10 +15,12 @@ export const metadata: Metadata = {
   title: TITLE,
   description: cityDescription('Mississauga', 'Ontario', 'Greater Toronto Area teams'),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     title: ogTitle(TITLE),
     description: cityDescription('Mississauga', 'Ontario', 'Greater Toronto Area teams'),
     url: 'https://mapletechlabs.ca/locations/software-development-company-in-mississauga',
     type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: { canonical: canonicalUrl('/locations/software-development-company-in-mississauga') },
 };
