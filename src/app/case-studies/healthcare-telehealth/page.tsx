@@ -7,6 +7,7 @@ import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { caseStudyMedia } from '@/data/media';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const NAME = 'HIPAA-Compliant Telehealth Platform';
 const TITLE = 'Telehealth Platform Case Study: 200K+ Patient Sessions';
@@ -20,6 +21,8 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
     url: `https://mapletechlabs.ca/case-studies/${SLUG}`,
