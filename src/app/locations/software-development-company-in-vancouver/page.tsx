@@ -3,6 +3,7 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { localServiceSchema } from '@/lib/seo/business';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 export const dynamic = 'force-static';
 export const revalidate = 31536000;
@@ -15,8 +16,8 @@ export const metadata: Metadata = {
     description: 'Leading software development company in Vancouver. Custom apps, enterprise systems, AI integration. 500+ page-one rankings. Free consultation.',
     url: 'https://mapletechlabs.ca/locations/software-development-company-in-vancouver',
     type: 'website',
-    siteName: 'Mapletech Labs',
-    locale: 'en_CA',
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: canonicalUrl('/locations/software-development-company-in-vancouver'),
