@@ -5,7 +5,7 @@ import { getServiceBreadcrumbs } from '@/data/breadcrumbs';
 import PageClient from './PageClient';
 import { seoTitle } from '@/lib/seo/title';
 import { canonicalUrl } from '@/lib/seo/canonical';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   title: seoTitle(title),
   description,
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     images: DEFAULT_OG_IMAGES,
     title,
     description,
