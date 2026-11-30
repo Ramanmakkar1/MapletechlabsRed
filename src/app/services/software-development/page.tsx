@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
-import { ServiceSchema } from '@/components/ServiceSchema';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { generateServiceSchema } from '@/lib/seo/schema';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 import PageClient from './PageClient';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
 
@@ -13,6 +14,13 @@ const DESCRIPTION = seoDescription(
   'Mapletech Labs builds custom software in Canada: web, mobile, SaaS and AI products, fixed-price scopes and support. See process, pricing and case studies.'
 );
 const URL = canonicalUrl(PATH);
+
+const serviceJsonLd = generateServiceSchema({
+  name: 'Custom Software Development',
+  description: DESCRIPTION,
+  url: URL,
+  serviceType: 'Custom software development',
+});
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -39,11 +47,9 @@ export default function Page() {
           { position: 3, name: 'Software Development', item: URL },
         ]}
       />
-      <ServiceSchema
-        name={TITLE}
-        description={seoDescription(DESCRIPTION)}
-        url={URL}
-        serviceType="Custom software development"
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceJsonLd) }}
       />
       <PageClient />
     </>

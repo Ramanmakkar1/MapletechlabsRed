@@ -254,6 +254,15 @@ export function serviceSchema(input: ServiceSchemaInput) {
   return buildServiceSchema(input);
 }
 
+/**
+ * Service JSON-LD for a service detail page, built from the page's real data:
+ * name (H1), description (intro), provider (Organization), areaServed (Canada
+ * cities) and offers (price range) when the page has real pricing data.
+ */
+export function generateServiceSchema(serviceData: ServiceSchemaInput) {
+  return buildServiceSchema(serviceData);
+}
+
 /** Service structured data for a service, sub-service or industry page. */
 export function buildServiceSchema({
   name,
