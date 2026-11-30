@@ -6,7 +6,7 @@ import { seoDescription } from '@/lib/seo/description';
 import { generateServiceSchema } from '@/lib/seo/schema';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 import PageClient from './PageClient';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const PATH = '/services/software-development';
 const TITLE = 'Custom Software Development Company Canada | Mapletech Labs';
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: DESCRIPTION,
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     images: DEFAULT_OG_IMAGES,
     title: TITLE,
     description: DESCRIPTION,

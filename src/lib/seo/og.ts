@@ -11,3 +11,5 @@ export const DEFAULT_OG_IMAGES = [
     alt: `${BUSINESS.name} — software development, AI and web services in Canada`,
   },
 ];
+
+export const OG_SITE_DEFAULTS = { siteName: BUSINESS.name, locale: 'en_CA' } as const;
