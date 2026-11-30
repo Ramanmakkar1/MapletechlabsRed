@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
-import { localServiceSchema } from '@/lib/seo/business';
+import { localServiceSchema, citySoftwareServiceNode } from '@/lib/seo/business';
+import { safeJsonLd } from '@/lib/seo/jsonLd';
 import cityDescription from '@/lib/seo/city-meta';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 export const dynamic = 'force-static';
 export const revalidate = 31536000;
@@ -11,6 +13,8 @@ export const metadata: Metadata = {
   title: 'Software Development Company in Hamilton',
   description: cityDescription('Hamilton', 'Ontario', 'Hamilton businesses'),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: 'Software Development Company in Hamilton | Mapletech Labs',
     description: cityDescription('Hamilton', 'Ontario', 'Hamilton businesses'),
     url: 'https://mapletechlabs.ca/locations/software-development-company-in-hamilton',
@@ -29,10 +33,21 @@ const localBusinessSchema = {
   }),
 };
 
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  ...citySoftwareServiceNode({
+    cityName: 'Hamilton',
+    provinceName: 'Ontario',
+    url: 'https://mapletechlabs.ca/locations/software-development-company-in-hamilton',
+    description: cityDescription('Hamilton', 'Ontario', 'Hamilton businesses'),
+  }),
+};
+
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }} />
       <PageClient />
     </>
   );
