@@ -6,7 +6,7 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoDescription } from '@/lib/seo/description';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const DESCRIPTION = 'Terraform and Pulumi IaC by Edmonton-based Mapletech Labs: GitOps workflows, state management and security scanning. 70+ IaC projects delivered in Canada.';
 
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: seoTitle('Infrastructure as Code Services | Terraform'),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     images: DEFAULT_OG_IMAGES,
     title: ogTitle('Infrastructure as Code Services | Terraform'),
     description: DESCRIPTION,
