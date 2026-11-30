@@ -8,6 +8,9 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
 
+export const dynamic = 'force-static';
+export const revalidate = false;
+
 const TITLE = 'Motion & Video Branding Services in Canada';
 const DESCRIPTION = 'Motion and video branding in Canada: animated logos, brand videos, social media content and product demos that hold your audience. Get a free quote.';
 
