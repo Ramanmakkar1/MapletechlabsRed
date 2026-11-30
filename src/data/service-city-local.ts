@@ -1291,7 +1291,7 @@ export const SERVICE_CITY_LOCAL: Record<string, ServiceCityLocal> = {
     ],
   },
   'web-development-company-in-edmonton': {
-    title: 'Web Development Company in Edmonton | Web Apps & Portals',
+    title: 'Web & Software Development Company in Edmonton',
     description:
       'Software and web development company in Edmonton. Mapletech Labs builds web apps, portals and custom software at our Edmonton head office. Fixed price.',
     answer: 'Mapletech Labs is a web development company in Edmonton, building web apps, portals, e-commerce stores, AI systems and the custom software behind them for Edmonton companies. You get a fixed scope and price before work starts, senior engineers writing your code, and in-person workshops at your office.',
