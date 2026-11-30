@@ -1,5 +1,4 @@
 import type { MetadataRoute } from 'next';
-import { siteOrigin } from '@/lib/seo/canonical';
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -10,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/'],
       },
     ],
-    sitemap: `${siteOrigin()}/sitemap.xml`,
+    sitemap: 'https://mapletechlabs.ca/sitemap.xml',
   };
 }
