@@ -1,3 +1,5 @@
+import Link from 'next/link';
+import { serviceCityHref } from '@/data/serviceCity';
 import LocationPageTemplate from '@/components/page/LocationPageTemplate';
 
 const pair = (xs: [string, string][]) => xs.map(([value, label]) => ({ value, label }));
@@ -69,7 +71,7 @@ export default function PageClient() {
   return (
     <LocationPageTemplate
       slug="montreal"
-      copy={{ badge: 'Software development in Montreal', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Montreal</span></>, desc: <>Montreal is the AI capital of the world, home to MILA and pioneers like Yoshua Bengio. With Ubisoft, Bombardier, and CAE headquartered here, we build custom software at the intersection of artificial intelligence, gaming, and aerospace innovation.</> }}
+      copy={{ badge: 'Software development in Montreal', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Montreal</span></>, desc: <>Montreal is the AI capital of the world, home to MILA and pioneers like Yoshua Bengio. With Ubisoft, Bombardier, and CAE headquartered here, we build custom software at the intersection of <Link href={serviceCityHref('ai-ml', 'montreal')}>artificial intelligence</Link>, gaming, and aerospace innovation.</> }}
       heroStats={heroStats}
       services={services}
       numbers={{ title: "Montreal & Quebec by the Numbers", sub: "Driving AI innovation and bilingual software development across Quebec.", stats: numbers }}
