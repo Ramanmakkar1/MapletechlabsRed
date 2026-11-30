@@ -33,7 +33,8 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={TITLE}
+        name="Unity Game Development"
+        serviceType="Unity Game Development"
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/game-development/unity-development'}
       />
