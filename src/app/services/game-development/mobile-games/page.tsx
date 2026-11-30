@@ -9,6 +9,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
 
 const TITLE = 'Mobile Game Development Company in Canada';
+// OWNER DECISION: this page says '50+ games shipped, 10M+ downloads'; services/game-development/hyper-casual-games says '40+ games shipped and 50M+ downloads'. Raman to confirm which totals apply to each page; keep both until then.
 const DESCRIPTION = 'Mobile game development company in Canada: iOS and Android games from hyper-casual to mid-core with proven monetization. 50+ games shipped, 10M+ downloads.';
 
 export const metadata: Metadata = {
