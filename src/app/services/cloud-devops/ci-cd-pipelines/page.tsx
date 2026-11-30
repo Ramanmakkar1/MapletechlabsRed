@@ -32,7 +32,7 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={'CI/CD Pipeline Development Services | Canada'}
+        name={'CI/CD Pipeline Services'}
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/cloud-devops/ci-cd-pipelines'}
       />
