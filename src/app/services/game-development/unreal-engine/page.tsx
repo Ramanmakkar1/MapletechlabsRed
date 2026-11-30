@@ -33,7 +33,8 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={TITLE}
+        name="Unreal Engine 5 Game Development"
+        serviceType="Unreal Engine Game Development"
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/game-development/unreal-engine'}
       />
