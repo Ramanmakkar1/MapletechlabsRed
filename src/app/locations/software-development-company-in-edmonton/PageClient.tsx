@@ -71,7 +71,7 @@ export default function PageClient() {
       services={services}
       overview={{
         title: 'Your software and app development partner in Edmonton',
-        lead: 'Mapletech Labs is a custom software development company based in Edmonton, building web platforms, mobile apps and AI systems for Alberta businesses. From our headquarters here we work with energy and clean-tech operators, University of Alberta and Amii-adjacent AI teams, healthcare providers, public-sector groups and a fast-growing base of local startups &mdash; the Edmonton organisations that need software built properly the first time.',
+        lead: 'Mapletech Labs is a custom software development company based in Edmonton, building <a href="/locations/web-development-company-in-edmonton">web platforms</a>, mobile apps and AI systems for Alberta businesses. From our headquarters here we work with energy and clean-tech operators, University of Alberta and Amii-adjacent AI teams, healthcare providers, public-sector groups and a fast-growing base of local startups &mdash; the Edmonton organisations that need software built properly the first time.',
         points: [
           { t: 'Senior engineers, directly', d: 'You work with senior engineers from day one, never a sales layer in front of a junior team.' },
           { t: 'Fixed scope, fixed price', d: 'Every engagement is scoped and priced up front, so there are no open-ended hours or surprises.' },
