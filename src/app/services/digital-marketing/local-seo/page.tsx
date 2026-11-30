@@ -51,7 +51,7 @@ const faqs = [
 export default function LocalSeoPage() {
   return (
     <>
-      <ServiceSchema name="Local SEO Services Canada" serviceType="Local SEO" description={description} url={url} />
+      <ServiceSchema name="Local SEO Services" serviceType="Local SEO" description={description} url={url} />
       <BreadcrumbSchema items={[
         { position: 1, name: 'Home', item: canonicalUrl('/') },
         { position: 2, name: 'Services', item: canonicalUrl('/services') },
