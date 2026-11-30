@@ -4,7 +4,7 @@ import { ServiceSchema } from '@/components/ServiceSchema';
 import { getServiceBreadcrumbs } from '@/data/breadcrumbs';
 import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
-import { seoTitle } from '@/lib/seo/title';
+import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
 
@@ -18,10 +18,12 @@ export const metadata: Metadata = {
   description: seoDescription(description),
   openGraph: {
     images: DEFAULT_OG_IMAGES,
-    title: TITLE,
+    title: ogTitle(TITLE),
     description: seoDescription(description),
     url: 'https://mapletechlabs.ca/services/mobile-app-development/flutter-development',
     type: 'website',
+    siteName: 'Mapletech Labs',
+    locale: 'en_CA',
   },
   alternates: {
     canonical: canonicalUrl('/services/mobile-app-development/flutter-development'),
