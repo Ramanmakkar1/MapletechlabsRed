@@ -27,7 +27,7 @@ const whyUs = [
               ];
 const related = [
                 { name: 'Mobile App Development', href: '/services/mobile-app-development', desc: 'Driver-facing delivery apps with GPS tracking, proof-of-delivery and offline support.' },
-                { name: 'AI & Machine Learning', href: '/services/ai-ml', desc: 'ML-powered route optimisation, demand forecasting and anomaly detection for supply chains.' },
+                { name: 'AI & Machine Learning', href: '/services/ai-ml/predictive-analytics', desc: 'ML-powered route optimisation, demand forecasting and anomaly detection for supply chains.' },
                 { name: 'Cloud & DevOps', href: '/services/cloud-devops', desc: 'Scalable cloud infrastructure for real-time tracking with IoT data pipelines and auto-scaling.' },
                 { name: 'SaaS Development', href: '/services/saas-development', desc: 'Multi-tenant fleet management and warehouse platforms with role-based dashboards.' },
                 { name: 'AR & VR', href: '/services/ar-vr', desc: 'AR-powered warehouse picking, maintenance overlays and immersive training simulations.' },
