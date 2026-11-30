@@ -3,6 +3,7 @@ import PageClient, { FAQS } from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { localServiceSchema } from '@/lib/seo/business';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 
 export const dynamic = 'force-static';
@@ -18,6 +19,8 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: DESCRIPTION,
   openGraph: {
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
     title: ogTitle(TITLE),
     description: DESCRIPTION,
     url: URL,
