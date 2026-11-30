@@ -36,7 +36,7 @@ export default function PageClient() {
     <SubServicePageTemplate
       parent={{ href: "/services/digital-marketing", label: "Digital Marketing" }}
       name="Content Marketing"
-      copy={{ badge: "DIGITAL MARKETING", title: <>Content That <span style={{ color: 'var(--brand)' }}>Attracts & Converts</span></>, desc: <>Strategic content marketing that builds your authority, drives organic traffic, and nurtures prospects through the funnel — from first click to loyal customer.</> }}
+      copy={{ badge: "DIGITAL MARKETING", title: <>Content Marketing That <span style={{ color: 'var(--brand)' }}>Attracts & Converts</span></>, desc: <>Strategic content marketing that builds your authority, drives organic traffic, and nurtures prospects through the funnel — from first click to loyal customer.</> }}
       stats={stats}
       services={services}
       steps={steps}
