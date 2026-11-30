@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import LocationPageTemplate from '@/components/page/LocationPageTemplate';
 
 const whyCity = [
@@ -25,7 +26,7 @@ export default function PageClient() {
   return (
     <LocationPageTemplate
       slug="regina"
-      copy={{ badge: 'Software development in Regina', title: <>Software Development Company in <span style={{ color: 'var(--brand)' }}>Regina</span></>, desc: <>Regina is Saskatchewan’s capital, with an economy built on government and Crown corporations, a large agriculture and agri-tech sector, energy and potash, and insurance. We build custom software for the organisations that run it.</> }}
+      copy={{ badge: 'Software development in Regina', title: <>Software Development Company in <span style={{ color: 'var(--brand)' }}>Regina</span></>, desc: <>Regina is <Link href="/locations/saskatchewan">Saskatchewan</Link>’s capital, with an economy built on government and Crown corporations, a large agriculture and agri-tech sector, energy and potash, and insurance. We build custom software for the organisations that run it.</> }}
       whyCity={{ title: 'Why Regina for tech', intro: 'Saskatchewan’s capital — government, agriculture and insurance.', items: whyCity }}
       neighborhoods={{ title: 'Regina areas we serve', intro: '', items: neighborhoods }}
       trends={{ title: 'Regina tech focus', items: trends }}
