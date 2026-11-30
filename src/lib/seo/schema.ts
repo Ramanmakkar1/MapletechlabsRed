@@ -88,7 +88,7 @@ export function organizationSchema() {
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'Edmonton',
-        addressRegion: 'Alberta',
+        addressRegion: HQ_ADDRESS.addressRegion,
         addressCountry: 'CA',
       },
     },
