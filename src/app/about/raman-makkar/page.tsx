@@ -21,6 +21,8 @@ export const metadata: Metadata = {
     description: seoDescription(description),
     url: profileUrl,
     type: 'profile',
+    siteName: 'Mapletech Labs',
+    locale: 'en_CA',
   },
 };
 
