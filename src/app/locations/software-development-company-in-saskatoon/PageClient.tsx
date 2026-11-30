@@ -1,4 +1,5 @@
 import LocationPageTemplate from '@/components/page/LocationPageTemplate';
+import Link from 'next/link';
 
 const pair = (xs: [string, string][]) => xs.map(([value, label]) => ({ value, label }));
 const heroStats = pair([['30+', 'Prairie Projects'], ['98%', 'Client Satisfaction'], ['15+', 'Mining & Ag Solutions']]);
@@ -67,7 +68,7 @@ export default function PageClient() {
   return (
     <LocationPageTemplate
       slug="saskatoon"
-      copy={{ badge: 'Software development in Saskatoon', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Saskatoon</span></>, desc: <>Saskatoon sits at the heart of Saskatchewan&apos;s resource economy — from the world&apos;s largest potash reserves to cutting-edge agricultural research at the University of Saskatchewan. We build custom software that digitizes mining, agriculture, and biotech operations across the Prairies.</> }}
+      copy={{ badge: 'Software development in Saskatoon', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Saskatoon</span></>, desc: <>Saskatoon sits at the heart of <Link href="/locations/saskatchewan">Saskatchewan</Link>&apos;s resource economy — from the world&apos;s largest potash reserves to cutting-edge agricultural research at the University of Saskatchewan. We build custom software that digitizes mining, agriculture, and biotech operations across the Prairies.</> }}
       heroStats={heroStats}
       services={services}
       numbers={{ title: "Saskatoon & Saskatchewan by the Numbers", sub: "Digitizing the resource and agricultural sectors across the Prairies.", stats: numbers }}
