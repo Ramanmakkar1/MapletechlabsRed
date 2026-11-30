@@ -209,7 +209,7 @@ export default function WebsiteCostCanadaClient() {
                       }}>$2,000 - $10,000</span>
                     </div>
                     <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.7, margin: 0 }}>
-                      Pre-built themes customized to your brand. Ideal for small businesses, freelancers, and local service providers who need a professional online presence without custom functionality. Typically includes 5-15 pages, contact forms, basic SEO setup, and mobile responsiveness. Timeline: 2-4 weeks.
+                      <Link href="/services/wordpress-cms" style={{ color: 'inherit', textDecoration: 'none', borderBottom: '1px solid var(--line-strong)' }}>Pre-built themes customized to your brand</Link>. Ideal for small businesses, freelancers, and local service providers who need a professional online presence without custom functionality. Typically includes 5-15 pages, contact forms, basic SEO setup, and mobile responsiveness. Timeline: 2-4 weeks.
                     </p>
                   </div>
 
