@@ -6,7 +6,7 @@ import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { seoTitle, ogTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'SaaS Platform Development in Canada';
 const DESCRIPTION = 'SaaS platform development in Canada: scalable multi-tenant software-as-a-service apps with billing, auth and dashboards. Get a free quote today.';
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/services/saas-development',
     type: 'website',
+    ...OG_SITE_DEFAULTS,
   },
   alternates: {
     canonical: canonicalUrl('/services/saas-development'),
