@@ -3,6 +3,7 @@ import PageClient from './PageClient';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { getCaseStudyBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { caseStudyMedia } from '@/data/media';
@@ -20,10 +21,12 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     title: ogTitle(TITLE),
     description: seoDescription(DESCRIPTION),
     url: `https://mapletechlabs.ca/case-studies/${SLUG}`,
     type: 'article',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: canonicalUrl(`/case-studies/${SLUG}`),
