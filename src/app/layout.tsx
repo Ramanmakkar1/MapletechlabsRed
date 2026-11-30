@@ -53,9 +53,11 @@ export const metadata: Metadata = {
     creator: "@mapletechlabs",
   },
   // Preview / non-production deployments must never be indexed. Production
-  // keeps the permissive directive. No `alternates.canonical` here on
-  // purpose: a root canonical is inherited by every child page that does not
-  // set its own, so each page declares its own self-canonical instead.
+  // keeps the permissive directive. A self-referencing canonical is declared
+  // here as the default; child pages may override it with their own canonical.
+  alternates: {
+    canonical: './',
+  },
   robots: previewRobots() ?? {
     index: true,
     follow: true,
