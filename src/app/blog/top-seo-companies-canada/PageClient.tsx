@@ -420,7 +420,7 @@ export default function TopSeoCompaniesCanadaClient() {
                       </div>
                     </div>
                     <p style={{ fontSize: 13, color: 'var(--muted)', lineHeight: 1.7, margin: 0 }}>
-                      Leading engineering strategy and product vision at Mapletech Labs. Has guided over 300+ bespoke product launches globally.
+                      Leading engineering strategy and product vision at Mapletech Labs. Has guided 300+ bespoke product launches globally.
                     </p>
                   </div>
 
