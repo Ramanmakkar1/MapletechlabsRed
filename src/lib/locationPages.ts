@@ -305,7 +305,7 @@ function buildLocationMeshPage(city: string, service: string): LocationMeshPageD
           containedInPlace: { '@type': 'AdministrativeArea', name: data.province },
         },
         serviceType: data.serviceName,
-        description,
+        description: seoDescription(description),
         url: data.canonicalUrl,
         mainEntityOfPage: data.canonicalUrl,
       },
