@@ -2109,7 +2109,7 @@ export const articles: Article[] = [
     heroKey: 'whiteboard',
     intro: [
       'Privacy is no longer something you add before launch. In Canada, the laws that govern personal information shape how an app collects data, where it stores it, who can see it and what happens when something goes wrong. Most of those decisions are made in the first weeks of a build, so they are cheapest to get right at the start.',
-      'This guide explains which law is likely to apply to your app, then gives developers and product owners a practical build checklist. It pairs with our <a href="/blog/software-development-companies-montreal">Montreal guide</a>, which covers Quebec Law 25 from a buyer&rsquo;s point of view.',
+      'This guide explains which law is likely to apply to your app, then gives developers and product owners a practical build checklist. It pairs with our <a href="/locations/app-development-company-in-montreal">Montreal app development page</a>, which covers how we handle Quebec Law 25 consent and Canadian data hosting.',
     ],
     body: [
       { type: 'callout', tone: 'muted', title: 'Not legal advice', text: 'This is general guidance for planning a software build, not legal advice. Your exact duties depend on your organization, your users and your data. Confirm them with a lawyer or privacy professional, and read the official sources: the Office of the Privacy Commissioner of Canada (priv.gc.ca), the Commission d&rsquo;accès à l&rsquo;information du Québec (cai.gouv.qc.ca) and the Information and Privacy Commissioner of Ontario (ipc.on.ca).' },
