@@ -36,7 +36,8 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={TITLE}
+        name="Healthcare Software Development"
+        serviceType="Healthcare Software Development"
         description={seoDescription(DESCRIPTION)}
         url={'https://mapletechlabs.ca/industries/healthcare'}
       />
