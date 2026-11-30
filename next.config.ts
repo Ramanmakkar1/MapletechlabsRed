@@ -192,7 +192,7 @@ const nextConfig: NextConfig = {
     const priority: [string, string][] = [['ai-ml', 'ai-development'], ['saas-development', 'saas-development'], ['mobile-app-development', 'app-development'], ['web-development', 'web-development'], ['digital-marketing', 'seo'], ['product-design', 'ui-ux-design']];
     const mobileAppCities = new Set(['edmonton', 'calgary', 'toronto', 'vancouver']);
     const meshIndexCities = new Set(['edmonton', 'calgary', 'toronto', 'vancouver']);
-    const demandSlugs = new Set(['ai-development-company-in-regina', 'app-development-company-in-victoria', 'app-development-company-in-brampton']);
+    const demandSlugs = new Set(['ai-development-company-in-regina', 'app-development-company-in-victoria', 'app-development-company-in-brampton', 'ai-development-company-in-winnipeg']);
     // App-development keyword pages for those four cities canonicalise to
     // /services/mobile-app-development/<city> (owner decision), so point the 301s there.
     // Other cities land on /services/<svc> (indexable) unless the keyword page is

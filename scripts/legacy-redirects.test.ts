@@ -20,7 +20,8 @@ const oneHopRedirects = [
   ['/locations/edmonton/web-development', '/locations/web-development-company-in-edmonton'],
   ['/locations/montreal/digital-marketing', '/services/digital-marketing/seo-services'],
   ['/fr/locations/ottawa/digital-marketing', '/services/digital-marketing/seo-services'],
-  ['/locations/winnipeg/ai-ml', '/services/ai-ml'],
+  ['/locations/winnipeg/ai-ml', '/locations/ai-development-company-in-winnipeg'],
+  ['/fr/locations/ai-development-company-in-winnipeg', '/locations/ai-development-company-in-winnipeg'],
   ['/locations/regina/ai-ml', '/locations/ai-development-company-in-regina'],
   ['/fr/locations/ui-ux-design-company-in-halifax', '/services/product-design'],
 ] as const;
