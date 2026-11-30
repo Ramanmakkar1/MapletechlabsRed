@@ -7,7 +7,7 @@ import type { ServiceCityLocal } from '@/data/service-city-local';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import { coreCitiesAreaServed } from '@/lib/seo/schema';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 
@@ -120,6 +120,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     url: URL,
     type: 'website',
+    ...OG_SITE_DEFAULTS,
   },
   alternates: {
     canonical: canonicalUrl('/services/mobile-app-development/toronto'),
