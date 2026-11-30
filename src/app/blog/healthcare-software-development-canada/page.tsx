@@ -8,6 +8,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const a = getArticle('healthcare-software-development-canada')!;
 const URL = 'https://mapletechlabs.ca/blog/healthcare-software-development-canada';
@@ -22,6 +23,8 @@ export const metadata: Metadata = {
     publishedTime: a.date,
     modifiedTime: a.dateModified,
     url: URL,
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: { canonical: canonicalUrl('/blog/healthcare-software-development-canada') },
 };
