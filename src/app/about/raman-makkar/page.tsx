@@ -5,6 +5,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import { BUSINESS, AUTHOR_PERSON_ID, FOUNDER_SAME_AS } from '@/lib/seo/business';
 
 const profileUrl = canonicalUrl('/about/raman-makkar');
@@ -21,8 +22,8 @@ export const metadata: Metadata = {
     description: seoDescription(description),
     url: profileUrl,
     type: 'profile',
-    siteName: 'Mapletech Labs',
-    locale: 'en_CA',
+    images: DEFAULT_OG_IMAGES,
+    ...OG_SITE_DEFAULTS,
   },
 };
 
