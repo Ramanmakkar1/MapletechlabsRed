@@ -39,6 +39,7 @@ export const subServices: Record<string, string[]> = {
 export const industrySlugs = ['fintech', 'healthcare', 'ecommerce', 'logistics', 'edtech', 'enterprise'];
 
 // Blog URLs included in blog-sitemap.xml. Redirected and 4xx guides are omitted.
+// OWNER DECISION (Raman): 'use-claude-for-free', 'run-ai-models-locally-free' and 'top-10-unicorn-apps-2026' are consumer how-to/news posts that do not target a Mapletech service search. GSC 2026-11 shows 23 of 24 blog URLs not indexed, and core updates score the whole site. Options: (a) keep as-is, (b) noindex,follow and add them to THIN_BLOG_SLUGS. Kept unchanged until Raman decides.
 export const blogSlugs = [
   'what-is-agentic-ai', 'build-saas-mvp-8-weeks', 'freelancer-vs-agency-vs-in-house-canada',
   'native-vs-cross-platform-vs-pwa', 'flutter-vs-react-native-canada', 'wordpress-vs-headless-cms-canada', 'web-app-vs-mobile-app-canada', 'custom-software-vs-off-the-shelf',
