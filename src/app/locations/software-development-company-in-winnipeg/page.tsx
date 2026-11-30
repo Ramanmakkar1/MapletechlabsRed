@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import PageClient from './PageClient';
 import { canonicalUrl } from '@/lib/seo/canonical';
-import { localServiceSchema } from '@/lib/seo/business';
+import { localServiceSchema, citySoftwareServiceNode } from '@/lib/seo/business';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 import cityDescription from '@/lib/seo/city-meta';
 import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
@@ -35,10 +35,21 @@ const localBusinessSchema = {
   }),
 };
 
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  ...citySoftwareServiceNode({
+    cityName: 'Winnipeg',
+    provinceName: 'Manitoba',
+    url: 'https://mapletechlabs.ca/locations/software-development-company-in-winnipeg',
+    description: cityDescription('Winnipeg', 'Manitoba', 'Manitoba businesses'),
+  }),
+};
+
 export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }} />
       <PageClient />
     </>
   );
