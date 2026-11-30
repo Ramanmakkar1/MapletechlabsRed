@@ -34,7 +34,7 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={TITLE}
+        name={'Mobile Game Development'}
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/game-development/mobile-games'}
       />
