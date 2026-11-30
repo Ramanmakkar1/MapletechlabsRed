@@ -7,6 +7,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'Website Cost in Canada 2026: Pricing Guide | Mapletech Labs';
 const DESCRIPTION = 'Website development cost in Canada for 2026: CAD price ranges by project type, the cost drivers behind them, and budget tips to use before you build.';
@@ -24,6 +25,8 @@ export const metadata: Metadata = {
     publishedTime: DATE,
     modifiedTime: '2026-02-01',
     url: `https://mapletechlabs.ca/blog/${SLUG}`,
+    images: DEFAULT_OG_IMAGES,
+    ...OG_SITE_DEFAULTS,
   },
   alternates: {
     canonical: canonicalUrl(`/blog/${SLUG}`),
