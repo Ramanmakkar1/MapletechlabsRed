@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { isIndexableHref, isIndexableSitemapPath, indexableLinkHref, blogPostHref, rewriteLocationLinks } from './indexability';
+import { isIndexableHref, isIndexableSitemapPath, indexableLinkHref, blogPostHref, rewriteLocationLinks, noindexBlogLinkTarget } from './indexability';
+import { serviceCityHref } from '@/data/serviceCity';
 
 test('isIndexableHref returns true for indexable internal links', () => {
   assert.equal(isIndexableHref('/locations/ai-development-company-in-edmonton'), true);
@@ -144,4 +145,27 @@ test('blogPostHref sends 301-d posts to their service path', () => {
   assert.equal(blogPostHref('ai-development-companies-canada'), '/services/ai-ml');
   assert.equal(blogPostHref('digital-marketing-cost-canada'), '/services/digital-marketing');
   assert.equal(blogPostHref('saas-guide'), '/blog/saas-guide');
+});
+
+test('noindexBlogLinkTarget retargets city listicles to indexable service+city pages', () => {
+  // SEO listicle -> SEO services page
+  assert.equal(noindexBlogLinkTarget('/blog/seo-companies-calgary'), '/services/digital-marketing/seo-services');
+  // Software development listicle -> indexable service city page
+  assert.equal(
+    noindexBlogLinkTarget('/blog/software-development-companies-vancouver'),
+    serviceCityHref('software-development', 'vancouver')
+  );
+  // Existing NOINDEX_BLOG_LINK_TARGETS still work
+  assert.equal(noindexBlogLinkTarget('/blog/top-seo-companies-canada'), '/services/digital-marketing/seo-services');
+  assert.equal(noindexBlogLinkTarget('/blog/software-development-companies-calgary'), '/locations/software-development-company-in-calgary');
+  assert.equal(noindexBlogLinkTarget('/blog/web-development-companies-toronto'), '/locations/web-development-company-in-toronto');
+  // BLOG_REDIRECTS (301-d posts) work
+  assert.equal(noindexBlogLinkTarget('/blog/ai-development-companies-canada'), '/services/ai-ml');
+  assert.equal(noindexBlogLinkTarget('/blog/digital-marketing-cost-canada'), '/services/digital-marketing');
+  // Indexable blog posts unchanged
+  assert.equal(noindexBlogLinkTarget('/blog/website-cost-canada'), '/blog/website-cost-canada');
+  // app-development-companies-edmonton is indexable, so unchanged
+  assert.equal(noindexBlogLinkTarget('/blog/app-development-companies-edmonton'), '/blog/app-development-companies-edmonton');
+  // ui-ux-design-companies-canada is a Canada-wide listicle, not a city one, unchanged
+  assert.equal(noindexBlogLinkTarget('/blog/ui-ux-design-companies-canada'), '/blog/ui-ux-design-companies-canada');
 });

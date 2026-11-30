@@ -1,6 +1,17 @@
 import { getServiceCityCombo, isIndexableCityService, isIndexableLocationSlug, serviceCityHref } from '@/data/serviceCity';
 import { canonicalPath } from './canonical';
-import { isCityListiclePath } from './listicles';
+import { isCityListiclePath, CITY_LISTICLE_RE } from './listicles';
+
+const LISTICLE_SERVICE: Record<string, string> = {
+  'software-development': 'software-development',
+  'app-development': 'mobile-app-development',
+  'ai-development': 'ai-ml',
+  'web-development': 'web-development',
+  'ui-ux-design': 'product-design',
+  'saas-development': 'saas-development',
+  'digital-marketing': 'digital-marketing',
+  'blockchain-development': 'blockchain-web3',
+};
 
 /**
  * Paths that must never appear in a sitemap: they 301 elsewhere or are known
@@ -175,11 +186,29 @@ export const NOINDEX_BLOG_LINK_TARGETS: Record<string, string> = {
   '/blog/web-development-companies-toronto': '/locations/web-development-company-in-toronto',
 };
 
+export function noindexBlogLinkTarget(href: string): string {
+  if (href in NOINDEX_BLOG_LINK_TARGETS) return NOINDEX_BLOG_LINK_TARGETS[href];
+  if (href.startsWith('/blog/')) {
+    const slug = href.slice(6);
+    if (slug in BLOG_REDIRECTS) return BLOG_REDIRECTS[slug];
+    if (href !== '/blog/app-development-companies-edmonton' && isCityListiclePath(href)) {
+      const m = slug.match(CITY_LISTICLE_RE);
+      if (m) {
+        const prefix = m[1];
+        const city = m[3];
+        if (prefix === 'seo') return '/services/digital-marketing/seo-services';
+        if (prefix in LISTICLE_SERVICE) return serviceCityHref(LISTICLE_SERVICE[prefix], city);
+      }
+    }
+  }
+  return href;
+}
+
 export function rewriteLocationLinks(html: string): string {
   const rewritten = html.replace(/(href=["'])(\/locations\/[^"']+)([^"']*["'])/g, (_match, quote: string, href: string, rest: string) =>
     quote + indexableLinkHref(href) + rest
   );
   return rewritten.replace(/(href=["'])((?:\/blog\/[^"']+))([^"']*["'])/g, (_match, quote: string, href: string, rest: string) =>
-    quote + (NOINDEX_BLOG_LINK_TARGETS[href] ?? href) + rest
+    quote + noindexBlogLinkTarget(href) + rest
   );
 }
