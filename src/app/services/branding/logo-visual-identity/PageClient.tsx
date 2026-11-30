@@ -36,7 +36,7 @@ export default function PageClient() {
     <SubServicePageTemplate
       parent={{ href: "/services/branding", label: "Branding & Identity" }}
       name="Logo & Visual Identity"
-      copy={{ badge: "BRANDING & IDENTITY", title: <>Logos That <span style={{ color: 'var(--brand)' }}>Make an Impact</span></>, desc: <>Award-winning logo design and complete visual identity systems — built to be distinctive, versatile, and timeless across every touchpoint your brand inhabits.</> }}
+      copy={{ badge: "BRANDING & IDENTITY", title: <>Logo Design That <span style={{ color: 'var(--brand)' }}>Makes an Impact</span></>, desc: <>Award-winning logo design and complete visual identity systems — built to be distinctive, versatile, and timeless across every touchpoint your brand inhabits.</> }}
       stats={stats}
       services={services}
       steps={steps}
