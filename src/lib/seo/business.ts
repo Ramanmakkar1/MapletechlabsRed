@@ -104,7 +104,7 @@ export function localBusinessNode() {
       email: BUSINESS.email,
       contactType: 'sales',
       areaServed: 'CA',
-      availableLanguage: ['English'],
+      availableLanguage: ['English', 'French'],
     },
   };
 }
