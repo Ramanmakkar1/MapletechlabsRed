@@ -10,7 +10,7 @@ const heroStats = pair([
 const services = [
   { title: 'Mobile App Development', desc: 'Native and cross-platform apps for iOS and Android built for Winnipeg businesses.', href: '/services/mobile-app-development' },
   { title: 'Web Development', desc: 'Scalable web applications and platforms using modern frameworks like Next.js and React.', href: '/services/web-development' },
-  { title: 'AI & Machine Learning', desc: 'Intelligent automation, predictive analytics, and custom AI models for Manitoba enterprises.', href: '/services/ai-ml' },
+  { title: 'AI & Machine Learning', desc: 'Intelligent automation, predictive analytics, and custom AI models for Manitoba enterprises.', href: '/locations/ai-development-company-in-winnipeg' },
   { title: 'Blockchain & Web3', desc: 'Decentralized applications, smart contracts, and tokenization solutions.', href: '/services/blockchain-web3' },
   { title: 'Cloud & DevOps', desc: 'Cloud migration, infrastructure automation, and CI/CD pipelines on AWS, Azure, and GCP.', href: '/services/cloud-devops' },
   { title: 'Product Design', desc: 'User-centered UI/UX design, prototyping, and design systems that convert.', href: '/services/product-design' },
