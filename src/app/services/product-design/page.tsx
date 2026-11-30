@@ -4,7 +4,7 @@ import { canonicalUrl } from '@/lib/seo/canonical';
 import { serviceBreadcrumbSchema, serviceHubSchema } from '@/lib/seo/serviceHubSchema';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'UI/UX Design Company in Canada: Apps & SaaS Products';
 
@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: 'UI/UX design company in Canada: user research, wireframes, prototypes and design systems for apps & SaaS, with fixed CAD pricing. Get a free design audit.',
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     images: DEFAULT_OG_IMAGES,
     title: ogTitle(TITLE),
     description: 'UI/UX design company in Canada: user research, wireframes, prototypes and design systems for apps & SaaS, with fixed CAD pricing. Get a free design audit.',
