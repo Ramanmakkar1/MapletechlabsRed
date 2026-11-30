@@ -19,6 +19,8 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     url: 'https://mapletechlabs.ca/case-studies',
     type: 'website',
+    siteName: 'Mapletech Labs',
+    locale: 'en_CA',
   },
   alternates: { canonical: canonicalUrl('/case-studies') },
 };
