@@ -5,6 +5,7 @@ export const BLOG_AUTHOR = {
   name: 'Raman Makkar',
   jobTitle: 'Founder & CEO',
   url: 'https://mapletechlabs.ca/about/raman-makkar',
+  worksFor: { '@type': 'Organization', '@id': 'https://mapletechlabs.ca/#organization', name: 'Mapletech Labs' },
 } as const;
 
 export const BUSINESS = {
