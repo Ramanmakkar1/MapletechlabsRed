@@ -62,6 +62,12 @@ function buildText(): string {
   out.push(...lines([
     link('All services', '/services'),
     link('Software Development', '/services/software-development'),
+    link('Mobile App Development', '/services/mobile-app-development'),
+    link('AI & Machine Learning Development', '/services/ai-ml'),
+    link('UI/UX & Product Design', '/services/product-design'),
+    link('Web Development', '/services/web-development'),
+    link('SaaS Development', '/services/saas-development'),
+    link('Digital Marketing & SEO', '/services/digital-marketing'),
     link('AI Consulting', '/services/ai-consulting'),
     link('Pricing', '/pricing', pricingNote),
   ]));
