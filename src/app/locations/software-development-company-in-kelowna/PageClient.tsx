@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import LocationPageTemplate from '@/components/page/LocationPageTemplate';
 
 const whyCity = [
@@ -25,7 +26,7 @@ export default function PageClient() {
   return (
     <LocationPageTemplate
       slug="kelowna"
-      copy={{ badge: 'Software development in Kelowna', title: <>Software Development Company in <span style={{ color: 'var(--brand)' }}>Kelowna</span></>, desc: <>Kelowna anchors the Okanagan and has one of the fastest-growing technology sectors in British Columbia outside Vancouver, alongside aerospace, a well-known agriculture and wine industry, and tourism. We build custom software for the businesses growing there.</> }}
+      copy={{ badge: 'Software development in Kelowna', title: <>Software Development Company in <span style={{ color: 'var(--brand)' }}>Kelowna</span></>, desc: <>Kelowna anchors the Okanagan and has one of the fastest-growing technology sectors in <Link href="/locations/british-columbia">British Columbia</Link> outside Vancouver, alongside aerospace, a well-known agriculture and wine industry, and tourism. We build custom software for the businesses growing there.</> }}
       whyCity={{ title: 'Why Kelowna for tech', intro: 'BC’s fastest-growing tech region outside Vancouver, in the heart of the Okanagan.', items: whyCity }}
       neighborhoods={{ title: 'Kelowna areas we serve', intro: '', items: neighborhoods }}
       trends={{ title: 'Kelowna tech focus', items: trends }}
