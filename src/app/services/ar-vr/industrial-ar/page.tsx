@@ -32,7 +32,7 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        name={'Industrial AR Solutions | HoloLens Development'}
+        name={'Industrial AR Solutions'}
         description={DESCRIPTION}
         url={'https://mapletechlabs.ca/services/ar-vr/industrial-ar'}
       />
