@@ -2899,7 +2899,7 @@ export const articles: Article[] = [
         'They will not say who owns the design files after the project.',
       ] },
       { type: 'p', html: 'If you are also hiring a team to build the product, the same instincts apply. Our <a href="/blog/choose-software-development-company-canada">guide to choosing a software development company in Canada</a> covers the questions to ask a development partner.' },
-      { type: 'p', html: 'Hiring on the West Coast? Our <a href="/blog/ui-ux-design-companies-vancouver">guide to choosing a UI/UX design company in Vancouver</a> covers BC accessibility expectations, portfolio checks and questions to ask local studios.' },
+      { type: 'p', html: 'Hiring on the West Coast? See how our <a href="/locations/ui-ux-design-company-in-vancouver">UI/UX design company in Vancouver</a> works with BC teams on accessible web and mobile product design.' },
 
       { type: 'h2', id: 'next-steps', text: 'Work with a UI/UX team near you' },
       { type: 'callout', tone: 'brand', title: 'Talk to our UI/UX design team', text: `See how we run research, prototyping, design systems and handoff on our <a href="/services/product-design">UI/UX and product design</a> page, or visit the page for your city: <a href="${serviceCityHref('product-design', 'edmonton')}">UI/UX design in Edmonton</a>, <a href="${serviceCityHref('product-design', 'calgary')}">Calgary</a>, <a href="${serviceCityHref('product-design', 'toronto')}">Toronto</a> or <a href="${serviceCityHref('product-design', 'vancouver')}">Vancouver</a>. Every project starts with a free audit and a fixed quote.` },
