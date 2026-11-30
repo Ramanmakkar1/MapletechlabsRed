@@ -7,6 +7,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const a = getArticle('what-profitable-saas-gets-right')!;
 const URL = 'https://mapletechlabs.ca/blog/what-profitable-saas-gets-right';
@@ -21,6 +22,8 @@ export const metadata: Metadata = {
     publishedTime: a.date,
     modifiedTime: a.dateModified,
     url: URL,
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: { canonical: canonicalUrl('/blog/what-profitable-saas-gets-right') },
 };
