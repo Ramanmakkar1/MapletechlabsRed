@@ -1,4 +1,5 @@
 import LocationPageTemplate from '@/components/page/LocationPageTemplate';
+import Link from 'next/link';
 
 const pair = (xs: [string, string][]) => xs.map(([value, label]) => ({ value, label }));
 const heroStats = pair([['70+', 'Energy Sector Projects'], ['99%', 'Uptime Guarantee'], ['24/7', 'Field Support']]);
@@ -69,7 +70,7 @@ export default function PageClient() {
   return (
     <LocationPageTemplate
       slug="calgary"
-      copy={{ badge: 'Software development in Calgary', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Calgary</span></>, desc: <>Calgary is Canada&apos;s energy capital, and the oil and gas sector is undergoing a massive digital transformation. Just three hours from our Edmonton headquarters, we deliver custom software that modernizes operations across Alberta&apos;s energy corridor and logistics networks.</> }}
+      copy={{ badge: 'Software development in Calgary', title: <>Software Development in <span style={{ color: 'var(--brand)' }}>Calgary</span></>, desc: <>Calgary is Canada&apos;s energy capital, and the oil and gas sector is undergoing a massive digital transformation. Just three hours from our Edmonton headquarters, we deliver custom software that modernizes operations across <Link href="/locations/alberta">Alberta</Link>&apos;s energy corridor and logistics networks.</> }}
       heroStats={heroStats}
       services={services}
       numbers={{ title: "Calgary & Alberta by the Numbers", sub: "Powering digital transformation across Canada's energy capital.", stats: numbers }}
