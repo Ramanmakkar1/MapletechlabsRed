@@ -7,6 +7,7 @@ import { getBlogBreadcrumbs } from '@/data/breadcrumbs';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const a = getArticle('mobile-app-development-company-canada')!;
 const URL = 'https://mapletechlabs.ca/blog/mobile-app-development-company-canada';
@@ -14,7 +15,7 @@ const URL = 'https://mapletechlabs.ca/blog/mobile-app-development-company-canada
 export const metadata: Metadata = {
   title: seoTitle(a.metaTitle),
   description: seoDescription(a.metaDescription),
-  openGraph: { title: ogTitle(a.metaTitle), description: seoDescription(a.metaDescription), type: 'article', publishedTime: a.date, modifiedTime: a.dateModified, url: URL },
+  openGraph: { title: ogTitle(a.metaTitle), description: seoDescription(a.metaDescription), type: 'article', publishedTime: a.date, modifiedTime: a.dateModified, url: URL, ...OG_SITE_DEFAULTS, images: DEFAULT_OG_IMAGES },
   alternates: { canonical: canonicalUrl('/blog/mobile-app-development-company-canada') },
 };
 
