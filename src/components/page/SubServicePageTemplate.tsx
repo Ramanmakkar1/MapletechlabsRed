@@ -27,6 +27,8 @@ export default function SubServicePageTemplate({ parent, name, copy, stats, serv
   const parentSlug = parent.href.split('/').pop() ?? '';
   const contactHref = contactHrefFor(parentSlug, undefined, servicesAllowlist, citiesAllowlist);
   const hero = heroShots[name.length % heroShots.length];
+  // One list drives both the visible FAQ section and its FAQPage JSON-LD.
+  const renderedFaqs = faqs ?? defaultFaqs;
   return (
     <>
       <Navbar />
@@ -41,8 +43,8 @@ export default function SubServicePageTemplate({ parent, name, copy, stats, serv
         <SuccessStories />
         <WhyUs />
         <Credentials />
-        <FaqSplit faqs={faqs} title="Common questions" />
-        <FaqSchema faqs={faqs ?? defaultFaqs} />
+        <FaqSplit faqs={renderedFaqs} title="Common questions" />
+        {renderedFaqs.length ? <FaqSchema faqs={renderedFaqs} /> : null}
         <FinalCta contactHref={contactHref} />
       </main>
       <Footer />

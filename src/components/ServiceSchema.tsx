@@ -45,7 +45,8 @@ export function ServiceSchema({
 }
 
 /** FAQPage for a page that already renders these questions on screen. */
-export function FaqSchema({ faqs }: { faqs: { q: string; a: string }[] }) {
+export function FaqSchema({ faqs }: { faqs?: { q: string; a: string }[] | null }) {
+  if (!faqs?.length) return null;
   const schema = buildFaqSchema(faqs);
   if (!schema) return null;
   return (

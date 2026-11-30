@@ -29,6 +29,9 @@ export default function ServicePageTemplate({ slug, name, copy, stats, services,
 }) {
   const contactHref = contactHrefFor(slug, undefined, servicesAllowlist, citiesAllowlist);
   const hero = heroShots[slug.length % heroShots.length];
+  // The FAQ section and its schema must use the same list: never schema for
+  // questions the page does not render.
+  const renderedFaqs = faqs ?? defaultFaqs;
   return (
     <>
       <Navbar />
@@ -47,8 +50,8 @@ export default function ServicePageTemplate({ slug, name, copy, stats, services,
         <Voices />
         <Credentials />
         <InsightsSection />
-        <FaqSplit faqs={faqs} />
-        <FaqSchema faqs={faqs ?? defaultFaqs} />
+        <FaqSplit faqs={renderedFaqs} />
+        {renderedFaqs.length ? <FaqSchema faqs={renderedFaqs} /> : null}
         <FinalCta contactHref={contactHref} />
       </main>
       <Footer />
