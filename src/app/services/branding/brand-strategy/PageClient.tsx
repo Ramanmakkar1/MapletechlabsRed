@@ -36,7 +36,7 @@ export default function PageClient() {
     <SubServicePageTemplate
       parent={{ href: "/services/branding", label: "Branding & Identity" }}
       name="Brand Strategy"
-      copy={{ badge: "BRANDING & IDENTITY", title: <>Strategy That <span style={{ color: 'var(--brand)' }}>Defines Brands</span></>, desc: <>A rigorous brand strategy that positions you distinctly in the market, articulates your purpose clearly, and gives your team the strategic foundation to build a brand that lasts.</> }}
+      copy={{ badge: "BRANDING & IDENTITY", title: <>Brand Strategy That <span style={{ color: 'var(--brand)' }}>Defines Brands</span></>, desc: <>A rigorous brand strategy that positions you distinctly in the market, articulates your purpose clearly, and gives your team the strategic foundation to build a brand that lasts.</> }}
       stats={stats}
       services={services}
       steps={steps}
