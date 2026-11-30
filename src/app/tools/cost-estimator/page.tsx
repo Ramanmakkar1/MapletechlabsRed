@@ -9,6 +9,7 @@ import { FaqSchema } from '@/components/ServiceSchema';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
 import { seoTitle } from '@/lib/seo/title';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import EstimatorClient from './EstimatorClient';
 import ToolServiceCta from '@/components/ToolServiceCta';
 
@@ -24,6 +25,8 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     url: URL,
     type: 'website',
+    ...OG_SITE_DEFAULTS,
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: { canonical: URL },
 };
