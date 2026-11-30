@@ -2,6 +2,7 @@ import { getArticle } from '@/data/articles';
 import { buyerGuideSlugs } from '@/data/buyer-guides';
 import { cities } from '@/data/cities';
 import { industries } from '@/data/industries';
+import { PROJECT_PRICING } from '@/data/pricing';
 import { services } from '@/data/services';
 import {
   agencyCombos,
@@ -13,7 +14,7 @@ import {
   serviceCityHref,
 } from '@/data/serviceCity';
 import { isIndexableHref } from '@/lib/seo/indexability';
-import { BUSINESS, HQ_ADDRESS, LOCAL_BUSINESS_AREA_SERVED } from '@/lib/seo/business';
+import { AWARDS, BUSINESS, HQ_ADDRESS, LOCAL_BUSINESS_AREA_SERVED } from '@/lib/seo/business';
 import { canonicalUrl } from '@/lib/seo/canonical';
 import { SITEMAP_CHILDREN } from '@/lib/sitemap-data';
 
@@ -64,6 +65,12 @@ function buildText(): string {
   out.push(`- Founder experience: 15+ years in software engineering`);
   out.push(`- What we build: custom software, web applications, iOS and Android apps, AI/ML solutions, UI/UX design, SaaS platforms and cloud infrastructure`);
   out.push(`- Industries: fintech, healthcare, e-commerce, logistics, edtech, real estate, and enterprise and manufacturing`);
+  out.push(`- Typical project prices (CAD): ${[
+    `websites $${(PROJECT_PRICING.website.low / 1000).toFixed(0)}k–$${(PROJECT_PRICING.website.high / 1000).toFixed(0)}k`,
+    `SaaS MVPs $${(PROJECT_PRICING.saas.low / 1000).toFixed(0)}k–$${(PROJECT_PRICING.saas.high / 1000).toFixed(0)}k`,
+    `mobile apps $${(PROJECT_PRICING.mobile.low / 1000).toFixed(0)}k–$${(PROJECT_PRICING.mobile.high / 1000).toFixed(0)}k`,
+  ].join(', ')}`);
+  out.push(`- Awards: ${AWARDS.join('; ')}`);
   out.push(...lines([
     link('About', '/about'),
     link('Founder: Raman Makkar', '/about/raman-makkar'),
