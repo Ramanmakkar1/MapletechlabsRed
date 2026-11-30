@@ -5,7 +5,7 @@ import { serviceBreadcrumbSchema, serviceHubSchema } from '@/lib/seo/serviceHubS
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { seoDescription } from '@/lib/seo/description';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 
 const TITLE = 'Custom Web Development Company in Canada';
 const DESCRIPTION = 'Custom web development company in Canada: React, Next.js and Node.js web apps, fixed-price projects and 150+ apps shipped. Get a free quote from our team.';
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: seoTitle(TITLE),
   description: seoDescription(DESCRIPTION),
   openGraph: {
+    ...OG_SITE_DEFAULTS,
     images: DEFAULT_OG_IMAGES,
     title: ogTitle(TITLE),
     description: DESCRIPTION,
