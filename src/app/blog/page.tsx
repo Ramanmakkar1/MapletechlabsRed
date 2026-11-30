@@ -35,7 +35,7 @@ const jsonLd = {
       '@type': 'Blog',
       '@id': `${canonicalUrl('/blog')}#blog`,
       url: canonicalUrl('/blog'),
-      name: TITLE,
+      name: 'Software, AI & App Development Blog',
       description: DESCRIPTION,
       dateModified: LAST_MODIFIED,
       publisher: { '@id': 'https://mapletechlabs.ca/#organization' },
