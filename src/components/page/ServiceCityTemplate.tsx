@@ -1,10 +1,10 @@
 import Link from 'next/link';
+import dynamic from 'next/dynamic';
 import type { ReactNode } from 'react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MediaBand from '@/components/MediaBand';
 import Credentials from '@/components/home/Credentials';
-import FaqSplit from '@/components/home/FaqSplit';
 import { defaultFaqs } from '@/data/faqs';
 import { FaqSchema } from '@/components/ServiceSchema';
 import PageHero from './PageHero';
@@ -21,6 +21,10 @@ import type { Stat } from './types';
 import type { CityServicePageData } from '@/data/city-service';
 import type { ServiceCityLocal } from '@/data/service-city-local';
 import { isIndexableHref } from '@/lib/seo/indexability';
+
+// The FAQ is far below the fold; loading its client bundle on idle keeps the
+// hero form (the only above-the-fold client component) unblocked on load.
+const FaqSplit = dynamic(() => import('@/components/home/FaqSplit'), { ssr: true, loading: () => null });
 
 // Honest, company-wide facts — no invented per-city metrics.
 const HONEST_STATS: Stat[] = [
