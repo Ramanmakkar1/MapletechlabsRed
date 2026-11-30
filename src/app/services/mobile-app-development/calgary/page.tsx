@@ -7,7 +7,7 @@ import { seoDescription } from '@/lib/seo/description';
 import { contactHrefFor } from '@/lib/enquiryContext';
 import { services } from '@/data/services';
 import { cities } from '@/data/cities';
-import { DEFAULT_OG_IMAGES } from '@/lib/seo/og';
+import { DEFAULT_OG_IMAGES, OG_SITE_DEFAULTS } from '@/lib/seo/og';
 import { coreCitiesAreaServed } from '@/lib/seo/schema';
 import { ogTitle, seoTitle } from '@/lib/seo/title';
 import { safeJsonLd } from '@/lib/seo/jsonLd';
@@ -51,6 +51,7 @@ export const metadata: Metadata = {
     description: seoDescription(DESCRIPTION),
     url: URL,
     type: 'website',
+    ...OG_SITE_DEFAULTS,
   },
   alternates: {
     canonical: canonicalUrl('/services/mobile-app-development/calgary'),
